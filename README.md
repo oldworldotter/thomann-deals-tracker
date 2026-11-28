@@ -3,37 +3,38 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-28 14:00 CET · **1785** deals tracked of 1785 advertised · checks every **3 h**
+**Last check:** 2026-11-28 16:59 CET · **1779** deals tracked of 1779 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-❌ 6 removed deals · ✅ 1 back in stock · 📦 2 stock changes → [full report](changes/2026-11-28T1300Z.md)
+❌ 9 removed deals · 📦 6 stock changes → [full report](changes/2026-11-28T1559Z.md)
 
-### ❌ Removed deals (6)
+### ❌ Removed deals (9)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [Harley Benton Fusion-III HSH Roasted FBLB](https://www.thomann.pl/harley_benton_fusion_iii_hsh_roasted_fblb.htm) | 1 299 zł | ‑22% | 1 655 zł | Dostępny w magazynie |  |
-| [DAngelico Excel EXL1 Dark Iced Tea Burst](https://www.thomann.pl/dangelico_excel_exl1_dark_iced_tea_burst.htm) | 3 699 zł | ‑15% | 4 333 zł | Dostępny w magazynie |  |
-| [Kala KA-TEAK-S Soprano Ukulele](https://www.thomann.pl/kala_ka_teak_s_soprano_ukulele.htm) | 154 zł |  |  | Dostępny w magazynie |  |
-| [Solar Guitars A2.6C](https://www.thomann.pl/solar_guitars_a2.6_c_g2.htm) | 2 990 zł |  |  | Dostępny w magazynie |  |
-| [Supro Delta King 12 CE](https://www.thomann.pl/supro_delta_king_12_combo_emerland.htm) | 1 769 zł |  |  | dostępny w magazynie |  |
-| [Yamaha Reface CP](https://www.thomann.pl/yamaha_reface_cp.htm) | 1 359 zł |  |  | Dostępny w magazynie |  |
+| [Dixon PP-PCPD1 Precision Coil Pedal](https://www.thomann.pl/dixon_pp_pcpd1_precision_coil_pedal.htm) | 1 299 zł | ‑37% | 2 075 zł | Dostępny w magazynie |  |
+| [Meze Audio 105 Silva](https://www.thomann.pl/meze_audio_105_silva.htm) | 1 666 zł | ‑24% | 2 190 zł | Dostępny w magazynie |  |
+| [Recording King RDS-9-12-TS 12 String](https://www.thomann.pl/recording_king_rds_9_12_ts_12_string.htm) | 659 zł | ‑20% | 822 zł | Dostępny w magazynie |  |
+| [Yamaha TAG3 C Sandburst](https://www.thomann.pl/yamaha_tag3_c_sandburst.htm) | 5 555 zł | ‑16% | 6 599 zł | Dostępny w magazynie |  |
+| [Larry Carlton L3 P90 Tobacco Sunburst](https://www.thomann.pl/larry_carlton_l3_p90_tobacco_sunburst.htm) | 1 299 zł | ‑13% | 1 499 zł | Dostępny w magazynie |  |
+| [Epiphone Broadway Wine Red](https://www.thomann.pl/epiphone_broadway_wine_red.htm) | 2 959 zł |  |  | Dostępny w magazynie |  |
+| [Gravity MS 4322 B Microphone Stand](https://www.thomann.pl/gravity_ms_4322_b_microphone_stand.htm) | 198 zł |  |  | Dostępny w magazynie | GIVEAWAY |
+| [PRS Paul's Guitar Mango LTD CH](https://www.thomann.pl/prs_pauls_guitar_mango_ltd_ch.htm) | 21 490 zł |  |  | Dostępny w magazynie | GIVEAWAY |
+| [Sela SE 060 Varios Bundle red](https://www.thomann.pl/sela_se_060_varios_bundle_red.htm) | 525 zł |  |  | Dostępny w magazynie |  |
 
-### ✅ Back in stock (1)
-
-| Product | Price | Was | Now |
-|---|--:|---|---|
-| [Harley Benton Kahuna CLU-50T](https://www.thomann.pl/harley_benton_kahuna_clu_50t.htm) | 389 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-
-### 📦 Stock changes (2)
+### 📦 Stock changes (6)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Citadel Dynazero](https://www.thomann.pl/citadel_dynazero.htm) | 395 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Recording King RM-999E-AB](https://www.thomann.pl/recording_king_rm_999e_ab.htm) | 3 090 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Höfner HLE-PLF26 Classical Limited](https://www.thomann.pl/hoefner_hle_plf26_classical_limited.htm) | 1 299 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [ESP LTD MH-1000 Evertune Charcoal](https://www.thomann.pl/esp_ltd_mh_1000_evertune_charcoal.htm) | 5 111 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Yamaha CSP-255 B](https://www.thomann.pl/yamaha_csp_255_b.htm) | 10 780 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Kala Satin Mahogany Concert Ukulele](https://www.thomann.pl/kala_satin_mahogany_concert_ukulele.htm) | 259 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Hils HNB3 Black](https://www.thomann.pl/hils_hnb3_black.htm) | 1 444 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Höfner Club Bass Ignition SE Sunburst](https://www.thomann.pl/hoefner_club_bass_ignition_se_sunburst.htm) | 1 444 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
 
 <!-- DASHBOARD:END -->
 

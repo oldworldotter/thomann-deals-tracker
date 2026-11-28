@@ -159,6 +159,10 @@
   "price": 1299.0,
   "removed_at": "2026-11-21T12:59Z"
  },
+ "dixon_pp_pcpd1_precision_coil_pedal.htm": {
+  "price": 1299.0,
+  "removed_at": "2026-11-28T15:59Z"
+ },
  "drumcraft_14_x5_concert_snare_bb.htm": {
   "price": 1699.0,
   "removed_at": "2026-11-19T03:59Z"
@@ -198,6 +202,10 @@
  "epiphone_alex_lifeson_lp_custom_axcess.htm": {
   "price": 4399.0,
   "removed_at": "2026-11-17T18:59Z"
+ },
+ "epiphone_broadway_wine_red.htm": {
+  "price": 2959.0,
+  "removed_at": "2026-11-28T15:59Z"
  },
  "epiphone_j_200_all_solid_ag_viper_blue.htm": {
   "price": 3750.0,
@@ -366,6 +374,10 @@
  "gibson_sj_200_standard_tri_burst.htm": {
   "price": 17190.0,
   "removed_at": "2026-11-18T15:59Z"
+ },
+ "gravity_ms_4322_b_microphone_stand.htm": {
+  "price": 198.0,
+  "removed_at": "2026-11-28T15:59Z"
  },
  "gretsch_drums_14_x65_cat._bubinga_maple.htm": {
   "price": 875.0,
@@ -547,6 +559,10 @@
   "price": 4333.0,
   "removed_at": "2026-11-17T18:59Z"
  },
+ "larry_carlton_l3_p90_tobacco_sunburst.htm": {
+  "price": 1299.0,
+  "removed_at": "2026-11-28T15:59Z"
+ },
  "larry_carlton_s5_hss_car.htm": {
   "price": 1755.0,
   "removed_at": "2026-11-24T22:00Z"
@@ -642,6 +658,10 @@
  "maybach_lester_havanna_tobacco_58_aged.htm": {
   "price": 8698.0,
   "removed_at": "2026-11-25T13:00Z"
+ },
+ "meze_audio_105_silva.htm": {
+  "price": 1666.0,
+  "removed_at": "2026-11-28T15:59Z"
  },
  "midas_dl32.htm": {
   "price": 4499.0,
@@ -771,6 +791,10 @@
   "price": 19790.0,
   "removed_at": "2026-11-24T22:00Z"
  },
+ "prs_pauls_guitar_mango_ltd_ch.htm": {
+  "price": 21490.0,
+  "removed_at": "2026-11-28T15:59Z"
+ },
  "prs_s2_mira_594_platinum_metallic.htm": {
   "price": 8333.0,
   "removed_at": "2026-11-27T15:59Z"
@@ -802,6 +826,10 @@
  "rane_system_one.htm": {
   "price": 9099.0,
   "removed_at": "2026-11-19T12:59Z"
+ },
+ "recording_king_rds_9_12_ts_12_string.htm": {
+  "price": 659.0,
+  "removed_at": "2026-11-28T15:59Z"
  },
  "recording_king_rm_994e_ac_cutaway.htm": {
   "price": 2899.0,
@@ -866,6 +894,10 @@
  "sela_se_002a_casela_satin_nut_cajon.htm": {
   "price": 599.0,
   "removed_at": "2026-11-24T12:59Z"
+ },
+ "sela_se_060_varios_bundle_red.htm": {
+  "price": 525.0,
+  "removed_at": "2026-11-28T15:59Z"
  },
  "sela_se_241_kalimba_black_10.htm": {
   "price": 39.0,
@@ -1202,6 +1234,10 @@
  "yamaha_tag1_e_translucent_black.htm": {
   "price": 2599.0,
   "removed_at": "2026-11-25T18:59Z"
+ },
+ "yamaha_tag3_c_sandburst.htm": {
+  "price": 5555.0,
+  "removed_at": "2026-11-28T15:59Z"
  },
  "yamaha_tas3_c_natural.htm": {
   "price": 5899.0,
