@@ -3,6 +3,10 @@
   "price": 3499.0,
   "removed_at": "2026-11-28T01:00Z"
  },
+ "alesis_strata_prime_e_drum_kit.htm": {
+  "price": 10333.0,
+  "removed_at": "2026-11-28T21:49Z"
+ },
  "alesis_strike_multipad.htm": {
   "price": 1990.0,
   "removed_at": "2026-11-22T00:59Z"
@@ -538,6 +542,10 @@
  "korg_pa_1000.htm": {
   "price": 7499.0,
   "removed_at": "2026-11-26T18:59Z"
+ },
+ "kramer_guitars_d_1_bass_case.htm": {
+  "price": 333.0,
+  "removed_at": "2026-11-28T21:49Z"
  },
  "lakland_skyline_44_01_4_string_3tsb.htm": {
   "price": 3499.0,
@@ -1107,6 +1115,14 @@
   "price": 775.0,
   "removed_at": "2026-11-27T12:59Z"
  },
+ "terre_djembe_carved_dragon_40cm.htm": {
+  "price": 172.0,
+  "removed_at": "2026-11-28T21:49Z"
+ },
+ "terre_djembe_carved_dragon_50cm.htm": {
+  "price": 259.0,
+  "removed_at": "2026-11-28T21:49Z"
+ },
  "terre_shaman_drum_goat_skin.htm": {
   "price": 299.0,
   "removed_at": "2026-11-27T00:59Z"
@@ -1214,6 +1230,10 @@
  "yamaha_cg102_nt.htm": {
   "price": 899.0,
   "removed_at": "2026-11-25T21:59Z"
+ },
+ "yamaha_cgs102.htm": {
+  "price": 449.0,
+  "removed_at": "2026-11-28T21:49Z"
  },
  "yamaha_ez_310.htm": {
   "price": 722.0,

@@ -945,27 +945,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/alesis_samplepad_4.htm"
  },
- "alesis_strata_prime_e_drum_kit.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-24T09:59Z",
-  "id": "alesis_strata_prime_e_drum_kit.htm",
-  "last_change": "2026-11-27T15:59Z",
-  "last_seen": "2026-11-28T15:59Z",
-  "max_price": 10333.0,
-  "min_price": 10333.0,
-  "missing_runs": 1,
-  "name": "Alesis Strata Prime E-Drum Kit",
-  "price": 10333.0,
-  "ref_price": null,
-  "reported_price": 10333.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny za 1–2 tygodnie",
-  "stock_state": "delayed",
-  "url": "https://www.thomann.pl/alesis_strata_prime_e_drum_kit.htm"
- },
  "alesis_strike_amp_8_mk2.htm": {
   "badge": "",
   "discount": null,
@@ -4279,6 +4258,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/chauvet_dj_gigbar_move_ils.htm"
  },
+ "cherry_audio_cr_78_drum_machine.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-11-28T21:49Z",
+  "id": "cherry_audio_cr_78_drum_machine.htm",
+  "last_change": "2026-11-28T21:49Z",
+  "max_price": 119.0,
+  "min_price": 119.0,
+  "missing_runs": 0,
+  "name": "Cherry Audio CR-78 Drum Machine",
+  "price": 119.0,
+  "ref_price": null,
+  "reported_price": 119.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Pobierz licencję",
+  "stock_state": "download",
+  "url": "https://www.thomann.pl/cherry_audio_cr_78_drum_machine.htm"
+ },
  "cherry_audio_dco_106_polyphonic_synth.htm": {
   "badge": "",
   "discount": null,
@@ -4318,6 +4317,26 @@
   "stock": "Pobierz licencję",
   "stock_state": "download",
   "url": "https://www.thomann.pl/cherry_audio_gx_80_synthesizer.htm"
+ },
+ "cherry_audio_mercury_8.htm": {
+  "badge": "",
+  "discount": 48,
+  "first_seen": "2026-11-28T21:49Z",
+  "id": "cherry_audio_mercury_8.htm",
+  "last_change": "2026-11-28T21:49Z",
+  "max_price": 155.0,
+  "min_price": 155.0,
+  "missing_runs": 0,
+  "name": "Cherry Audio Mercury-8",
+  "price": 155.0,
+  "ref_price": 299.0,
+  "reported_price": 155.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Pobierz licencję",
+  "stock_state": "download",
+  "url": "https://www.thomann.pl/cherry_audio_mercury_8.htm"
  },
  "cherry_audio_minimode_synthesizer.htm": {
   "badge": "",
@@ -7186,7 +7205,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "evans_g2_fusion_2_set_clear.htm",
-  "last_change": "2026-11-24T06:59Z",
+  "last_change": "2026-11-28T21:49Z",
   "max_price": 233.0,
   "min_price": 229.0,
   "missing_runs": 0,
@@ -7197,8 +7216,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 2–3 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/evans_g2_fusion_2_set_clear.htm"
  },
  "evans_hybrid_sensory_e_kit_bundle.htm": {
@@ -9030,9 +9049,10 @@
   "first_seen": "2026-11-19T16:00Z",
   "id": "friedman_amplification_runt_20_head.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-28T19:00Z",
   "max_price": 5899.0,
   "min_price": 5799.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Friedman Runt-20 Head",
   "price": 5899.0,
   "ref_price": null,
@@ -11329,7 +11349,7 @@
   "discount": 10,
   "first_seen": "2026-11-25T18:59Z",
   "id": "harley_benton_fusion_t_ii_hh_rw_otc.htm",
-  "last_change": "2026-11-25T18:59Z",
+  "last_change": "2026-11-28T21:49Z",
   "max_price": 1766.0,
   "min_price": 1766.0,
   "missing_runs": 0,
@@ -11340,8 +11360,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_fusion_t_ii_hh_rw_otc.htm"
  },
  "harley_benton_fxl8_pro.htm": {
@@ -12249,7 +12269,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_rg_junior_bk_bundle_2.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-28T21:49Z",
   "max_price": 615.0,
   "min_price": 599.0,
   "missing_runs": 0,
@@ -12260,8 +12280,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_rg_junior_bk_bundle_2.htm"
  },
  "harley_benton_rg_junior_bk_w_marshall_mg10g.htm": {
@@ -12269,7 +12289,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_rg_junior_bk_w_marshall_mg10g.htm",
-  "last_change": "2026-11-23T06:59Z",
+  "last_change": "2026-11-28T21:49Z",
   "max_price": 699.0,
   "min_price": 698.0,
   "missing_runs": 0,
@@ -12280,8 +12300,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_rg_junior_bk_w_marshall_mg10g.htm"
  },
  "harley_benton_rg_junior_w_soran_tiny_stomp.htm": {
@@ -12289,7 +12309,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_rg_junior_w_soran_tiny_stomp.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-28T21:49Z",
   "max_price": 615.0,
   "min_price": 599.0,
   "missing_runs": 0,
@@ -12300,8 +12320,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_rg_junior_w_soran_tiny_stomp.htm"
  },
  "harley_benton_sc_200_bk_student_serie_bundle.htm": {
@@ -12409,7 +12429,7 @@
   "discount": 13,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_sc_custom_iii_baritone_ab.htm",
-  "last_change": "2026-11-27T15:59Z",
+  "last_change": "2026-11-28T21:49Z",
   "max_price": 1299.0,
   "min_price": 1299.0,
   "missing_runs": 0,
@@ -12420,8 +12440,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_sc_custom_iii_baritone_ab.htm"
  },
  "harley_benton_sc_custom_iii_gold_top.htm": {
@@ -13569,7 +13589,7 @@
   "discount": 23,
   "first_seen": "2026-11-16T10:55Z",
   "id": "hils_next_hn3_black.htm",
-  "last_change": "2026-11-27T15:59Z",
+  "last_change": "2026-11-28T21:49Z",
   "max_price": 1599.0,
   "min_price": 1599.0,
   "missing_runs": 0,
@@ -13580,8 +13600,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/hils_next_hn3_black.htm"
  },
  "hils_next_hn3_ivory_lh.htm": {
@@ -16685,27 +16705,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/korg_kronos_73_609233.htm"
  },
- "kramer_guitars_d_1_bass_case.htm": {
-  "badge": "",
-  "discount": 37,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "kramer_guitars_d_1_bass_case.htm",
-  "last_change": "2026-11-25T18:59Z",
-  "last_seen": "2026-11-28T15:59Z",
-  "max_price": 333.0,
-  "min_price": 333.0,
-  "missing_runs": 1,
-  "name": "Kramer Guitars D-1 Bass Case",
-  "price": 333.0,
-  "ref_price": 525.0,
-  "reported_price": 333.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/kramer_guitars_d_1_bass_case.htm"
- },
  "krk_kreate_3.htm": {
   "badge": "",
   "discount": null,
@@ -19354,9 +19353,10 @@
   "first_seen": "2026-11-26T12:57Z",
   "id": "martin_guitars_00028_sunburst_lh.htm",
   "last_change": "2026-11-26T12:57Z",
+  "last_seen": "2026-11-28T19:00Z",
   "max_price": 16290.0,
   "min_price": 16290.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Martin Guitar 00028 Sunburst LH",
   "price": 16290.0,
   "ref_price": 20490.0,
@@ -20458,9 +20458,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "mooer_stereo_looper_x2.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-28T19:00Z",
   "max_price": 318.0,
   "min_price": 315.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Mooer Stereo Looper X2",
   "price": 318.0,
   "ref_price": null,
@@ -24504,9 +24505,10 @@
   "first_seen": "2026-11-18T15:59Z",
   "id": "schlagwerk_cp2sone_spl_birch_flame.htm",
   "last_change": "2026-11-25T21:59Z",
+  "last_seen": "2026-11-28T19:00Z",
   "max_price": 748.0,
   "min_price": 738.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Schlagwerk CP2SONE SPL Birch Flame",
   "price": 748.0,
   "ref_price": null,
@@ -25324,7 +25326,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "shure_mv7_plus.htm",
-  "last_change": "2026-11-25T09:59Z",
+  "last_change": "2026-11-28T21:49Z",
   "max_price": 1299.0,
   "min_price": 1290.0,
   "missing_runs": 0,
@@ -25335,8 +25337,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 1–2 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/shure_mv7_plus.htm"
  },
  "shure_mv7i_mv7x_bundle.htm": {
@@ -29562,48 +29564,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/tegeler_creme_green.htm"
  },
- "terre_djembe_carved_dragon_40cm.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T18:17Z",
-  "id": "terre_djembe_carved_dragon_40cm.htm",
-  "last_change": "2026-11-26T10:00Z",
-  "last_seen": "2026-11-28T15:59Z",
-  "max_price": 172.0,
-  "min_price": 169.0,
-  "missing_runs": 1,
-  "name": "Terre Djembe Carved Dragon 40cm",
-  "price": 172.0,
-  "ref_price": null,
-  "reported_price": 172.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/terre_djembe_carved_dragon_40cm.htm"
- },
- "terre_djembe_carved_dragon_50cm.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T15:59Z",
-  "id": "terre_djembe_carved_dragon_50cm.htm",
-  "last_change": "2026-11-26T10:00Z",
-  "last_seen": "2026-11-28T15:59Z",
-  "max_price": 259.0,
-  "min_price": 255.0,
-  "missing_runs": 1,
-  "name": "Terre Djembe Carved Dragon 50cm",
-  "price": 259.0,
-  "ref_price": null,
-  "reported_price": 259.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/terre_djembe_carved_dragon_50cm.htm"
- },
  "terre_djembe_carved_dragon_60cm.htm": {
   "badge": "",
   "discount": null,
@@ -31750,9 +31710,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "thon_multiflex_2he_modulrack_45.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-28T19:00Z",
   "max_price": 519.0,
   "min_price": 511.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Thon Multiflex 2U Modulrack 45",
   "price": 519.0,
   "ref_price": null,
@@ -32531,9 +32492,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "valeton_dapper_bass_mini.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-28T19:00Z",
   "max_price": 288.0,
   "min_price": 279.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Valeton Dapper Bass Mini",
   "price": 288.0,
   "ref_price": null,
@@ -34085,27 +34047,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/yamaha_c_3_x_pe_grand_piano.htm"
- },
- "yamaha_cgs102.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "yamaha_cgs102.htm",
-  "last_change": "2026-11-20T18:59Z",
-  "last_seen": "2026-11-28T15:59Z",
-  "max_price": 449.0,
-  "min_price": 444.0,
-  "missing_runs": 1,
-  "name": "Yamaha CGS102A",
-  "price": 449.0,
-  "ref_price": null,
-  "reported_price": 449.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/yamaha_cgs102.htm"
  },
  "yamaha_clp_875_b.htm": {
   "badge": "",
