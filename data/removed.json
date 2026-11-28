@@ -147,6 +147,10 @@
   "price": 3699.0,
   "removed_at": "2026-11-19T18:27Z"
  },
+ "darkglass_microtubes_x_ultra.htm": {
+  "price": 1738.0,
+  "removed_at": "2026-11-28T19:00Z"
+ },
  "db_technologies_opera_12.htm": {
   "price": 1650.0,
   "removed_at": "2026-11-27T12:59Z"
@@ -427,6 +431,10 @@
   "price": 129.0,
   "removed_at": "2026-11-27T21:59Z"
  },
+ "hils_hnb5_ivory.htm": {
+  "price": 1955.0,
+  "removed_at": "2026-11-28T19:00Z"
+ },
  "hils_hnb5_sunburst.htm": {
   "price": 1739.0,
   "removed_at": "2026-11-17T18:59Z"
@@ -502,6 +510,10 @@
  "kala_ka_15s_blk_mahogany_soprano.htm": {
   "price": 171.0,
   "removed_at": "2026-11-27T12:59Z"
+ },
+ "kala_ka_20ce_concert_ukulele.htm": {
+  "price": 215.0,
+  "removed_at": "2026-11-28T19:00Z"
  },
  "kala_ka_c_rw_mahogany_concert.htm": {
   "price": 299.0,
@@ -582,6 +594,10 @@
  "litecraft_beamx.12.htm": {
   "price": 1299.0,
   "removed_at": "2026-11-16T19:34Z"
+ },
+ "lp_8_timbale_cowbell_cuban_flag.htm": {
+  "price": 127.0,
+  "removed_at": "2026-11-28T19:00Z"
  },
  "luxibel_b_expo_100_mww_bundle.htm": {
   "price": 1535.0,
@@ -1059,6 +1075,10 @@
   "price": 259.0,
   "removed_at": "2026-11-26T18:59Z"
  },
+ "synergy_marshall_jmp_preamp.htm": {
+  "price": 1666.0,
+  "removed_at": "2026-11-28T19:00Z"
+ },
  "takamine_ef341sc_w_softcase.htm": {
   "price": 5699.0,
   "removed_at": "2026-11-26T18:59Z"
@@ -1234,6 +1254,10 @@
  "yamaha_tag1_e_translucent_black.htm": {
   "price": 2599.0,
   "removed_at": "2026-11-25T18:59Z"
+ },
+ "yamaha_tag3_c_natural.htm": {
+  "price": 5555.0,
+  "removed_at": "2026-11-28T19:00Z"
  },
  "yamaha_tag3_c_sandburst.htm": {
   "price": 5555.0,

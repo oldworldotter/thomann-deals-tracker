@@ -3,38 +3,75 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-28 16:59 CET · **1779** deals tracked of 1779 advertised · checks every **3 h**
+**Last check:** 2026-11-28 20:00 CET · **1774** deals tracked of 1774 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-❌ 9 removed deals · 📦 6 stock changes → [full report](changes/2026-11-28T1559Z.md)
+❌ 6 removed deals · 📈 519 price increases · 🏷️ 226 discount changes · 📦 14 stock changes → [full report](changes/2026-11-28T1900Z.md)
 
-### ❌ Removed deals (9)
+### ❌ Removed deals (6)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [Dixon PP-PCPD1 Precision Coil Pedal](https://www.thomann.pl/dixon_pp_pcpd1_precision_coil_pedal.htm) | 1 299 zł | ‑37% | 2 075 zł | Dostępny w magazynie |  |
-| [Meze Audio 105 Silva](https://www.thomann.pl/meze_audio_105_silva.htm) | 1 666 zł | ‑24% | 2 190 zł | Dostępny w magazynie |  |
-| [Recording King RDS-9-12-TS 12 String](https://www.thomann.pl/recording_king_rds_9_12_ts_12_string.htm) | 659 zł | ‑20% | 822 zł | Dostępny w magazynie |  |
-| [Yamaha TAG3 C Sandburst](https://www.thomann.pl/yamaha_tag3_c_sandburst.htm) | 5 555 zł | ‑16% | 6 599 zł | Dostępny w magazynie |  |
-| [Larry Carlton L3 P90 Tobacco Sunburst](https://www.thomann.pl/larry_carlton_l3_p90_tobacco_sunburst.htm) | 1 299 zł | ‑13% | 1 499 zł | Dostępny w magazynie |  |
-| [Epiphone Broadway Wine Red](https://www.thomann.pl/epiphone_broadway_wine_red.htm) | 2 959 zł |  |  | Dostępny w magazynie |  |
-| [Gravity MS 4322 B Microphone Stand](https://www.thomann.pl/gravity_ms_4322_b_microphone_stand.htm) | 198 zł |  |  | Dostępny w magazynie | GIVEAWAY |
-| [PRS Paul's Guitar Mango LTD CH](https://www.thomann.pl/prs_pauls_guitar_mango_ltd_ch.htm) | 21 490 zł |  |  | Dostępny w magazynie | GIVEAWAY |
-| [Sela SE 060 Varios Bundle red](https://www.thomann.pl/sela_se_060_varios_bundle_red.htm) | 525 zł |  |  | Dostępny w magazynie |  |
+| [Yamaha TAG3 C Natural](https://www.thomann.pl/yamaha_tag3_c_natural.htm) | 5 555 zł | ‑23% | 7 190 zł | Dostępny w magazynie |  |
+| [Darkglass Microtubes X Ultra](https://www.thomann.pl/darkglass_microtubes_x_ultra.htm) | 1 738 zł |  |  | Dostępny w magazynie |  |
+| [Hils HNB5 Ivory](https://www.thomann.pl/hils_hnb5_ivory.htm) | 1 955 zł |  |  | Dostępny w magazynie |  |
+| [Kala KA-20CE Concert Ukulele](https://www.thomann.pl/kala_ka_20ce_concert_ukulele.htm) | 215 zł |  |  | Dostępny za 1–2 tygodnie |  |
+| [LP 8" Timbale Cowbell Cuban Flag](https://www.thomann.pl/lp_8_timbale_cowbell_cuban_flag.htm) | 127 zł |  |  | Dostępny w magazynie |  |
+| [Synergy Marshall JMP Preamp](https://www.thomann.pl/synergy_marshall_jmp_preamp.htm) | 1 666 zł |  |  | Dostępny w magazynie |  |
 
-### 📦 Stock changes (6)
+### 📈 Price increases (519)
+
+| Product | Was | Now | Change | Discount | 30-day best | Stock |
+|---|--:|--:|--:|--:|--:|---|
+| [Sennheiser EW-D 935-S Q1-6](https://www.thomann.pl/sennheiser_ew_d_935_s_q1_6.htm) | 2 799 zł | **2 890 zł** | +3.3% |  |  | Dostępny w magazynie |
+| [Höfner HCT-Leader](https://www.thomann.pl/hoefner_hct_leader.htm) | 1 499 zł | **1 548 zł** | +3.3% |  |  | Krótki czas oczekiwania (zazwyczaj 2-5 dni) |
+| [Flyht Pro Case Universal 2 / 120cm](https://www.thomann.pl/flyht_pro_case_universal_2_120cm.htm) | 1 499 zł | **1 548 zł** | +3.3% |  |  | Dostępny w magazynie |
+| [Toontrack Superior Drummer 3 Bundle](https://www.thomann.pl/toontrack_superior_drummer_3_bundle.htm) | 1 499 zł | **1 548 zł** | +3.3% |  |  | Pobierz licencję |
+| [JBL EON715](https://www.thomann.pl/jbl_eon715.htm) | 2 099 zł | **2 169 zł** | +3.3% |  |  | Dostępny w magazynie |
+| [Eventide H9 Harmonizer Gen 2](https://www.thomann.pl/eventide_h9_harmonizer_gen_2.htm) | 2 799 zł | **2 890 zł** | +3.3% |  |  | Dostępny w magazynie |
+| [Harley Benton HBCE 990RD Electric Cello](https://www.thomann.pl/harley_benton_hbce_990rd_electric_cello.htm) | 1 499 zł | **1 548 zł** | +3.3% |  |  | Krótki czas oczekiwania (zazwyczaj 2-5 dni) |
+| [Harley Benton Amp Iso 2](https://www.thomann.pl/harley_benton_amp_iso_2.htm) | 189 zł | **195 zł** | +3.2% |  |  | Dostępny w magazynie |
+| [Kala Ukadelic Bamboo Ukulele Sop.](https://www.thomann.pl/kala_ukadelic_bamboo_ukulele_sop.htm) | 95 zł | **98 zł** | +3.2% |  |  | Dostępny w magazynie |
+| [Flamma FX20 Modeling Headphone Amp](https://www.thomann.pl/flamma_fx20_modeling_headphone_amp.htm) | 189 zł | **195 zł** | +3.2% |  |  | Dostępny w magazynie |
+
+…and 509 more in the full report.
+
+### 🏷️ Discount changes (226)
+
+| Product | Price | Discount was | Discount now |
+|---|--:|--:|--:|
+| [Millenium MPS-1000 E-Drum Set](https://www.thomann.pl/millenium_mps_1000_e_drum_set.htm) | 3 999 zł | -10% | **none** |
+| [Odisei Music Travel Sax 2 Black](https://www.thomann.pl/odisei_music_travel_sax_2_black.htm) | 2 499 zł | -14% | **none** |
+| [Sennheiser EW-D 935-S Q1-6](https://www.thomann.pl/sennheiser_ew_d_935_s_q1_6.htm) | 2 890 zł | -9% | **none** |
+| [Buffet Crampon Prodige Bb-Clarinet 17/6](https://www.thomann.pl/buffet_crampon_prodige_bb_clarinet_17_6.htm) | 2 333 zł | -10% | **none** |
+| [Höfner HLE-PLF26 Classical Limited](https://www.thomann.pl/hoefner_hle_plf26_classical_limited.htm) | 1 299 zł | -24% | **-25%** |
+| [Millenium MPS-750X E-Drum Mesh Set](https://www.thomann.pl/millenium_mps_750x_e_drum_mesh_set.htm) | 1 999 zł | -10% | **none** |
+| [Hils Next HN6 Ultra Violet](https://www.thomann.pl/hils_next_hn6_ultra_violet.htm) | 2 599 zł | -29% | **-30%** |
+| [ASM Hydrasynth Desktop](https://www.thomann.pl/asm_hydrasynth_desktop.htm) | 3 099 zł | -9% | **-10%** |
+| [Steven Slate Audio VSX Immersion One](https://www.thomann.pl/steven_slate_audio_vsx_immersion_one.htm) | 2 555 zł | -31% | **none** |
+| [Line6 HX Stomp](https://www.thomann.pl/line6_hx_stomp.htm) | 2 222 zł | -15% | **none** |
+
+…and 216 more in the full report.
+
+### 📦 Stock changes (14)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Höfner HLE-PLF26 Classical Limited](https://www.thomann.pl/hoefner_hle_plf26_classical_limited.htm) | 1 299 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [ESP LTD MH-1000 Evertune Charcoal](https://www.thomann.pl/esp_ltd_mh_1000_evertune_charcoal.htm) | 5 111 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Yamaha CSP-255 B](https://www.thomann.pl/yamaha_csp_255_b.htm) | 10 780 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Kala Satin Mahogany Concert Ukulele](https://www.thomann.pl/kala_satin_mahogany_concert_ukulele.htm) | 259 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Hils HNB3 Black](https://www.thomann.pl/hils_hnb3_black.htm) | 1 444 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Höfner Club Bass Ignition SE Sunburst](https://www.thomann.pl/hoefner_club_bass_ignition_se_sunburst.htm) | 1 444 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Neumann U87 Ai Studio Set mt](https://www.thomann.pl/neumann_u87_ai_studio_set_mt.htm) | 13 890 zł | Dostępny w magazynie | **Dostępny za 3–4 tygodnie** |
+| [DrumCraft 14"x5,5" Vanguard Snare Alu.](https://www.thomann.pl/drumcraft_14_x55_vanguard_snare_alu.htm) | 699 zł | Dostępny w magazynie | **Dostępny za 10–13 tygodnie** |
+| [Harley Benton ST-Modern Plus HH Purple MT](https://www.thomann.pl/harley_benton_st_modern_plus_hh_purple_mt.htm) | 1 545 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Harley Benton SC-Custom Plus EMG BCF](https://www.thomann.pl/harley_benton_sc_custom_plus_emg_bcf.htm) | 1 990 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Hotone Ampero II Stage](https://www.thomann.pl/hotone_ampero_ii_stage.htm) | 2 199 zł | Dostępny w magazynie | **Dostępny za 4–5 tygodnie** |
+| [Harley Benton CLF-50E Jade Metallic](https://www.thomann.pl/harley_benton_clf_50e_jade_metallic.htm) | 798 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Laserworld EL-230RGB MKII](https://www.thomann.pl/laserworld_el_230rgb_mkii.htm) | 555 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Ape Labs ApeLight Maxi V2 VV TP 6 SB C](https://www.thomann.pl/ape_labs_apelight_maxi_v2_vv_tp_6_sb_c.htm) | 7 290 zł | Dostępny w magazynie | **Dostępny za 3–4 tygodnie** |
+| [Harley Benton HBV 870LH/WH Electric Violin](https://www.thomann.pl/harley_benton_hbv_870lh_wh_electric_violin.htm) | 569 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Harley Benton S-620 TR Rock Series](https://www.thomann.pl/harley_benton_hbms620tr_egitarre.htm) | 659 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+
+…and 4 more in the full report.
 
 <!-- DASHBOARD:END -->
 
