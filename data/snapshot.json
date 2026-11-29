@@ -2966,7 +2966,6 @@
   "ref_price": null,
   "reported_price": 798.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert",
    "Wyróżnione okazje"
   ],
@@ -3683,9 +3682,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "breedlove_rainforest_s_concert_bg_lh_ce.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-28T21:49Z",
   "max_price": 1769.0,
   "min_price": 1745.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Breedlove Rainforest S Concert BG LH CE",
   "price": 1769.0,
   "ref_price": null,
@@ -5144,9 +5144,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "dean_guitars_kerry_king_overlord_x_gmgy.htm",
   "last_change": "2026-11-20T21:59Z",
+  "last_seen": "2026-11-28T21:49Z",
   "max_price": 2444.0,
   "min_price": 2399.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Dean Guitars Kerry King Overlord X GMGY",
   "price": 2444.0,
   "ref_price": null,
@@ -7786,9 +7787,10 @@
   "first_seen": "2026-11-25T18:59Z",
   "id": "fender_am_pro_hss_strat_mn_ow.htm",
   "last_change": "2026-11-25T18:59Z",
+  "last_seen": "2026-11-28T21:49Z",
   "max_price": 8599.0,
   "min_price": 8599.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Fender Am Pro HSS Strat MN OW",
   "price": 8599.0,
   "ref_price": 9333.0,
@@ -8046,9 +8048,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "fischer_amps_fa_666.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-28T21:49Z",
   "max_price": 2555.0,
   "min_price": 2499.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Fischer Amps FA 666",
   "price": 2555.0,
   "ref_price": null,
@@ -9042,27 +9045,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/focusrite_vocaster_two.htm"
- },
- "friedman_amplification_runt_20_head.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-19T16:00Z",
-  "id": "friedman_amplification_runt_20_head.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-28T19:00Z",
-  "max_price": 5899.0,
-  "min_price": 5799.0,
-  "missing_runs": 1,
-  "name": "Friedman Runt-20 Head",
-  "price": 5899.0,
-  "ref_price": null,
-  "reported_price": 5899.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/friedman_amplification_runt_20_head.htm"
  },
  "friedman_ir_d_black_silver_red_ltd.htm": {
   "badge": "",
@@ -16131,9 +16113,10 @@
   "first_seen": "2026-11-25T18:59Z",
   "id": "kala_ka_cm_c_curly_mango_concert.htm",
   "last_change": "2026-11-25T18:59Z",
+  "last_seen": "2026-11-28T21:49Z",
   "max_price": 438.0,
   "min_price": 438.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Kala KA-CM-C Curly Mango Concert",
   "price": 438.0,
   "ref_price": 1190.0,
@@ -17750,7 +17733,7 @@
   "discount": null,
   "first_seen": "2026-11-18T18:17Z",
   "id": "light_rider_lr512_wifi_dmx_interface.htm",
-  "last_change": "2026-11-25T18:59Z",
+  "last_change": "2026-11-29T00:59Z",
   "max_price": 835.0,
   "min_price": 825.0,
   "missing_runs": 0,
@@ -17761,8 +17744,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/light_rider_lr512_wifi_dmx_interface.htm"
  },
  "line6_helix_guitar_processor.htm": {
@@ -19347,27 +19330,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/martin_guitar_sce_all_satin_black_bs.htm"
  },
- "martin_guitars_00028_sunburst_lh.htm": {
-  "badge": "",
-  "discount": 20,
-  "first_seen": "2026-11-26T12:57Z",
-  "id": "martin_guitars_00028_sunburst_lh.htm",
-  "last_change": "2026-11-26T12:57Z",
-  "last_seen": "2026-11-28T19:00Z",
-  "max_price": 16290.0,
-  "min_price": 16290.0,
-  "missing_runs": 1,
-  "name": "Martin Guitar 00028 Sunburst LH",
-  "price": 16290.0,
-  "ref_price": 20490.0,
-  "reported_price": 16290.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/martin_guitars_00028_sunburst_lh.htm"
- },
  "martin_guitars_000_x2e_lh.htm": {
   "badge": "",
   "discount": null,
@@ -20452,27 +20414,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/mooer_hornet_15i_modeling_amp_black.htm"
  },
- "mooer_stereo_looper_x2.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "mooer_stereo_looper_x2.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-28T19:00Z",
-  "max_price": 318.0,
-  "min_price": 315.0,
-  "missing_runs": 1,
-  "name": "Mooer Stereo Looper X2",
-  "price": 318.0,
-  "ref_price": null,
-  "reported_price": 318.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/mooer_stereo_looper_x2.htm"
- },
  "mooer_stomplate_mini_pb10_pedalboard.htm": {
   "badge": "",
   "discount": null,
@@ -21109,7 +21050,7 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
+  "stock": "dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/nano_modules_quart.htm"
  },
@@ -22140,7 +22081,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "nuvo_jsax_saxophon_black_black.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-29T00:59Z",
   "max_price": 355.0,
   "min_price": 349.0,
   "missing_runs": 0,
@@ -22151,8 +22092,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/nuvo_jsax_saxophon_black_black.htm"
  },
  "nux_amp_academy_stomp.htm": {
@@ -24505,10 +24446,9 @@
   "first_seen": "2026-11-18T15:59Z",
   "id": "schlagwerk_cp2sone_spl_birch_flame.htm",
   "last_change": "2026-11-25T21:59Z",
-  "last_seen": "2026-11-28T19:00Z",
   "max_price": 748.0,
   "min_price": 738.0,
-  "missing_runs": 1,
+  "missing_runs": 0,
   "name": "Schlagwerk CP2SONE SPL Birch Flame",
   "price": 748.0,
   "ref_price": null,
@@ -25536,6 +25476,7 @@
   "ref_price": null,
   "reported_price": 2333.0,
   "sections": [
+   "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert",
    "Wyróżnione okazje"
   ],
@@ -26749,7 +26690,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "ssl_connex.htm",
-  "last_change": "2026-11-27T18:59Z",
+  "last_change": "2026-11-29T00:59Z",
   "max_price": 119.0,
   "min_price": 118.0,
   "missing_runs": 0,
@@ -26760,8 +26701,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/ssl_connex.htm"
  },
  "ssl_fusion_vintage_drive.htm": {
@@ -28589,7 +28530,7 @@
   "discount": null,
   "first_seen": "2026-11-26T16:00Z",
   "id": "supro_delta_king_12_tbc.htm",
-  "last_change": "2026-11-26T16:00Z",
+  "last_change": "2026-11-29T00:59Z",
   "max_price": 1769.0,
   "min_price": 1769.0,
   "missing_runs": 0,
@@ -28600,8 +28541,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/supro_delta_king_12_tbc.htm"
  },
  "swiff_audio_s100.htm": {
@@ -29170,9 +29111,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "takamine_gd93ce_nat_2.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-28T21:49Z",
   "max_price": 2390.0,
   "min_price": 2333.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Takamine GD93CE-NAT",
   "price": 2390.0,
   "ref_price": null,
@@ -31710,10 +31652,9 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "thon_multiflex_2he_modulrack_45.htm",
   "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-28T19:00Z",
   "max_price": 519.0,
   "min_price": 511.0,
-  "missing_runs": 1,
+  "missing_runs": 0,
   "name": "Thon Multiflex 2U Modulrack 45",
   "price": 519.0,
   "ref_price": null,
@@ -32492,10 +32433,9 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "valeton_dapper_bass_mini.htm",
   "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-28T19:00Z",
   "max_price": 288.0,
   "min_price": 279.0,
-  "missing_runs": 1,
+  "missing_runs": 0,
   "name": "Valeton Dapper Bass Mini",
   "price": 288.0,
   "ref_price": null,
@@ -35229,8 +35169,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/yamaha_yfl_372.htm"
  },
  "yamaha_ysl448ge.htm": {

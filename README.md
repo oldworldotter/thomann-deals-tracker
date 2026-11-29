@@ -3,43 +3,30 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-28 22:49 CET · **1770** deals tracked of 1774 advertised · checks every **3 h**
+**Last check:** 2026-11-29 01:59 CET · **1767** deals tracked of 1768 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-🆕 2 new deals · ❌ 5 removed deals · 📦 8 stock changes → [full report](changes/2026-11-28T2149Z.md)
+❌ 3 removed deals · 📦 4 stock changes → [full report](changes/2026-11-29T0059Z.md)
 
-### 🆕 New deals (2)
-
-| Product | Price | Discount | 30-day best | Stock | Badge |
-|---|--:|--:|--:|---|---|
-| [Cherry Audio Mercury-8](https://www.thomann.pl/cherry_audio_mercury_8.htm) | 155 zł | ‑48% | 299 zł | Pobierz licencję |  |
-| [Cherry Audio CR-78 Drum Machine](https://www.thomann.pl/cherry_audio_cr_78_drum_machine.htm) | 119 zł |  |  | Pobierz licencję |  |
-
-### ❌ Removed deals (5)
+### ❌ Removed deals (3)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [Kramer Guitars D-1 Bass Case](https://www.thomann.pl/kramer_guitars_d_1_bass_case.htm) | 333 zł | ‑37% | 525 zł | Dostępny w magazynie |  |
-| [Alesis Strata Prime E-Drum Kit](https://www.thomann.pl/alesis_strata_prime_e_drum_kit.htm) | 10 333 zł |  |  | Dostępny za 1–2 tygodnie |  |
-| [Terre Djembe Carved Dragon 40cm](https://www.thomann.pl/terre_djembe_carved_dragon_40cm.htm) | 172 zł |  |  | Dostępny w magazynie |  |
-| [Terre Djembe Carved Dragon 50cm](https://www.thomann.pl/terre_djembe_carved_dragon_50cm.htm) | 259 zł |  |  | Dostępny w magazynie |  |
-| [Yamaha CGS102A](https://www.thomann.pl/yamaha_cgs102.htm) | 449 zł |  |  | Dostępny w magazynie |  |
+| [Martin Guitar 00028 Sunburst LH](https://www.thomann.pl/martin_guitars_00028_sunburst_lh.htm) | 16 290 zł | ‑20% | 20 490 zł | Dostępny w magazynie |  |
+| [Friedman Runt-20 Head](https://www.thomann.pl/friedman_amplification_runt_20_head.htm) | 5 899 zł |  |  | Dostępny w magazynie |  |
+| [Mooer Stereo Looper X2](https://www.thomann.pl/mooer_stereo_looper_x2.htm) | 318 zł |  |  | Dostępny w magazynie |  |
 
-### 📦 Stock changes (8)
+### 📦 Stock changes (4)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Harley Benton Fusion-T II HH RW OTC](https://www.thomann.pl/harley_benton_fusion_t_ii_hh_rw_otc.htm) | 1 766 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Harley Benton SC-Custom III Baritone AB](https://www.thomann.pl/harley_benton_sc_custom_iii_baritone_ab.htm) | 1 299 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Harley Benton RG Junior BK w/Marshall MG10G](https://www.thomann.pl/harley_benton_rg_junior_bk_w_marshall_mg10g.htm) | 699 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Shure MV7 Plus](https://www.thomann.pl/shure_mv7_plus.htm) | 1 299 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Hils Next HN3 Black](https://www.thomann.pl/hils_next_hn3_black.htm) | 1 599 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Evans G2 Fusion 2 Set clear](https://www.thomann.pl/evans_g2_fusion_2_set_clear.htm) | 233 zł | Dostępny w magazynie | **Dostępny za 2–3 tygodnie** |
-| [Harley Benton RG-Junior w/Soran Tiny Stomp](https://www.thomann.pl/harley_benton_rg_junior_w_soran_tiny_stomp.htm) | 615 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Harley Benton RG-Junior BK Set](https://www.thomann.pl/harley_benton_rg_junior_bk_bundle_2.htm) | 615 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Light Rider LR512 Wifi DMX Interface](https://www.thomann.pl/light_rider_lr512_wifi_dmx_interface.htm) | 835 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Nuvo jSAX Saxophone black 2.0](https://www.thomann.pl/nuvo_jsax_saxophon_black_black.htm) | 355 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [SSL Connex](https://www.thomann.pl/ssl_connex.htm) | 119 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Supro Delta King 12 TBC](https://www.thomann.pl/supro_delta_king_12_tbc.htm) | 1 769 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
 
 <!-- DASHBOARD:END -->
 
