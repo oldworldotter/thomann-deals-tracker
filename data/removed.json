@@ -19,6 +19,10 @@
   "price": 898.0,
   "removed_at": "2026-11-22T21:59Z"
  },
+ "allen_heath_sq7.htm": {
+  "price": 15444.0,
+  "removed_at": "2026-11-29T12:19Z"
+ },
  "alto_truemix_600.htm": {
   "price": 389.0,
   "removed_at": "2026-11-17T12:59Z"
@@ -251,6 +255,10 @@
   "price": 1790.0,
   "removed_at": "2026-11-24T12:59Z"
  },
+ "erica_synths_nightverb.htm": {
+  "price": 1799.0,
+  "removed_at": "2026-11-29T12:19Z"
+ },
  "erica_synths_steampipe.htm": {
   "price": 4090.0,
   "removed_at": "2026-11-29T10:00Z"
@@ -262,6 +270,10 @@
  "esp_e_ii_viper_see_thru_bk_cherry.htm": {
   "price": 8899.0,
   "removed_at": "2026-11-24T15:59Z"
+ },
+ "esp_ec_1000_piezo_qm_stb.htm": {
+  "price": 4499.0,
+  "removed_at": "2026-11-29T12:19Z"
  },
  "esp_ltd_b_205dx_bb.htm": {
   "price": 2150.0,
@@ -358,6 +370,10 @@
  "gibson_es_335_50s_vtb.htm": {
   "price": 13290.0,
   "removed_at": "2026-11-25T21:59Z"
+ },
+ "gibson_es_335_60s_vintage_burst.htm": {
+  "price": 12890.0,
+  "removed_at": "2026-11-29T12:19Z"
  },
  "gibson_hummingbird_standard.htm": {
   "price": 11890.0,

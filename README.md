@@ -3,27 +3,34 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-29 11:00 CET · **1764** deals tracked of 1764 advertised · checks every **3 h**
+**Last check:** 2026-11-29 13:19 CET · **1760** deals tracked of 1760 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-❌ 3 removed deals · 📦 1 stock changes → [full report](changes/2026-11-29T1000Z.md)
+❌ 4 removed deals · 📦 7 stock changes → [full report](changes/2026-11-29T1219Z.md)
 
-### ❌ Removed deals (3)
+### ❌ Removed deals (4)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [ESP LTD EC-1000 FT Black Fluence](https://www.thomann.pl/esp_ltd_ec_01_ft_black_fluence.htm) | 4 990 zł | ‑41% | 8 444 zł | Dostępny w magazynie |  |
-| [Erica Synths Steampipe](https://www.thomann.pl/erica_synths_steampipe.htm) | 4 090 zł | ‑17% | 4 899 zł | Dostępny w magazynie |  |
-| [Alesis Strike Amp 8 MK2](https://www.thomann.pl/alesis_strike_amp_8_mk2.htm) | 999 zł |  |  | Dostępny w magazynie |  |
+| [Allen & Heath SQ7](https://www.thomann.pl/allen_heath_sq7.htm) | 15 444 zł |  |  | Dostępny w magazynie |  |
+| [Erica Synths Nightverb](https://www.thomann.pl/erica_synths_nightverb.htm) | 1 799 zł |  |  | Dostępny w magazynie |  |
+| [ESP LTD EC-1000 Piezo QM STBLK](https://www.thomann.pl/esp_ec_1000_piezo_qm_stb.htm) | 4 499 zł |  |  | Dostępny w magazynie | Deal |
+| [Gibson ES-335 60s Vintage Burst](https://www.thomann.pl/gibson_es_335_60s_vintage_burst.htm) | 12 890 zł |  |  | Dostępny w magazynie |  |
 
-### 📦 Stock changes (1)
+### 📦 Stock changes (7)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [ASM Leviasynth Desktop](https://www.thomann.pl/asm_leviasynth_desktop.htm) | 7 899 zł | Dostępny w magazynie | **wyprzedany** |
+| [Hils Next HN6 Ultra Violet](https://www.thomann.pl/hils_next_hn6_ultra_violet.htm) | 2 599 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Stairville FS-x350 LED Follow Spot Bundle](https://www.thomann.pl/stairville_fs_x350_led_follow_spot_bundle.htm) | 4 159 zł | Dostępny w magazynie | **Dostępny za 2–3 tygodnie** |
+| [Kala Ukadelic Bamboo Ukulele Sop.](https://www.thomann.pl/kala_ukadelic_bamboo_ukulele_sop.htm) | 98 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [SKB iSF4U](https://www.thomann.pl/skb_isf4u.htm) | 1 590 zł | Dostępny w magazynie | **Dostępny za 11–14 tygodnie** |
+| [Hils HNB5 Black](https://www.thomann.pl/hils_hnb5_black.htm) | 2 199 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Kala KA-MRT-BLU-C Concert Ukulele](https://www.thomann.pl/kala_ka_mrt_blu_c_concert_ukulele.htm) | 169 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Torso Electronics T1](https://www.thomann.pl/torso_electronics_t1.htm) | 1 985 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
 
 <!-- DASHBOARD:END -->
 
