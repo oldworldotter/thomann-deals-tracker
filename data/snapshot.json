@@ -2269,6 +2269,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/avolites_t3_wing.htm"
  },
+ "bach_lt_42bog_bbftenorposaune.htm": {
+  "badge": "",
+  "discount": 25,
+  "first_seen": "2026-11-29T04:00Z",
+  "id": "bach_lt_42bog_bbftenorposaune.htm",
+  "last_change": "2026-11-29T04:00Z",
+  "max_price": 15390.0,
+  "min_price": 15390.0,
+  "missing_runs": 0,
+  "name": "Bach LT 42BOG Bb/F-Tenor Trombone",
+  "price": 15390.0,
+  "ref_price": 20390.0,
+  "reported_price": 15390.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/bach_lt_42bog_bbftenorposaune.htm"
+ },
  "bach_tr501_student.htm": {
   "badge": "",
   "discount": 16,
@@ -3676,27 +3696,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/breedlove_pursuit_ex_s_companion_te_ce.htm"
  },
- "breedlove_rainforest_s_concert_bg_lh_ce.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "breedlove_rainforest_s_concert_bg_lh_ce.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-28T21:49Z",
-  "max_price": 1769.0,
-  "min_price": 1745.0,
-  "missing_runs": 1,
-  "name": "Breedlove Rainforest S Concert BG LH CE",
-  "price": 1769.0,
-  "ref_price": null,
-  "reported_price": 1769.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/breedlove_rainforest_s_concert_bg_lh_ce.htm"
- },
  "breedlove_rainforest_s_concert_ce_mb.htm": {
   "badge": "",
   "discount": 25,
@@ -4164,9 +4163,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "chamsys_magicq_mini_connect_bundle.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-29T00:59Z",
   "max_price": 5099.0,
   "min_price": 4999.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "ChamSys MagicQ Mini Connect Bundle",
   "price": 5099.0,
   "ref_price": null,
@@ -5137,27 +5137,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/dbx_286_s.htm"
- },
- "dean_guitars_kerry_king_overlord_x_gmgy.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "dean_guitars_kerry_king_overlord_x_gmgy.htm",
-  "last_change": "2026-11-20T21:59Z",
-  "last_seen": "2026-11-28T21:49Z",
-  "max_price": 2444.0,
-  "min_price": 2399.0,
-  "missing_runs": 1,
-  "name": "Dean Guitars Kerry King Overlord X GMGY",
-  "price": 2444.0,
-  "ref_price": null,
-  "reported_price": 2444.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/dean_guitars_kerry_king_overlord_x_gmgy.htm"
  },
  "denon_dj_prime_4_g2_premium_case_bundle.htm": {
   "badge": "",
@@ -6500,6 +6479,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/epiphone_sg_tribute_plus_cb.htm"
  },
+ "erica_synths_nightverb.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-11-29T04:00Z",
+  "id": "erica_synths_nightverb.htm",
+  "last_change": "2026-11-29T04:00Z",
+  "max_price": 1799.0,
+  "min_price": 1799.0,
+  "missing_runs": 0,
+  "name": "Erica Synths Nightverb",
+  "price": 1799.0,
+  "ref_price": null,
+  "reported_price": 1799.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/erica_synths_nightverb.htm"
+ },
  "erica_synths_razornator.htm": {
   "badge": "",
   "discount": null,
@@ -6519,6 +6518,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/erica_synths_razornator.htm"
+ },
+ "erica_synths_steampipe.htm": {
+  "badge": "",
+  "discount": 17,
+  "first_seen": "2026-11-29T04:00Z",
+  "id": "erica_synths_steampipe.htm",
+  "last_change": "2026-11-29T04:00Z",
+  "max_price": 4090.0,
+  "min_price": 4090.0,
+  "missing_runs": 0,
+  "name": "Erica Synths Steampipe",
+  "price": 4090.0,
+  "ref_price": 4899.0,
+  "reported_price": 4090.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/erica_synths_steampipe.htm"
  },
  "erica_synths_xenodrive.htm": {
   "badge": "",
@@ -6599,6 +6618,27 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/esp_e_ii_ex_nt_bk.htm"
+ },
+ "esp_ec_1000_piezo_qm_stb.htm": {
+  "badge": "Deal",
+  "discount": null,
+  "first_seen": "2026-11-29T04:00Z",
+  "id": "esp_ec_1000_piezo_qm_stb.htm",
+  "last_change": "2026-11-29T04:00Z",
+  "max_price": 4499.0,
+  "min_price": 4499.0,
+  "missing_runs": 0,
+  "name": "ESP LTD EC-1000 Piezo QM STBLK",
+  "price": 4499.0,
+  "ref_price": null,
+  "reported_price": 4499.0,
+  "sections": [
+   "Przegląd wszystkich ofert",
+   "Wyróżnione okazje"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/esp_ec_1000_piezo_qm_stb.htm"
  },
  "esp_eclipse_custom_db_black_satin.htm": {
   "badge": "",
@@ -6699,6 +6739,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/esp_ltd_arrow_qm_dark_brown_burst.htm"
+ },
+ "esp_ltd_ec_01_ft_black_fluence.htm": {
+  "badge": "",
+  "discount": 41,
+  "first_seen": "2026-11-29T04:00Z",
+  "id": "esp_ltd_ec_01_ft_black_fluence.htm",
+  "last_change": "2026-11-29T04:00Z",
+  "max_price": 4990.0,
+  "min_price": 4990.0,
+  "missing_runs": 0,
+  "name": "ESP LTD EC-1000 FT Black Fluence",
+  "price": 4990.0,
+  "ref_price": 8444.0,
+  "reported_price": 4990.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/esp_ltd_ec_01_ft_black_fluence.htm"
  },
  "esp_ltd_hh3_1000fr_metallic_silver.htm": {
   "badge": "",
@@ -7781,27 +7841,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/fender_69_strat_olw_relic.htm"
  },
- "fender_am_pro_hss_strat_mn_ow.htm": {
-  "badge": "",
-  "discount": 8,
-  "first_seen": "2026-11-25T18:59Z",
-  "id": "fender_am_pro_hss_strat_mn_ow.htm",
-  "last_change": "2026-11-25T18:59Z",
-  "last_seen": "2026-11-28T21:49Z",
-  "max_price": 8599.0,
-  "min_price": 8599.0,
-  "missing_runs": 1,
-  "name": "Fender Am Pro HSS Strat MN OW",
-  "price": 8599.0,
-  "ref_price": 9333.0,
-  "reported_price": 8599.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/fender_am_pro_hss_strat_mn_ow.htm"
- },
  "fender_am_pro_strat_mn_3csb.htm": {
   "badge": "",
   "discount": 5,
@@ -8048,10 +8087,9 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "fischer_amps_fa_666.htm",
   "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-28T21:49Z",
   "max_price": 2555.0,
   "min_price": 2499.0,
-  "missing_runs": 1,
+  "missing_runs": 0,
   "name": "Fischer Amps FA 666",
   "price": 2555.0,
   "ref_price": null,
@@ -16107,27 +16145,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/kala_ka_20t_tenor_ukulele.htm"
  },
- "kala_ka_cm_c_curly_mango_concert.htm": {
-  "badge": "",
-  "discount": 63,
-  "first_seen": "2026-11-25T18:59Z",
-  "id": "kala_ka_cm_c_curly_mango_concert.htm",
-  "last_change": "2026-11-25T18:59Z",
-  "last_seen": "2026-11-28T21:49Z",
-  "max_price": 438.0,
-  "min_price": 438.0,
-  "missing_runs": 1,
-  "name": "Kala KA-CM-C Curly Mango Concert",
-  "price": 438.0,
-  "ref_price": 1190.0,
-  "reported_price": 438.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/kala_ka_cm_c_curly_mango_concert.htm"
- },
  "kala_ka_ka_mrt_red_soprano_ukulele.htm": {
   "badge": "",
   "discount": null,
@@ -18014,9 +18031,10 @@
   "first_seen": "2026-11-18T18:17Z",
   "id": "ludwig_13_x06_supralite.htm",
   "last_change": "2026-11-26T12:57Z",
+  "last_seen": "2026-11-29T00:59Z",
   "max_price": 879.0,
   "min_price": 869.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Ludwig 13\"x06\" Supralite",
   "price": 879.0,
   "ref_price": null,
@@ -18553,7 +18571,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "mackie_thump_15v4.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-29T04:00Z",
   "max_price": 1890.0,
   "min_price": 1850.0,
   "missing_runs": 0,
@@ -18564,8 +18582,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 8–10 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/mackie_thump_15v4.htm"
  },
  "mackie_thump_sub_go.htm": {
@@ -18667,6 +18685,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/manhasset_symphony_48_notenpult.htm"
+ },
+ "manuel_rodriguez_cafe_cortado_curly_walnut.htm": {
+  "badge": "",
+  "discount": 14,
+  "first_seen": "2026-11-29T04:00Z",
+  "id": "manuel_rodriguez_cafe_cortado_curly_walnut.htm",
+  "last_change": "2026-11-29T04:00Z",
+  "max_price": 4799.0,
+  "min_price": 4799.0,
+  "missing_runs": 0,
+  "name": "Manuel Rodriguez Cafe Cortado Curly Walnut",
+  "price": 4799.0,
+  "ref_price": 5599.0,
+  "reported_price": 4799.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/manuel_rodriguez_cafe_cortado_curly_walnut.htm"
  },
  "marantz_pro_umpire.htm": {
   "badge": "",
@@ -19410,6 +19448,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/martin_guitars_d18e_modern_deluxe.htm"
  },
+ "martin_guitars_d35_ambertone.htm": {
+  "badge": "",
+  "discount": 22,
+  "first_seen": "2026-11-29T04:00Z",
+  "id": "martin_guitars_d35_ambertone.htm",
+  "last_change": "2026-11-29T04:00Z",
+  "max_price": 16290.0,
+  "min_price": 16290.0,
+  "missing_runs": 0,
+  "name": "Martin Guitar D35 Ambertone",
+  "price": 16290.0,
+  "ref_price": 20890.0,
+  "reported_price": 16290.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/martin_guitars_d35_ambertone.htm"
+ },
  "martin_guitars_d_42_lh_556371.htm": {
   "badge": "",
   "discount": null,
@@ -19776,7 +19834,7 @@
   "discount": 10,
   "first_seen": "2026-11-18T15:59Z",
   "id": "millenium_focus_20_drum_set_white.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-29T04:00Z",
   "max_price": 1199.0,
   "min_price": 1199.0,
   "missing_runs": 0,
@@ -19787,8 +19845,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 1–2 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/millenium_focus_20_drum_set_white.htm"
  },
  "millenium_go_kart_truck_xl.htm": {
@@ -29011,9 +29069,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "t_rex_replicator_dluxe_tape_echo.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-29T00:59Z",
   "max_price": 1590.0,
   "min_price": 1555.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "T-Rex Replicator D´Luxe Tape Echo",
   "price": 1590.0,
   "ref_price": null,
@@ -29091,9 +29150,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "takamine_gd51_nat.htm",
   "last_change": "2026-11-25T18:59Z",
+  "last_seen": "2026-11-29T00:59Z",
   "max_price": 1299.0,
   "min_price": 1299.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Takamine GD51 Nat",
   "price": 1299.0,
   "ref_price": 1545.0,
@@ -29104,27 +29164,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/takamine_gd51_nat.htm"
- },
- "takamine_gd93ce_nat_2.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "takamine_gd93ce_nat_2.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-28T21:49Z",
-  "max_price": 2390.0,
-  "min_price": 2333.0,
-  "missing_runs": 1,
-  "name": "Takamine GD93CE-NAT",
-  "price": 2390.0,
-  "ref_price": null,
-  "reported_price": 2390.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/takamine_gd93ce_nat_2.htm"
  },
  "takamine_gf49ce_cb.htm": {
   "badge": "",

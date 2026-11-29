@@ -3,30 +3,47 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-29 01:59 CET · **1767** deals tracked of 1768 advertised · checks every **3 h**
+**Last check:** 2026-11-29 05:00 CET · **1771** deals tracked of 1771 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-❌ 3 removed deals · 📦 4 stock changes → [full report](changes/2026-11-29T0059Z.md)
+🆕 1 new deals · 🔁 6 returned deals · ❌ 5 removed deals · 📦 2 stock changes → [full report](changes/2026-11-29T0400Z.md)
 
-### ❌ Removed deals (3)
+### 🆕 New deals (1)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [Martin Guitar 00028 Sunburst LH](https://www.thomann.pl/martin_guitars_00028_sunburst_lh.htm) | 16 290 zł | ‑20% | 20 490 zł | Dostępny w magazynie |  |
-| [Friedman Runt-20 Head](https://www.thomann.pl/friedman_amplification_runt_20_head.htm) | 5 899 zł |  |  | Dostępny w magazynie |  |
-| [Mooer Stereo Looper X2](https://www.thomann.pl/mooer_stereo_looper_x2.htm) | 318 zł |  |  | Dostępny w magazynie |  |
+| [Bach LT 42BOG Bb/F-Tenor Trombone](https://www.thomann.pl/bach_lt_42bog_bbftenorposaune.htm) | 15 390 zł | ‑25% | 20 390 zł | Dostępny w magazynie |  |
 
-### 📦 Stock changes (4)
+### 🔁 Returned deals (6)
+
+| Product | Price | Price when removed | Discount | 30-day best | Stock | Removed |
+|---|--:|--:|--:|--:|---|---|
+| [ESP LTD EC-1000 FT Black Fluence](https://www.thomann.pl/esp_ltd_ec_01_ft_black_fluence.htm) | **4 990 zł** | 4 899 zł | ‑41% | 8 444 zł | Dostępny w magazynie | 2026‑11‑28 11:00 |
+| [Martin Guitar D35 Ambertone](https://www.thomann.pl/martin_guitars_d35_ambertone.htm) | **16 290 zł** | 16 090 zł | ‑22% | 20 890 zł | Dostępny w magazynie | 2026‑11‑23 01:59 |
+| [Erica Synths Steampipe](https://www.thomann.pl/erica_synths_steampipe.htm) | **4 090 zł** | 3 999 zł | ‑17% | 4 899 zł | Dostępny w magazynie | 2026‑11‑26 04:59 |
+| [Manuel Rodriguez Cafe Cortado Curly Walnut](https://www.thomann.pl/manuel_rodriguez_cafe_cortado_curly_walnut.htm) | **4 799 zł** | 4 799 zł | ‑14% | 5 599 zł | Dostępny w magazynie | 2026‑11‑27 13:59 |
+| [ESP LTD EC-1000 Piezo QM STBLK](https://www.thomann.pl/esp_ec_1000_piezo_qm_stb.htm) | **4 499 zł** | 4 490 zł |  |  | Dostępny w magazynie | 2026‑11‑24 20:00 |
+| [Erica Synths Nightverb](https://www.thomann.pl/erica_synths_nightverb.htm) | **1 799 zł** | 1 790 zł |  |  | Dostępny w magazynie | 2026‑11‑26 22:59 |
+
+### ❌ Removed deals (5)
+
+| Product | Price | Discount | 30-day best | Stock | Badge |
+|---|--:|--:|--:|---|---|
+| [Kala KA-CM-C Curly Mango Concert](https://www.thomann.pl/kala_ka_cm_c_curly_mango_concert.htm) | 438 zł | ‑63% | 1 190 zł | Dostępny w magazynie |  |
+| [Fender Am Pro HSS Strat MN OW](https://www.thomann.pl/fender_am_pro_hss_strat_mn_ow.htm) | 8 599 zł | ‑8% | 9 333 zł | Dostępny w magazynie |  |
+| [Breedlove Rainforest S Concert BG LH CE](https://www.thomann.pl/breedlove_rainforest_s_concert_bg_lh_ce.htm) | 1 769 zł |  |  | Dostępny w magazynie |  |
+| [Dean Guitars Kerry King Overlord X GMGY](https://www.thomann.pl/dean_guitars_kerry_king_overlord_x_gmgy.htm) | 2 444 zł |  |  | Dostępny w magazynie |  |
+| [Takamine GD93CE-NAT](https://www.thomann.pl/takamine_gd93ce_nat_2.htm) | 2 390 zł |  |  | Dostępny w magazynie |  |
+
+### 📦 Stock changes (2)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Light Rider LR512 Wifi DMX Interface](https://www.thomann.pl/light_rider_lr512_wifi_dmx_interface.htm) | 835 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Nuvo jSAX Saxophone black 2.0](https://www.thomann.pl/nuvo_jsax_saxophon_black_black.htm) | 355 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [SSL Connex](https://www.thomann.pl/ssl_connex.htm) | 119 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Supro Delta King 12 TBC](https://www.thomann.pl/supro_delta_king_12_tbc.htm) | 1 769 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Mackie Thump 15v4](https://www.thomann.pl/mackie_thump_15v4.htm) | 1 890 zł | Dostępny w magazynie | **Dostępny za 8–10 tygodnie** |
+| [Millenium Focus 20 Drum Set White](https://www.thomann.pl/millenium_focus_20_drum_set_white.htm) | 1 199 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
 
 <!-- DASHBOARD:END -->
 

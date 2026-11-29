@@ -99,6 +99,10 @@
   "price": 1299.0,
   "removed_at": "2026-11-21T04:00Z"
  },
+ "breedlove_rainforest_s_concert_bg_lh_ce.htm": {
+  "price": 1769.0,
+  "removed_at": "2026-11-29T04:00Z"
+ },
  "bs_bs210_1_0_prodige_bb_trp._set.htm": {
   "price": 3222.0,
   "removed_at": "2026-11-27T12:59Z"
@@ -158,6 +162,10 @@
  "db_technologies_opera_12.htm": {
   "price": 1650.0,
   "removed_at": "2026-11-27T12:59Z"
+ },
+ "dean_guitars_kerry_king_overlord_x_gmgy.htm": {
+  "price": 2444.0,
+  "removed_at": "2026-11-29T04:00Z"
  },
  "digitech_dod_badder_monkey.htm": {
   "price": 488.0,
@@ -235,14 +243,6 @@
   "price": 1790.0,
   "removed_at": "2026-11-24T12:59Z"
  },
- "erica_synths_nightverb.htm": {
-  "price": 1790.0,
-  "removed_at": "2026-11-26T21:59Z"
- },
- "erica_synths_steampipe.htm": {
-  "price": 3999.0,
-  "removed_at": "2026-11-26T03:59Z"
- },
  "esp_e_ii_m_ii_hst_p_msfmg.htm": {
   "price": 10555.0,
   "removed_at": "2026-11-24T12:59Z"
@@ -251,10 +251,6 @@
   "price": 8899.0,
   "removed_at": "2026-11-24T15:59Z"
  },
- "esp_ec_1000_piezo_qm_stb.htm": {
-  "price": 4490.0,
-  "removed_at": "2026-11-24T19:00Z"
- },
  "esp_ltd_b_205dx_bb.htm": {
   "price": 2150.0,
   "removed_at": "2026-11-24T15:59Z"
@@ -262,10 +258,6 @@
  "esp_ltd_ec_01_ft_black.htm": {
   "price": 3111.0,
   "removed_at": "2026-11-27T03:59Z"
- },
- "esp_ltd_ec_01_ft_black_fluence.htm": {
-  "price": 4899.0,
-  "removed_at": "2026-11-28T10:00Z"
  },
  "esp_ltd_mt_i_mick_thomson_sig.htm": {
   "price": 7222.0,
@@ -294,6 +286,10 @@
  "fender_57_stratocaster_nocaster_bl_hr.htm": {
   "price": 17890.0,
   "removed_at": "2026-11-22T15:10Z"
+ },
+ "fender_am_pro_hss_strat_mn_ow.htm": {
+  "price": 8599.0,
+  "removed_at": "2026-11-29T04:00Z"
  },
  "fender_rumble_40_v3_ivory.htm": {
   "price": 1499.0,
@@ -527,6 +523,10 @@
   "price": 299.0,
   "removed_at": "2026-11-27T15:59Z"
  },
+ "kala_ka_cm_c_curly_mango_concert.htm": {
+  "price": 438.0,
+  "removed_at": "2026-11-29T04:00Z"
+ },
  "kala_ka_s_satin_mahogany_soprano.htm": {
   "price": 215.0,
   "removed_at": "2026-11-26T16:00Z"
@@ -631,10 +631,6 @@
   "price": 1325.0,
   "removed_at": "2026-11-27T10:00Z"
  },
- "manuel_rodriguez_cafe_cortado_curly_walnut.htm": {
-  "price": 4799.0,
-  "removed_at": "2026-11-27T12:59Z"
- },
  "mapex_12_x55_dl_warbird_snare_drum.htm": {
   "price": 2175.0,
   "removed_at": "2026-11-24T19:00Z"
@@ -678,10 +674,6 @@
  "martin_guitars_00028_sunburst_lh.htm": {
   "price": 16290.0,
   "removed_at": "2026-11-29T00:59Z"
- },
- "martin_guitars_d35_ambertone.htm": {
-  "price": 16090.0,
-  "removed_at": "2026-11-23T00:59Z"
  },
  "martin_guitars_gpce_inception_maple.htm": {
   "price": 13090.0,
@@ -1110,6 +1102,10 @@
  "takamine_gc3ce_cedar_natural.htm": {
   "price": 1599.0,
   "removed_at": "2026-11-27T15:59Z"
+ },
+ "takamine_gd93ce_nat_2.htm": {
+  "price": 2390.0,
+  "removed_at": "2026-11-29T04:00Z"
  },
  "takamine_gn51ce_bsb_2.htm": {
   "price": 1888.0,
