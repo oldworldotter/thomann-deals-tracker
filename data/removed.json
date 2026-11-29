@@ -147,6 +147,10 @@
   "price": 3499.0,
   "removed_at": "2026-11-27T15:59Z"
  },
+ "crazy_tube_circuits_venus.htm": {
+  "price": 1058.0,
+  "removed_at": "2026-11-29T22:00Z"
+ },
  "dacarbo_unica_silver_bb_trumpet.htm": {
   "price": 13190.0,
   "removed_at": "2026-11-24T15:59Z"
@@ -179,6 +183,10 @@
   "price": 2444.0,
   "removed_at": "2026-11-29T04:00Z"
  },
+ "digico_s31.htm": {
+  "price": 35490.0,
+  "removed_at": "2026-11-29T22:00Z"
+ },
  "digitech_dod_badder_monkey.htm": {
   "price": 488.0,
   "removed_at": "2026-11-26T10:00Z"
@@ -210,6 +218,10 @@
  "electro_harmonix_deluxe_bass_big_muff_pi_2_fuzz.htm": {
   "price": 666.0,
   "removed_at": "2026-11-23T22:00Z"
+ },
+ "electro_harmonix_lpb_3_boost_eq.htm": {
+  "price": 444.0,
+  "removed_at": "2026-11-29T22:00Z"
  },
  "electro_harmonix_percolator_overdrive_fuzz.htm": {
   "price": 344.0,
@@ -358,6 +370,10 @@
  "furch_blue_plus_d_sw.htm": {
   "price": 4999.0,
   "removed_at": "2026-11-26T12:57Z"
+ },
+ "furch_vintage_2_d_sm_a_vtc.htm": {
+  "price": 8399.0,
+  "removed_at": "2026-11-29T22:00Z"
  },
  "furch_vintage_pure_00m_sm.htm": {
   "price": 4599.0,
@@ -722,6 +738,10 @@
  "martin_guitars_00028_sunburst_lh.htm": {
   "price": 16290.0,
   "removed_at": "2026-11-29T00:59Z"
+ },
+ "martin_guitars_d35_ambertone.htm": {
+  "price": 16290.0,
+  "removed_at": "2026-11-29T22:00Z"
  },
  "martin_guitars_gpce_inception_maple.htm": {
   "price": 13090.0,
@@ -1195,6 +1215,10 @@
   "price": 775.0,
   "removed_at": "2026-11-27T12:59Z"
  },
+ "tech_21_killer_blue_wail.htm": {
+  "price": 659.0,
+  "removed_at": "2026-11-29T22:00Z"
+ },
  "tech_21_killer_wail_v2.htm": {
   "price": 659.0,
   "removed_at": "2026-11-29T19:00Z"
@@ -1374,6 +1398,10 @@
  "yamaha_tag3_c_sandburst.htm": {
   "price": 5555.0,
   "removed_at": "2026-11-28T15:59Z"
+ },
+ "yamaha_tas1_c_natural.htm": {
+  "price": 4555.0,
+  "removed_at": "2026-11-29T22:00Z"
  },
  "yamaha_tas3_c_natural.htm": {
   "price": 5899.0,

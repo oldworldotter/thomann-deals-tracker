@@ -84,7 +84,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "ableton_move.htm",
-  "last_change": "2026-11-25T18:59Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 1766.0,
   "min_price": 1699.0,
   "missing_runs": 0,
@@ -95,8 +95,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 1–2 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/ableton_move.htm"
  },
  "ableton_move_live_standard_bundle.htm": {
@@ -1051,9 +1051,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "alfred_stingl_by_hoefner_as_190_c_cello_set_3_4.htm",
   "last_change": "2026-11-16T10:55Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 3499.0,
   "min_price": 3490.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Alfred Stingl by Höfner AS-190-C Cello Set 3/4",
   "price": 3499.0,
   "ref_price": null,
@@ -2534,7 +2535,7 @@
   "discount": 10,
   "first_seen": "2026-11-16T10:55Z",
   "id": "behringer_x32_rack_live_40_bundle.htm",
-  "last_change": "2026-11-16T10:55Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 3599.0,
   "min_price": 3599.0,
   "missing_runs": 0,
@@ -2545,8 +2546,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 2–3 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/behringer_x32_rack_live_40_bundle.htm"
  },
  "behringer_x_air_xr16.htm": {
@@ -3461,7 +3462,7 @@
   "discount": 13,
   "first_seen": "2026-11-16T10:55Z",
   "id": "botex_psa_321_stromverteiler_32a.htm",
-  "last_change": "2026-11-16T10:55Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 1299.0,
   "min_price": 1299.0,
   "missing_runs": 0,
@@ -3472,8 +3473,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/botex_psa_321_stromverteiler_32a.htm"
  },
  "botex_up_2_1_channel_dimmer_10_a.htm": {
@@ -3702,9 +3703,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "buffet_crampon_bc4131_2_0_oboe.htm",
   "last_change": "2026-11-20T21:59Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 8799.0,
   "min_price": 8699.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Buffet Crampon BC4131-2-0 Oboe",
   "price": 8799.0,
   "ref_price": null,
@@ -4537,27 +4539,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/cort_mbm_2_meta_dry_satin_black_lh.htm"
  },
- "crazy_tube_circuits_venus.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T18:17Z",
-  "id": "crazy_tube_circuits_venus.htm",
-  "last_change": "2026-11-25T21:59Z",
-  "last_seen": "2026-11-29T16:00Z",
-  "max_price": 1058.0,
-  "min_price": 1044.0,
-  "missing_runs": 1,
-  "name": "Crazy Tube Circuits Venus",
-  "price": 1058.0,
-  "ref_price": null,
-  "reported_price": 1058.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/crazy_tube_circuits_venus.htm"
- },
  "daddario_pw_irmm_01_micro_mute_sensor.htm": {
   "badge": "GIVEAWAY",
   "discount": null,
@@ -5137,27 +5118,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/digico_s21.htm"
- },
- "digico_s31.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "digico_s31.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-29T16:00Z",
-  "max_price": 35490.0,
-  "min_price": 34990.0,
-  "missing_runs": 1,
-  "name": "DiGiCo S31",
-  "price": 35490.0,
-  "ref_price": null,
-  "reported_price": 35490.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/digico_s31.htm"
  },
  "digitech_dod_mini_volume_pedal.htm": {
   "badge": "",
@@ -5840,27 +5800,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/electro_harmonix_deluxe_big_muff_pi_2_fuzz.htm"
  },
- "electro_harmonix_lpb_3_boost_eq.htm": {
-  "badge": "",
-  "discount": 33,
-  "first_seen": "2026-11-28T04:00Z",
-  "id": "electro_harmonix_lpb_3_boost_eq.htm",
-  "last_change": "2026-11-28T04:00Z",
-  "last_seen": "2026-11-29T16:00Z",
-  "max_price": 444.0,
-  "min_price": 444.0,
-  "missing_runs": 1,
-  "name": "Electro Harmonix LPB-3 Boost & EQ",
-  "price": 444.0,
-  "ref_price": 666.0,
-  "reported_price": 444.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/electro_harmonix_lpb_3_boost_eq.htm"
- },
  "electro_harmonix_pico_atomic_cluster.htm": {
   "badge": "",
   "discount": 16,
@@ -5907,9 +5846,10 @@
   "first_seen": "2026-11-20T16:00Z",
   "id": "electro_harmonix_silencer.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 294.0,
   "min_price": 289.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Electro Harmonix Silencer",
   "price": 294.0,
   "ref_price": null,
@@ -7168,9 +7108,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "eventide_h9_harmonizer_gen_2.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 2890.0,
   "min_price": 2799.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Eventide H9 Harmonizer Gen 2",
   "price": 2890.0,
   "ref_price": null,
@@ -8019,8 +7960,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/flamma_fa05_electric_guitar_combo.htm"
  },
  "flamma_fb200_effect_strip.htm": {
@@ -9285,27 +9226,6 @@
   "stock": "Dostępny za 1–2 tygodnie",
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/fun_generation_separ_hex_led_rgbaw_uv_bundle.htm"
- },
- "furch_vintage_2_d_sm_a_vtc.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T15:59Z",
-  "id": "furch_vintage_2_d_sm_a_vtc.htm",
-  "last_change": "2026-11-25T21:59Z",
-  "last_seen": "2026-11-29T16:00Z",
-  "max_price": 8399.0,
-  "min_price": 8299.0,
-  "missing_runs": 1,
-  "name": "Furch Vintage 2 D-SM a VTC",
-  "price": 8399.0,
-  "ref_price": null,
-  "reported_price": 8399.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/furch_vintage_2_d_sm_a_vtc.htm"
  },
  "furch_yellow_plus_d_sp.htm": {
   "badge": "",
@@ -12772,7 +12692,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_te_20hh_lh_w_soran_dual_stomp.htm",
-  "last_change": "2026-11-26T10:00Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 699.0,
   "min_price": 698.0,
   "missing_runs": 0,
@@ -12783,8 +12703,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_te_20hh_lh_w_soran_dual_stomp.htm"
  },
  "harley_benton_te_20hh_sbk_w_marshall_mg10g.htm": {
@@ -13653,9 +13573,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "hk_audio_l5_lts.htm",
   "last_change": "2026-11-20T18:59Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 3899.0,
   "min_price": 3890.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "HK Audio L5 LTS",
   "price": 3899.0,
   "ref_price": null,
@@ -16304,7 +16225,7 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
+  "stock": "dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/kawai_cx_102_b_set.htm"
  },
@@ -17533,7 +17454,7 @@
   "discount": 19,
   "first_seen": "2026-11-16T10:55Z",
   "id": "lewitt_lct_640_ts_authentica.htm",
-  "last_change": "2026-11-16T10:55Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 2899.0,
   "min_price": 2899.0,
   "missing_runs": 0,
@@ -17544,8 +17465,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "wyprzedany",
+  "stock_state": "out",
   "url": "https://www.thomann.pl/lewitt_lct_640_ts_authentica.htm"
  },
  "lewitt_ray.htm": {
@@ -18794,7 +18715,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "markbass_nano_mark_ii_head.htm",
-  "last_change": "2026-11-27T15:59Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 1129.0,
   "min_price": 1069.0,
   "missing_runs": 0,
@@ -18805,8 +18726,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/markbass_nano_mark_ii_head.htm"
  },
  "markus_arnold_buzz_r_trumpet.htm": {
@@ -19096,9 +19017,10 @@
   "first_seen": "2026-11-28T04:00Z",
   "id": "martin_guitar_sc_13e_mod_ziricote_burst_sp.htm",
   "last_change": "2026-11-28T04:00Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 7899.0,
   "min_price": 7899.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Martin Guitar SC-13E MOD Ziricote Burst Sp",
   "price": 7899.0,
   "ref_price": null,
@@ -19209,27 +19131,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/martin_guitars_d18e_modern_deluxe.htm"
- },
- "martin_guitars_d35_ambertone.htm": {
-  "badge": "",
-  "discount": 22,
-  "first_seen": "2026-11-29T04:00Z",
-  "id": "martin_guitars_d35_ambertone.htm",
-  "last_change": "2026-11-29T04:00Z",
-  "last_seen": "2026-11-29T16:00Z",
-  "max_price": 16290.0,
-  "min_price": 16290.0,
-  "missing_runs": 1,
-  "name": "Martin Guitar D35 Ambertone",
-  "price": 16290.0,
-  "ref_price": 20890.0,
-  "reported_price": 16290.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/martin_guitars_d35_ambertone.htm"
  },
  "martin_guitars_d_42_lh_556371.htm": {
   "badge": "",
@@ -20060,7 +19961,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "mooer_gl100_groove_loop_drum.htm",
-  "last_change": "2026-11-20T21:59Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 455.0,
   "min_price": 449.0,
   "missing_runs": 0,
@@ -20071,8 +19972,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 1–2 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/mooer_gl100_groove_loop_drum.htm"
  },
  "mooer_gtrs_guitar_profess._801_fp.htm": {
@@ -21140,7 +21041,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "neumann_ndh_30_black_edition.htm",
-  "last_change": "2026-11-16T10:55Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 2599.0,
   "min_price": 2599.0,
   "missing_runs": 0,
@@ -21151,8 +21052,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 2–3 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/neumann_ndh_30_black_edition.htm"
  },
  "neumann_tlm_103_set_box_nickel.htm": {
@@ -23224,7 +23125,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "radial_engineering_power_1.htm",
-  "last_change": "2026-11-26T16:00Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 569.0,
   "min_price": 555.0,
   "missing_runs": 0,
@@ -23235,8 +23136,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 1–2 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/radial_engineering_power_1.htm"
  },
  "radial_engineering_pro_d2.htm": {
@@ -23967,9 +23868,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "roland_rdt_r_drum_throne_round.htm",
   "last_change": "2026-11-27T15:59Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 455.0,
   "min_price": 449.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Roland RDT-R Drum Throne Round",
   "price": 455.0,
   "ref_price": null,
@@ -28892,9 +28794,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "takamine_gn71ce_2_nat.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 2090.0,
   "min_price": 1999.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Takamine GN71CE-NAT",
   "price": 2090.0,
   "ref_price": null,
@@ -28912,9 +28815,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "takamine_gn75cetbk.htm",
   "last_change": "2026-11-16T10:55Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 2399.0,
   "min_price": 2399.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Takamine GN75CETBK",
   "price": 2399.0,
   "ref_price": 2699.0,
@@ -29005,27 +28909,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/tchelicon_voicelive_play.htm"
- },
- "tech_21_killer_blue_wail.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "tech_21_killer_blue_wail.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-29T16:00Z",
-  "max_price": 659.0,
-  "min_price": 649.0,
-  "missing_runs": 1,
-  "name": "Tech 21 Killer Blue Wail",
-  "price": 659.0,
-  "ref_price": null,
-  "reported_price": 659.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/tech_21_killer_blue_wail.htm"
  },
  "tech_21_sansamp_marty_friedman.htm": {
   "badge": "",
@@ -29193,9 +29076,10 @@
   "first_seen": "2026-11-18T15:59Z",
   "id": "terre_shaman_drum_goat_tree_shorn_50.htm",
   "last_change": "2026-11-26T10:00Z",
+  "last_seen": "2026-11-29T19:00Z",
   "max_price": 349.0,
   "min_price": 345.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Terre Shaman Drum Goat Tree Shorn 50",
   "price": 349.0,
   "ref_price": null,
@@ -34472,27 +34356,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/yamaha_tag1_e_sand_burst.htm"
  },
- "yamaha_tas1_c_natural.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "yamaha_tas1_c_natural.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-29T16:00Z",
-  "max_price": 4555.0,
-  "min_price": 4499.0,
-  "missing_runs": 1,
-  "name": "Yamaha TAS1 C Natural",
-  "price": 4555.0,
-  "ref_price": null,
-  "reported_price": 4555.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/yamaha_tas1_c_natural.htm"
- },
  "yamaha_tas1_c_sand_burst.htm": {
   "badge": "",
   "discount": null,
@@ -34736,16 +34599,16 @@
  },
  "yamaha_yds_122_digital_saxophone.htm": {
   "badge": "",
-  "discount": 12,
+  "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "yamaha_yds_122_digital_saxophone.htm",
-  "last_change": "2026-11-29T19:00Z",
+  "last_change": "2026-11-29T22:00Z",
   "max_price": 1729.0,
   "min_price": 1699.0,
   "missing_runs": 0,
   "name": "Yamaha YDS-122 Digital Saxophone",
   "price": 1729.0,
-  "ref_price": 1966.0,
+  "ref_price": null,
   "reported_price": 1729.0,
   "sections": [
    "Przegląd wszystkich ofert"
