@@ -1484,7 +1484,7 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny za 3–4 tygodnie",
+  "stock": "Dostępny za 6–8 tygodnie",
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/ape_labs_apelight_maxi_v2_vv_tp_6_sb_c.htm"
  },
@@ -1871,16 +1871,16 @@
  },
  "audio_sprockets_tonedexter_ii_acoustic_preamp.htm": {
   "badge": "",
-  "discount": 10,
+  "discount": 11,
   "first_seen": "2026-11-25T18:59Z",
   "id": "audio_sprockets_tonedexter_ii_acoustic_preamp.htm",
-  "last_change": "2026-11-25T18:59Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 2869.0,
   "min_price": 2869.0,
   "missing_runs": 0,
   "name": "Audio Sprockets ToneDexter II Acoustic Preamp",
   "price": 2869.0,
-  "ref_price": 3199.0,
+  "ref_price": 3222.0,
   "reported_price": 2869.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -2054,14 +2054,14 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "audix_dp7_drumkoffer.htm",
-  "last_change": "2026-11-16T10:55Z",
-  "max_price": 4299.0,
+  "last_change": "2026-11-29T19:00Z",
+  "max_price": 4333.0,
   "min_price": 4290.0,
   "missing_runs": 0,
   "name": "Audix DP7 Drum Microphone Set",
-  "price": 4299.0,
+  "price": 4333.0,
   "ref_price": null,
-  "reported_price": 4290.0,
+  "reported_price": 4333.0,
   "sections": [
    "Przegląd wszystkich ofert"
   ],
@@ -4543,9 +4543,10 @@
   "first_seen": "2026-11-18T18:17Z",
   "id": "crazy_tube_circuits_venus.htm",
   "last_change": "2026-11-25T21:59Z",
+  "last_seen": "2026-11-29T16:00Z",
   "max_price": 1058.0,
   "min_price": 1044.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Crazy Tube Circuits Venus",
   "price": 1058.0,
   "ref_price": null,
@@ -5143,9 +5144,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "digico_s31.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-29T16:00Z",
   "max_price": 35490.0,
   "min_price": 34990.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "DiGiCo S31",
   "price": 35490.0,
   "ref_price": null,
@@ -5844,9 +5846,10 @@
   "first_seen": "2026-11-28T04:00Z",
   "id": "electro_harmonix_lpb_3_boost_eq.htm",
   "last_change": "2026-11-28T04:00Z",
+  "last_seen": "2026-11-29T16:00Z",
   "max_price": 444.0,
   "min_price": 444.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Electro Harmonix LPB-3 Boost & EQ",
   "price": 444.0,
   "ref_price": 666.0,
@@ -6223,14 +6226,14 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "epiphone_fatoumata_diawara_sg.htm",
-  "last_change": "2026-11-16T10:55Z",
-  "max_price": 2599.0,
+  "last_change": "2026-11-29T19:00Z",
+  "max_price": 2639.0,
   "min_price": 2599.0,
   "missing_runs": 0,
   "name": "Epiphone Fatoumata Diawara SG",
-  "price": 2599.0,
+  "price": 2639.0,
   "ref_price": null,
-  "reported_price": 2599.0,
+  "reported_price": 2639.0,
   "sections": [
    "Przegląd wszystkich ofert"
   ],
@@ -8551,7 +8554,7 @@
   "missing_runs": 0,
   "name": "Flyht Pro Microphone Case 12 bk",
   "price": 239.0,
-  "ref_price": 298.0,
+  "ref_price": 299.0,
   "reported_price": 239.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -8659,27 +8662,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/focal_alpha_twin_evo.htm"
- },
- "focal_clear_mg_professional.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "focal_clear_mg_professional.htm",
-  "last_change": "2026-11-20T18:59Z",
-  "last_seen": "2026-11-29T12:19Z",
-  "max_price": 4444.0,
-  "min_price": 4399.0,
-  "missing_runs": 1,
-  "name": "Focal Clear MG Professional",
-  "price": 4444.0,
-  "ref_price": null,
-  "reported_price": 4444.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/focal_clear_mg_professional.htm"
  },
  "focal_twin6.htm": {
   "badge": "",
@@ -9169,7 +9151,7 @@
   "discount": null,
   "first_seen": "2026-11-17T12:59Z",
   "id": "fun_generation_magic_sky_led_bundle.htm",
-  "last_change": "2026-11-24T19:00Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 99.0,
   "min_price": 98.0,
   "missing_runs": 0,
@@ -9180,8 +9162,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/fun_generation_magic_sky_led_bundle.htm"
  },
  "fun_generation_minispider_fx_8x3w_rgbw.htm": {
@@ -9310,9 +9292,10 @@
   "first_seen": "2026-11-18T15:59Z",
   "id": "furch_vintage_2_d_sm_a_vtc.htm",
   "last_change": "2026-11-25T21:59Z",
+  "last_seen": "2026-11-29T16:00Z",
   "max_price": 8399.0,
   "min_price": 8299.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Furch Vintage 2 D-SM a VTC",
   "price": 8399.0,
   "ref_price": null,
@@ -10686,16 +10669,16 @@
  },
  "harley_benton_ctg_20_usb_clip_tuner.htm": {
   "badge": "",
-  "discount": 29,
+  "discount": 30,
   "first_seen": "2026-11-25T18:59Z",
   "id": "harley_benton_ctg_20_usb_clip_tuner.htm",
-  "last_change": "2026-11-25T18:59Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 30.0,
   "min_price": 30.0,
   "missing_runs": 0,
   "name": "Harley Benton CTG-20 BK USB Clip Tuner",
   "price": 30.0,
-  "ref_price": 42.0,
+  "ref_price": 43.0,
   "reported_price": 30.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -11686,16 +11669,16 @@
  },
  "harley_benton_kahuna_c_dolphin.htm": {
   "badge": "",
-  "discount": 12,
+  "discount": 15,
   "first_seen": "2026-11-25T18:59Z",
   "id": "harley_benton_kahuna_c_dolphin.htm",
-  "last_change": "2026-11-25T18:59Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 122.0,
   "min_price": 122.0,
   "missing_runs": 0,
   "name": "Harley Benton Kahuna-C Dolphin",
   "price": 122.0,
-  "ref_price": 139.0,
+  "ref_price": 144.0,
   "reported_price": 122.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -11726,16 +11709,16 @@
  },
  "harley_benton_kahuna_clu_30s_bundle.htm": {
   "badge": "",
-  "discount": 7,
+  "discount": 8,
   "first_seen": "2026-11-25T09:59Z",
   "id": "harley_benton_kahuna_clu_30s_bundle.htm",
-  "last_change": "2026-11-25T09:59Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 261.0,
   "min_price": 261.0,
   "missing_runs": 0,
   "name": "Harley Benton Kahuna CLU-30S Bundle",
   "price": 261.0,
-  "ref_price": 281.0,
+  "ref_price": 283.0,
   "reported_price": 261.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -12066,16 +12049,16 @@
  },
  "harley_benton_powerplant_powerbank.htm": {
   "badge": "",
-  "discount": 23,
+  "discount": 24,
   "first_seen": "2026-11-25T18:59Z",
   "id": "harley_benton_powerplant_powerbank.htm",
-  "last_change": "2026-11-25T18:59Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 129.0,
   "min_price": 129.0,
   "missing_runs": 0,
   "name": "Harley Benton PowerPlant Powerbank",
   "price": 129.0,
-  "ref_price": 168.0,
+  "ref_price": 169.0,
   "reported_price": 129.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -12089,7 +12072,7 @@
   "discount": 15,
   "first_seen": "2026-11-25T18:59Z",
   "id": "harley_benton_r_458mn_lh_wh.htm",
-  "last_change": "2026-11-26T16:00Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 699.0,
   "min_price": 699.0,
   "missing_runs": 0,
@@ -12100,8 +12083,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_r_458mn_lh_wh.htm"
  },
  "harley_benton_rb_414cs_classic_series.htm": {
@@ -12246,16 +12229,16 @@
  },
  "harley_benton_sc_500_bk_w_soran_dual_stomp.htm": {
   "badge": "",
-  "discount": 18,
+  "discount": 20,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_sc_500_bk_w_soran_dual_stomp.htm",
-  "last_change": "2026-11-27T15:59Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 999.0,
   "min_price": 999.0,
   "missing_runs": 0,
   "name": "Harley Benton SC-500 BK w/Soran Dual Stomp",
   "price": 999.0,
-  "ref_price": 1222.0,
+  "ref_price": 1250.0,
   "reported_price": 999.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -13155,7 +13138,7 @@
   "missing_runs": 0,
   "name": "Headrush FRFR GO",
   "price": 569.0,
-  "ref_price": 644.0,
+  "ref_price": 648.0,
   "reported_price": 569.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -15091,11 +15074,11 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "image_line_fl_studio_12_signature_bundle.htm",
   "last_change": "2026-11-21T19:00Z",
-  "max_price": 968.0,
+  "max_price": 969.0,
   "min_price": 955.0,
   "missing_runs": 0,
   "name": "Image-Line FL Studio Signature Bundle",
-  "price": 968.0,
+  "price": 969.0,
   "ref_price": null,
   "reported_price": 968.0,
   "sections": [
@@ -15111,11 +15094,11 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "image_line_fl_studio_all_plugins_edition.htm",
   "last_change": "2026-11-21T19:00Z",
-  "max_price": 1055.0,
+  "max_price": 1059.0,
   "min_price": 1044.0,
   "missing_runs": 0,
   "name": "Image-Line FL Studio All Plugins Edition",
-  "price": 1055.0,
+  "price": 1059.0,
   "ref_price": null,
   "reported_price": 1055.0,
   "sections": [
@@ -16207,16 +16190,16 @@
  },
  "karl_hoefner_h5_7_b3_4_orchestra_bass_3_4.htm": {
   "badge": "",
-  "discount": 21,
+  "discount": 22,
   "first_seen": "2026-11-25T18:59Z",
   "id": "karl_hoefner_h5_7_b3_4_orchestra_bass_3_4.htm",
-  "last_change": "2026-11-25T18:59Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 22090.0,
   "min_price": 22090.0,
   "missing_runs": 0,
   "name": "Karl Höfner H5/7-B3/4 Orchestra Bass 3/4",
   "price": 22090.0,
-  "ref_price": 27990.0,
+  "ref_price": 28190.0,
   "reported_price": 22090.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -16751,11 +16734,11 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "landr_mastering_plugin_pro.htm",
   "last_change": "2026-11-21T21:46Z",
-  "max_price": 611.0,
+  "max_price": 615.0,
   "min_price": 599.0,
   "missing_runs": 0,
   "name": "LANDR Mastering Plugin Pro",
-  "price": 611.0,
+  "price": 615.0,
   "ref_price": null,
   "reported_price": 611.0,
   "sections": [
@@ -18665,27 +18648,6 @@
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/marcus_miller_v3_4_new_gen_tobacco_sunburst.htm"
  },
- "marcus_miller_v5_alder_4_cgm.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T18:17Z",
-  "id": "marcus_miller_v5_alder_4_cgm.htm",
-  "last_change": "2026-11-26T16:00Z",
-  "last_seen": "2026-11-29T12:19Z",
-  "max_price": 1766.0,
-  "min_price": 1744.0,
-  "missing_runs": 1,
-  "name": "Marcus Miller V5 Alder-4 CGM",
-  "price": 1766.0,
-  "ref_price": null,
-  "reported_price": 1766.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/marcus_miller_v5_alder_4_cgm.htm"
- },
  "marcus_miller_v6_5_sandblasted_butterscotch.htm": {
   "badge": "",
   "discount": null,
@@ -19254,9 +19216,10 @@
   "first_seen": "2026-11-29T04:00Z",
   "id": "martin_guitars_d35_ambertone.htm",
   "last_change": "2026-11-29T04:00Z",
+  "last_seen": "2026-11-29T16:00Z",
   "max_price": 16290.0,
   "min_price": 16290.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Martin Guitar D35 Ambertone",
   "price": 16290.0,
   "ref_price": 20890.0,
@@ -20057,7 +20020,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "mooer_f15i_li_modeling_guitar_pb.htm",
-  "last_change": "2026-11-20T21:59Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 549.0,
   "min_price": 539.0,
   "missing_runs": 0,
@@ -20068,8 +20031,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 1–2 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/mooer_f15i_li_modeling_guitar_pb.htm"
  },
  "mooer_f15i_li_modeling_guitar_sw.htm": {
@@ -20131,27 +20094,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/mooer_gtrs_guitar_profess._801_fp.htm"
- },
- "mooer_gtrs_guitar_profess._801_frd.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "mooer_gtrs_guitar_profess._801_frd.htm",
-  "last_change": "2026-11-20T21:59Z",
-  "last_seen": "2026-11-29T12:19Z",
-  "max_price": 1844.0,
-  "min_price": 1799.0,
-  "missing_runs": 1,
-  "name": "Mooer GTRS Guitar Profess. 801 FRD",
-  "price": 1844.0,
-  "ref_price": null,
-  "reported_price": 1829.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/mooer_gtrs_guitar_profess._801_frd.htm"
  },
  "mooer_gtrs_guitars_prof._800_ow.htm": {
   "badge": "",
@@ -22333,8 +22275,8 @@
    "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/otamatone_classic_white.htm"
  },
  "otamatone_deluxe_black.htm": {
@@ -24986,14 +24928,14 @@
   "discount": null,
   "first_seen": "2026-11-25T18:59Z",
   "id": "showtec_net_2_3_pocket.htm",
-  "last_change": "2026-11-25T18:59Z",
-  "max_price": 777.0,
+  "last_change": "2026-11-29T19:00Z",
+  "max_price": 785.0,
   "min_price": 777.0,
   "missing_runs": 0,
   "name": "Showtec NET-2/3 Pocket",
-  "price": 777.0,
+  "price": 785.0,
   "ref_price": null,
-  "reported_price": 777.0,
+  "reported_price": 785.0,
   "sections": [
    "Przegląd wszystkich ofert"
   ],
@@ -25643,27 +25585,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/solar_guitars_a1.7bop.htm"
- },
- "solar_guitars_a2.6_fr_ln.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T18:17Z",
-  "id": "solar_guitars_a2.6_fr_ln.htm",
-  "last_change": "2026-11-25T18:59Z",
-  "last_seen": "2026-11-29T12:19Z",
-  "max_price": 3111.0,
-  "min_price": 3090.0,
-  "missing_runs": 1,
-  "name": "Solar Guitars A2.6 FR LN",
-  "price": 3111.0,
-  "ref_price": null,
-  "reported_price": 3090.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/solar_guitars_a2.6_fr_ln.htm"
  },
  "solar_guitars_e2.4canibalismo.htm": {
   "badge": "",
@@ -27011,11 +26932,11 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "stairville_duoblind_200_ww.htm",
   "last_change": "2026-11-21T21:46Z",
-  "max_price": 1022.0,
+  "max_price": 1025.0,
   "min_price": 999.0,
   "missing_runs": 0,
   "name": "Stairville DuoBlind 200 WW",
-  "price": 1022.0,
+  "price": 1025.0,
   "ref_price": null,
   "reported_price": 1022.0,
   "sections": [
@@ -27111,11 +27032,11 @@
   "first_seen": "2026-11-25T18:59Z",
   "id": "stairville_hf_900_haze_fogger.htm",
   "last_change": "2026-11-25T18:59Z",
-  "max_price": 1245.0,
+  "max_price": 1250.0,
   "min_price": 1245.0,
   "missing_runs": 0,
   "name": "Stairville HF-900 Haze Fogger",
-  "price": 1245.0,
+  "price": 1250.0,
   "ref_price": null,
   "reported_price": 1245.0,
   "sections": [
@@ -28667,17 +28588,17 @@
  },
  "synchro_arts_repitch_2_standard.htm": {
   "badge": "",
-  "discount": 57,
+  "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "synchro_arts_repitch_2_standard.htm",
-  "last_change": "2026-11-16T10:55Z",
-  "max_price": 239.0,
+  "last_change": "2026-11-29T19:00Z",
+  "max_price": 244.0,
   "min_price": 239.0,
   "missing_runs": 0,
   "name": "Synchro Arts RePitch 2 Standard",
-  "price": 239.0,
-  "ref_price": 555.0,
-  "reported_price": 239.0,
+  "price": 244.0,
+  "ref_price": null,
+  "reported_price": 244.0,
   "sections": [
    "Przegląd wszystkich ofert"
   ],
@@ -29091,9 +29012,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "tech_21_killer_blue_wail.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-29T16:00Z",
   "max_price": 659.0,
   "min_price": 649.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Tech 21 Killer Blue Wail",
   "price": 659.0,
   "ref_price": null,
@@ -29104,27 +29026,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/tech_21_killer_blue_wail.htm"
- },
- "tech_21_killer_wail_v2.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "tech_21_killer_wail_v2.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-29T12:19Z",
-  "max_price": 659.0,
-  "min_price": 649.0,
-  "missing_runs": 1,
-  "name": "Tech 21 Killer Wail V2",
-  "price": 659.0,
-  "ref_price": null,
-  "reported_price": 659.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/tech_21_killer_wail_v2.htm"
  },
  "tech_21_sansamp_marty_friedman.htm": {
   "badge": "",
@@ -30657,7 +30558,7 @@
   "missing_runs": 0,
   "name": "Thomann Rainbow Chime Bars TRCB-8",
   "price": 311.0,
-  "ref_price": 348.0,
+  "ref_price": 349.0,
   "reported_price": 311.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -30768,16 +30669,16 @@
  },
  "thomann_shaman_double_flute.htm": {
   "badge": "",
-  "discount": 13,
+  "discount": 14,
   "first_seen": "2026-11-16T10:55Z",
   "id": "thomann_shaman_double_flute.htm",
-  "last_change": "2026-11-16T10:55Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 799.0,
   "min_price": 799.0,
   "missing_runs": 0,
   "name": "Thomann Shaman Double Flute",
   "price": 799.0,
-  "ref_price": 922.0,
+  "ref_price": 925.0,
   "reported_price": 799.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -30948,16 +30849,16 @@
  },
  "thomann_tibetan_zen_singing_bowl_1200g.htm": {
   "badge": "",
-  "discount": 7,
+  "discount": 9,
   "first_seen": "2026-11-16T10:55Z",
   "id": "thomann_tibetan_zen_singing_bowl_1200g.htm",
-  "last_change": "2026-11-22T16:00Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 398.0,
   "min_price": 375.15,
   "missing_runs": 0,
   "name": "Thomann Tibetan Zen Singing Bowl 1200g",
   "price": 398.0,
-  "ref_price": 429.0,
+  "ref_price": 435.0,
   "reported_price": 398.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -31177,7 +31078,7 @@
   "missing_runs": 0,
   "name": "Thon Case for Roland SPD-SX PRO",
   "price": 666.0,
-  "ref_price": 745.0,
+  "ref_price": 749.0,
   "reported_price": 666.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -31297,7 +31198,7 @@
   "missing_runs": 0,
   "name": "Thon Flex Cut Universal Case 1",
   "price": 398.0,
-  "ref_price": 435.0,
+  "ref_price": 439.0,
   "reported_price": 398.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -31308,16 +31209,16 @@
  },
  "thon_flexcut_universal_mischpult_2.htm": {
   "badge": "",
-  "discount": 9,
+  "discount": 11,
   "first_seen": "2026-11-16T10:55Z",
   "id": "thon_flexcut_universal_mischpult_2.htm",
-  "last_change": "2026-11-16T10:55Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 444.0,
   "min_price": 444.0,
   "missing_runs": 0,
   "name": "Thon Flex Cut Universal Case 2",
   "price": 444.0,
-  "ref_price": 489.0,
+  "ref_price": 498.0,
   "reported_price": 444.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -31786,27 +31687,6 @@
   "stock_state": "download",
   "url": "https://www.thomann.pl/toontrack_superior_drummer_3_crossgrade.htm"
  },
- "torso_electronics_t1.htm": {
-  "badge": "",
-  "discount": 16,
-  "first_seen": "2026-11-23T00:59Z",
-  "id": "torso_electronics_t1.htm",
-  "last_change": "2026-11-29T12:19Z",
-  "last_seen": "2026-11-29T12:19Z",
-  "max_price": 1985.0,
-  "min_price": 1985.0,
-  "missing_runs": 1,
-  "name": "Torso Electronics T1",
-  "price": 1985.0,
-  "ref_price": 2377.0,
-  "reported_price": 1985.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
-  "url": "https://www.thomann.pl/torso_electronics_t1.htm"
- },
  "traps_a400_acoustic_drumset.htm": {
   "badge": "GIVEAWAY",
   "discount": null,
@@ -31838,7 +31718,7 @@
   "missing_runs": 0,
   "name": "Traveler Guitar EG-1 Deluxe Gloss Black",
   "price": 1299.0,
-  "ref_price": 2080.0,
+  "ref_price": 2090.0,
   "reported_price": 1299.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -32052,14 +31932,14 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "universal_audio_apollo_twin_x_duo_tb4_black_ed.htm",
-  "last_change": "2026-11-21T21:46Z",
-  "max_price": 4444.0,
+  "last_change": "2026-11-29T19:00Z",
+  "max_price": 4490.0,
   "min_price": 4399.0,
   "missing_runs": 0,
   "name": "Universal Audio Apollo Twin X Duo TB4 Black Ed",
-  "price": 4444.0,
+  "price": 4490.0,
   "ref_price": null,
-  "reported_price": 4444.0,
+  "reported_price": 4490.0,
   "sections": [
    "Przegląd wszystkich ofert"
   ],
@@ -32839,7 +32719,7 @@
   "missing_runs": 0,
   "name": "Varytec LED Theater Spot 350",
   "price": 2599.0,
-  "ref_price": 2890.0,
+  "ref_price": 2899.0,
   "reported_price": 2599.0,
   "sections": [
    "Przegląd wszystkich ofert"
@@ -33473,7 +33353,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "waves_emotion_lv1_full_access_bundle.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-29T19:00Z",
   "max_price": 48690.0,
   "min_price": 48090.0,
   "missing_runs": 0,
@@ -33484,8 +33364,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 3–4 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/waves_emotion_lv1_full_access_bundle.htm"
  },
  "way_huge_pork_pickle_bass_overdrive.htm": {
@@ -33974,14 +33854,14 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "yamaha_dm3s.htm",
-  "last_change": "2026-11-16T10:55Z",
-  "max_price": 6999.0,
+  "last_change": "2026-11-29T19:00Z",
+  "max_price": 7090.0,
   "min_price": 6990.0,
   "missing_runs": 0,
   "name": "Yamaha DM3S",
-  "price": 6999.0,
+  "price": 7090.0,
   "ref_price": null,
-  "reported_price": 6990.0,
+  "reported_price": 7090.0,
   "sections": [
    "Przegląd wszystkich ofert"
   ],
@@ -34278,11 +34158,11 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "yamaha_psr_e483.htm",
   "last_change": "2026-11-28T01:00Z",
-  "max_price": 1359.0,
+  "max_price": 1368.0,
   "min_price": 1333.0,
   "missing_runs": 0,
   "name": "Yamaha PSR-E483",
-  "price": 1359.0,
+  "price": 1368.0,
   "ref_price": null,
   "reported_price": 1359.0,
   "sections": [
@@ -34598,9 +34478,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "yamaha_tas1_c_natural.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-29T16:00Z",
   "max_price": 4555.0,
   "min_price": 4499.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Yamaha TAS1 C Natural",
   "price": 4555.0,
   "ref_price": null,
@@ -34855,17 +34736,17 @@
  },
  "yamaha_yds_122_digital_saxophone.htm": {
   "badge": "",
-  "discount": 14,
+  "discount": 12,
   "first_seen": "2026-11-16T10:55Z",
   "id": "yamaha_yds_122_digital_saxophone.htm",
-  "last_change": "2026-11-22T21:59Z",
-  "max_price": 1699.0,
+  "last_change": "2026-11-29T19:00Z",
+  "max_price": 1729.0,
   "min_price": 1699.0,
   "missing_runs": 0,
   "name": "Yamaha YDS-122 Digital Saxophone",
-  "price": 1699.0,
+  "price": 1729.0,
   "ref_price": 1966.0,
-  "reported_price": 1699.0,
+  "reported_price": 1729.0,
   "sections": [
    "Przegląd wszystkich ofert"
   ],

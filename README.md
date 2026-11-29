@@ -3,43 +3,62 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-29 17:00 CET · **1754** deals tracked of 1754 advertised · checks every **3 h**
+**Last check:** 2026-11-29 20:00 CET · **1747** deals tracked of 1747 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-❌ 4 removed deals · 🏷️ 1 discount changes · 📦 10 stock changes → [full report](changes/2026-11-29T1600Z.md)
+❌ 6 removed deals · 📈 7 price increases · 🏷️ 12 discount changes · 📦 4 stock changes → [full report](changes/2026-11-29T1900Z.md)
 
-### ❌ Removed deals (4)
+### ❌ Removed deals (6)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [Line6 Helix HX Effects](https://www.thomann.pl/line6_helix_hx_effects.htm) | 1 990 zł | ‑19% | 2 444 zł | Dostępny w magazynie |  |
-| [PRS SE A20E Antique White](https://www.thomann.pl/prs_se_a20e_antique_white.htm) | 1 490 zł |  |  | dostępny w magazynie |  |
-| [Sela Tongue Drum SE 375](https://www.thomann.pl/sela_tongue_drum_se_375.htm) | 244 zł |  |  | Dostępny w magazynie |  |
-| [Terre Shaman Drum Goat Skin Shorn 50](https://www.thomann.pl/terre_schamanentrommel_50cm.htm) | 261 zł |  |  | Dostępny w magazynie |  |
+| [Torso Electronics T1](https://www.thomann.pl/torso_electronics_t1.htm) | 1 985 zł | ‑16% | 2 377 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) |  |
+| [Focal Clear MG Professional](https://www.thomann.pl/focal_clear_mg_professional.htm) | 4 444 zł |  |  | Dostępny w magazynie |  |
+| [Marcus Miller V5 Alder-4 CGM](https://www.thomann.pl/marcus_miller_v5_alder_4_cgm.htm) | 1 766 zł |  |  | Dostępny w magazynie |  |
+| [Mooer GTRS Guitar Profess. 801 FRD](https://www.thomann.pl/mooer_gtrs_guitar_profess._801_frd.htm) | 1 844 zł |  |  | Dostępny w magazynie |  |
+| [Solar Guitars A2.6 FR LN](https://www.thomann.pl/solar_guitars_a2.6_fr_ln.htm) | 3 111 zł |  |  | Dostępny w magazynie |  |
+| [Tech 21 Killer Wail V2](https://www.thomann.pl/tech_21_killer_wail_v2.htm) | 659 zł |  |  | Dostępny w magazynie |  |
 
-### 🏷️ Discount changes (1)
+### 📈 Price increases (7)
+
+| Product | Was | Now | Change | Discount | 30-day best | Stock |
+|---|--:|--:|--:|--:|--:|---|
+| [Synchro Arts RePitch 2 Standard](https://www.thomann.pl/synchro_arts_repitch_2_standard.htm) | 239 zł | **244 zł** | +2.1% |  |  | Pobierz licencję |
+| [Yamaha YDS-122 Digital Saxophone](https://www.thomann.pl/yamaha_yds_122_digital_saxophone.htm) | 1 699 zł | **1 729 zł** | +1.8% | ‑12% | 1 966 zł | Dostępny w magazynie |
+| [Epiphone Fatoumata Diawara SG](https://www.thomann.pl/epiphone_fatoumata_diawara_sg.htm) | 2 599 zł | **2 639 zł** | +1.5% |  |  | Dostępny w magazynie |
+| [Yamaha DM3S](https://www.thomann.pl/yamaha_dm3s.htm) | 6 990 zł | **7 090 zł** | +1.4% |  |  | Dostępny w magazynie |
+| [Universal Audio Apollo Twin X Duo TB4 Black Ed](https://www.thomann.pl/universal_audio_apollo_twin_x_duo_tb4_black_ed.htm) | 4 444 zł | **4 490 zł** | +1.0% |  |  | Dostępny w magazynie |
+| [Audix DP7 Drum Microphone Set](https://www.thomann.pl/audix_dp7_drumkoffer.htm) | 4 290 zł | **4 333 zł** | +1.0% |  |  | Dostępny w magazynie |
+| [Showtec NET-2/3 Pocket](https://www.thomann.pl/showtec_net_2_3_pocket.htm) | 777 zł | **785 zł** | +1.0% |  |  | Dostępny w magazynie |
+
+### 🏷️ Discount changes (12)
 
 | Product | Price | Discount was | Discount now |
 |---|--:|--:|--:|
-| [Fun Generation MiniSpider FX 8x3W RGBW](https://www.thomann.pl/fun_generation_minispider_fx_8x3w_rgbw.htm) | 444 zł | none | **-13%** |
+| [Audio Sprockets ToneDexter II Acoustic Preamp](https://www.thomann.pl/audio_sprockets_tonedexter_ii_acoustic_preamp.htm) | 2 869 zł | -10% | **-11%** |
+| [Harley Benton SC-500 BK w/Soran Dual Stomp](https://www.thomann.pl/harley_benton_sc_500_bk_w_soran_dual_stomp.htm) | 999 zł | -18% | **-20%** |
+| [Harley Benton Kahuna-C Dolphin](https://www.thomann.pl/harley_benton_kahuna_c_dolphin.htm) | 122 zł | -12% | **-15%** |
+| [Synchro Arts RePitch 2 Standard](https://www.thomann.pl/synchro_arts_repitch_2_standard.htm) | 244 zł | -57% | **none** |
+| [Yamaha YDS-122 Digital Saxophone](https://www.thomann.pl/yamaha_yds_122_digital_saxophone.htm) | 1 729 zł | -14% | **-12%** |
+| [Harley Benton CTG-20 BK USB Clip Tuner](https://www.thomann.pl/harley_benton_ctg_20_usb_clip_tuner.htm) | 30 zł | -29% | **-30%** |
+| [Harley Benton Kahuna CLU-30S Bundle](https://www.thomann.pl/harley_benton_kahuna_clu_30s_bundle.htm) | 261 zł | -7% | **-8%** |
+| [Harley Benton PowerPlant Powerbank](https://www.thomann.pl/harley_benton_powerplant_powerbank.htm) | 129 zł | -23% | **-24%** |
+| [Thomann Tibetan Zen Singing Bowl 1200g](https://www.thomann.pl/thomann_tibetan_zen_singing_bowl_1200g.htm) | 398 zł | -7% | **-9%** |
+| [Thomann Shaman Double Flute](https://www.thomann.pl/thomann_shaman_double_flute.htm) | 799 zł | -13% | **-14%** |
 
-### 📦 Stock changes (10)
+…and 2 more in the full report.
+
+### 📦 Stock changes (4)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Marcus Miller V3 4 New Gen Tobacco Sunburst](https://www.thomann.pl/marcus_miller_v3_4_new_gen_tobacco_sunburst.htm) | 1 666 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Hohner Bravo II 60 Black silent key](https://www.thomann.pl/hohner_bravo_ii_60_black_silent_key.htm) | 5 699 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Hils HNB5 Gun Metal Grey](https://www.thomann.pl/hils_hnb5_gun_metal_grey.htm) | 1 969 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Soran Dual Stomp Pedal Lite](https://www.thomann.pl/soran_dual_stomp_pedal_lite.htm) | 259 zł | dostępny w magazynie | **Dostępny za 9–12 tygodnie** |
-| [Harley Benton ST-20SB w/Soran Dual Lite](https://www.thomann.pl/harley_benton_st_20sb_w_soran_dual_lite.htm) | 615 zł | dostępny w magazynie | **Dostępny za 9–12 tygodnie** |
-| [Lewitt LCT 441 FLEX](https://www.thomann.pl/lewitt_lct_441_flex.htm) | 1 290 zł | Dostępny w magazynie | **Dostępny za 2–3 tygodnie** |
-| [Harley Benton SC-400 GT w/Soran Dual Lite](https://www.thomann.pl/harley_benton_sc_400_gt_w_soran_dual_lite.htm) | 879 zł | dostępny w magazynie | **Dostępny za 9–12 tygodnie** |
-| [Mooer Hornet 15i Modeling Amp Black](https://www.thomann.pl/mooer_hornet_15i_modeling_amp_black.htm) | 355 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Harley Benton JB-20 CA w/Soran Dual Lite](https://www.thomann.pl/harley_benton_jb_20_ca_w_soran_dual_lite.htm) | 749 zł | dostępny w magazynie | **Dostępny za 9–12 tygodnie** |
-| [Harley Benton BM-75 Trans Red Deluxe Series](https://www.thomann.pl/harley_benton_bm_75_trans_red.htm) | 1 190 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Waves eMotion LV1 Full Access Bundle](https://www.thomann.pl/waves_emotion_lv1_full_access_bundle.htm) | 48 690 zł | Dostępny w magazynie | **Dostępny za 3–4 tygodnie** |
+| [Harley Benton R-458MN LH WH](https://www.thomann.pl/harley_benton_r_458mn_lh_wh.htm) | 699 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Mooer F15i Li Modeling Guitar PB](https://www.thomann.pl/mooer_f15i_li_modeling_guitar_pb.htm) | 549 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Fun Generation Magic Sky LED Bundle](https://www.thomann.pl/fun_generation_magic_sky_led_bundle.htm) | 99 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
 
 <!-- DASHBOARD:END -->
 
