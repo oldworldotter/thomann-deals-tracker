@@ -635,6 +635,10 @@
   "price": 4222.0,
   "removed_at": "2026-11-26T03:59Z"
  },
+ "line6_helix_hx_effects.htm": {
+  "price": 1990.0,
+  "removed_at": "2026-11-29T16:00Z"
+ },
  "litecraft_beamx.12.htm": {
   "price": 1299.0,
   "removed_at": "2026-11-16T19:34Z"
@@ -863,6 +867,10 @@
   "price": 8333.0,
   "removed_at": "2026-11-27T15:59Z"
  },
+ "prs_se_a20e_antique_white.htm": {
+  "price": 1490.0,
+  "removed_at": "2026-11-29T16:00Z"
+ },
  "prs_se_custom_24_s_h_ca_2025.htm": {
   "price": 3990.0,
   "removed_at": "2026-11-26T10:00Z"
@@ -978,6 +986,10 @@
  "sela_sepcab2_cabasa_115_mm.htm": {
   "price": 77.0,
   "removed_at": "2026-11-25T21:59Z"
+ },
+ "sela_tongue_drum_se_375.htm": {
+  "price": 244.0,
+  "removed_at": "2026-11-29T16:00Z"
  },
  "shure_blx24sm58_s8.htm": {
   "price": 1666.0,
@@ -1174,6 +1186,10 @@
  "terre_djembe_carved_dragon_50cm.htm": {
   "price": 259.0,
   "removed_at": "2026-11-28T21:49Z"
+ },
+ "terre_schamanentrommel_50cm.htm": {
+  "price": 261.0,
+  "removed_at": "2026-11-29T16:00Z"
  },
  "terre_shaman_drum_goat_skin.htm": {
   "price": 299.0,

@@ -3,34 +3,43 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-29 13:19 CET · **1760** deals tracked of 1760 advertised · checks every **3 h**
+**Last check:** 2026-11-29 17:00 CET · **1754** deals tracked of 1754 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-❌ 4 removed deals · 📦 7 stock changes → [full report](changes/2026-11-29T1219Z.md)
+❌ 4 removed deals · 🏷️ 1 discount changes · 📦 10 stock changes → [full report](changes/2026-11-29T1600Z.md)
 
 ### ❌ Removed deals (4)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [Allen & Heath SQ7](https://www.thomann.pl/allen_heath_sq7.htm) | 15 444 zł |  |  | Dostępny w magazynie |  |
-| [Erica Synths Nightverb](https://www.thomann.pl/erica_synths_nightverb.htm) | 1 799 zł |  |  | Dostępny w magazynie |  |
-| [ESP LTD EC-1000 Piezo QM STBLK](https://www.thomann.pl/esp_ec_1000_piezo_qm_stb.htm) | 4 499 zł |  |  | Dostępny w magazynie | Deal |
-| [Gibson ES-335 60s Vintage Burst](https://www.thomann.pl/gibson_es_335_60s_vintage_burst.htm) | 12 890 zł |  |  | Dostępny w magazynie |  |
+| [Line6 Helix HX Effects](https://www.thomann.pl/line6_helix_hx_effects.htm) | 1 990 zł | ‑19% | 2 444 zł | Dostępny w magazynie |  |
+| [PRS SE A20E Antique White](https://www.thomann.pl/prs_se_a20e_antique_white.htm) | 1 490 zł |  |  | dostępny w magazynie |  |
+| [Sela Tongue Drum SE 375](https://www.thomann.pl/sela_tongue_drum_se_375.htm) | 244 zł |  |  | Dostępny w magazynie |  |
+| [Terre Shaman Drum Goat Skin Shorn 50](https://www.thomann.pl/terre_schamanentrommel_50cm.htm) | 261 zł |  |  | Dostępny w magazynie |  |
 
-### 📦 Stock changes (7)
+### 🏷️ Discount changes (1)
+
+| Product | Price | Discount was | Discount now |
+|---|--:|--:|--:|
+| [Fun Generation MiniSpider FX 8x3W RGBW](https://www.thomann.pl/fun_generation_minispider_fx_8x3w_rgbw.htm) | 444 zł | none | **-13%** |
+
+### 📦 Stock changes (10)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Hils Next HN6 Ultra Violet](https://www.thomann.pl/hils_next_hn6_ultra_violet.htm) | 2 599 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Stairville FS-x350 LED Follow Spot Bundle](https://www.thomann.pl/stairville_fs_x350_led_follow_spot_bundle.htm) | 4 159 zł | Dostępny w magazynie | **Dostępny za 2–3 tygodnie** |
-| [Kala Ukadelic Bamboo Ukulele Sop.](https://www.thomann.pl/kala_ukadelic_bamboo_ukulele_sop.htm) | 98 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [SKB iSF4U](https://www.thomann.pl/skb_isf4u.htm) | 1 590 zł | Dostępny w magazynie | **Dostępny za 11–14 tygodnie** |
-| [Hils HNB5 Black](https://www.thomann.pl/hils_hnb5_black.htm) | 2 199 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Kala KA-MRT-BLU-C Concert Ukulele](https://www.thomann.pl/kala_ka_mrt_blu_c_concert_ukulele.htm) | 169 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Torso Electronics T1](https://www.thomann.pl/torso_electronics_t1.htm) | 1 985 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Marcus Miller V3 4 New Gen Tobacco Sunburst](https://www.thomann.pl/marcus_miller_v3_4_new_gen_tobacco_sunburst.htm) | 1 666 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Hohner Bravo II 60 Black silent key](https://www.thomann.pl/hohner_bravo_ii_60_black_silent_key.htm) | 5 699 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Hils HNB5 Gun Metal Grey](https://www.thomann.pl/hils_hnb5_gun_metal_grey.htm) | 1 969 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Soran Dual Stomp Pedal Lite](https://www.thomann.pl/soran_dual_stomp_pedal_lite.htm) | 259 zł | dostępny w magazynie | **Dostępny za 9–12 tygodnie** |
+| [Harley Benton ST-20SB w/Soran Dual Lite](https://www.thomann.pl/harley_benton_st_20sb_w_soran_dual_lite.htm) | 615 zł | dostępny w magazynie | **Dostępny za 9–12 tygodnie** |
+| [Lewitt LCT 441 FLEX](https://www.thomann.pl/lewitt_lct_441_flex.htm) | 1 290 zł | Dostępny w magazynie | **Dostępny za 2–3 tygodnie** |
+| [Harley Benton SC-400 GT w/Soran Dual Lite](https://www.thomann.pl/harley_benton_sc_400_gt_w_soran_dual_lite.htm) | 879 zł | dostępny w magazynie | **Dostępny za 9–12 tygodnie** |
+| [Mooer Hornet 15i Modeling Amp Black](https://www.thomann.pl/mooer_hornet_15i_modeling_amp_black.htm) | 355 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Harley Benton JB-20 CA w/Soran Dual Lite](https://www.thomann.pl/harley_benton_jb_20_ca_w_soran_dual_lite.htm) | 749 zł | dostępny w magazynie | **Dostępny za 9–12 tygodnie** |
+| [Harley Benton BM-75 Trans Red Deluxe Series](https://www.thomann.pl/harley_benton_bm_75_trans_red.htm) | 1 190 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
 
 <!-- DASHBOARD:END -->
 
