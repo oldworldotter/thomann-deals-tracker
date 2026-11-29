@@ -951,9 +951,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "alesis_strike_amp_8_mk2.htm",
   "last_change": "2026-11-20T21:59Z",
+  "last_seen": "2026-11-29T04:00Z",
   "max_price": 999.0,
   "min_price": 990.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Alesis Strike Amp 8 MK2",
   "price": 999.0,
   "ref_price": null,
@@ -4157,27 +4158,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/chamsys_magicq_magic_dmx_full_dongle.htm"
  },
- "chamsys_magicq_mini_connect_bundle.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "chamsys_magicq_mini_connect_bundle.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-29T00:59Z",
-  "max_price": 5099.0,
-  "min_price": 4999.0,
-  "missing_runs": 1,
-  "name": "ChamSys MagicQ Mini Connect Bundle",
-  "price": 5099.0,
-  "ref_price": null,
-  "reported_price": 5099.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/chamsys_magicq_mini_connect_bundle.htm"
- },
  "chamsys_quickq_20_tour_bundle.htm": {
   "badge": "",
   "discount": null,
@@ -6525,9 +6505,10 @@
   "first_seen": "2026-11-29T04:00Z",
   "id": "erica_synths_steampipe.htm",
   "last_change": "2026-11-29T04:00Z",
+  "last_seen": "2026-11-29T04:00Z",
   "max_price": 4090.0,
   "min_price": 4090.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Erica Synths Steampipe",
   "price": 4090.0,
   "ref_price": 4899.0,
@@ -6746,9 +6727,10 @@
   "first_seen": "2026-11-29T04:00Z",
   "id": "esp_ltd_ec_01_ft_black_fluence.htm",
   "last_change": "2026-11-29T04:00Z",
+  "last_seen": "2026-11-29T04:00Z",
   "max_price": 4990.0,
   "min_price": 4990.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "ESP LTD EC-1000 FT Black Fluence",
   "price": 4990.0,
   "ref_price": 8444.0,
@@ -7402,7 +7384,7 @@
   "url": "https://www.thomann.pl/fabfilter_pro_bundle.htm"
  },
  "fabfilter_pro_q_4.htm": {
-  "badge": "",
+  "badge": "Deal",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "fabfilter_pro_q_4.htm",
@@ -7415,6 +7397,7 @@
   "ref_price": null,
   "reported_price": 444.0,
   "sections": [
+   "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert"
   ],
   "stock": "Pobierz licencję",
@@ -9729,14 +9712,14 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "gibson_es_335_60s_vintage_burst.htm",
-  "last_change": "2026-11-26T21:59Z",
+  "last_change": "2026-11-29T06:59Z",
   "max_price": 13790.0,
-  "min_price": 13190.0,
+  "min_price": 12890.0,
   "missing_runs": 0,
   "name": "Gibson ES-335 60s Vintage Burst",
-  "price": 13790.0,
+  "price": 12890.0,
   "ref_price": null,
-  "reported_price": 13790.0,
+  "reported_price": 12890.0,
   "sections": [
    "Przegląd wszystkich ofert"
   ],
@@ -18025,27 +18008,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/lsl_thin_bone_3tb_light_aged.htm"
  },
- "ludwig_13_x06_supralite.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T18:17Z",
-  "id": "ludwig_13_x06_supralite.htm",
-  "last_change": "2026-11-26T12:57Z",
-  "last_seen": "2026-11-29T00:59Z",
-  "max_price": 879.0,
-  "min_price": 869.0,
-  "missing_runs": 1,
-  "name": "Ludwig 13\"x06\" Supralite",
-  "price": 879.0,
-  "ref_price": null,
-  "reported_price": 879.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/ludwig_13_x06_supralite.htm"
- },
  "ludwig_13_x07_universal_brass_chrome.htm": {
   "badge": "",
   "discount": 32,
@@ -22516,7 +22478,7 @@
   "url": "https://www.thomann.pl/ortofon_dj_s_spare_stylus_twin.htm"
  },
  "otamatone_classic_white.htm": {
-  "badge": "",
+  "badge": "Deal",
   "discount": null,
   "first_seen": "2026-11-18T15:59Z",
   "id": "otamatone_classic_white.htm",
@@ -22529,6 +22491,7 @@
   "ref_price": null,
   "reported_price": 111.0,
   "sections": [
+   "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert"
   ],
   "stock": "Dostępny w magazynie",
@@ -25534,7 +25497,6 @@
   "ref_price": null,
   "reported_price": 2333.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert",
    "Wyróżnione okazje"
   ],
@@ -29063,27 +29025,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/syrincs_d8_column.htm"
  },
- "t_rex_replicator_dluxe_tape_echo.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "t_rex_replicator_dluxe_tape_echo.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-29T00:59Z",
-  "max_price": 1590.0,
-  "min_price": 1555.0,
-  "missing_runs": 1,
-  "name": "T-Rex Replicator D´Luxe Tape Echo",
-  "price": 1590.0,
-  "ref_price": null,
-  "reported_price": 1590.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/t_rex_replicator_dluxe_tape_echo.htm"
- },
  "takamine_dsf48c.htm": {
   "badge": "",
   "discount": null,
@@ -29143,27 +29084,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/takamine_gd11mcens_2.htm"
- },
- "takamine_gd51_nat.htm": {
-  "badge": "",
-  "discount": 16,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "takamine_gd51_nat.htm",
-  "last_change": "2026-11-25T18:59Z",
-  "last_seen": "2026-11-29T00:59Z",
-  "max_price": 1299.0,
-  "min_price": 1299.0,
-  "missing_runs": 1,
-  "name": "Takamine GD51 Nat",
-  "price": 1299.0,
-  "ref_price": 1545.0,
-  "reported_price": 1299.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/takamine_gd51_nat.htm"
  },
  "takamine_gf49ce_cb.htm": {
   "badge": "",
@@ -34509,7 +34429,7 @@
   "url": "https://www.thomann.pl/yamaha_p_225_wh.htm"
  },
  "yamaha_p_45_b.htm": {
-  "badge": "Deal",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "yamaha_p_45_b.htm",
@@ -34522,7 +34442,6 @@
   "ref_price": null,
   "reported_price": 1350.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert"
   ],
   "stock": "Dostępny w magazynie",
