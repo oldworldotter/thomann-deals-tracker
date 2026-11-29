@@ -3,28 +3,27 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-29 07:59 CET · **1768** deals tracked of 1768 advertised · checks every **3 h**
+**Last check:** 2026-11-29 11:00 CET · **1764** deals tracked of 1764 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-❌ 4 removed deals · 💸 1 price drops → [full report](changes/2026-11-29T0659Z.md)
+❌ 3 removed deals · 📦 1 stock changes → [full report](changes/2026-11-29T1000Z.md)
 
-### ❌ Removed deals (4)
+### ❌ Removed deals (3)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [Takamine GD51 Nat](https://www.thomann.pl/takamine_gd51_nat.htm) | 1 299 zł | ‑16% | 1 545 zł | Dostępny w magazynie |  |
-| [ChamSys MagicQ Mini Connect Bundle](https://www.thomann.pl/chamsys_magicq_mini_connect_bundle.htm) | 5 099 zł |  |  | Dostępny w magazynie |  |
-| [Ludwig 13"x06" Supralite](https://www.thomann.pl/ludwig_13_x06_supralite.htm) | 879 zł |  |  | Dostępny w magazynie |  |
-| [T-Rex Replicator D´Luxe Tape Echo](https://www.thomann.pl/t_rex_replicator_dluxe_tape_echo.htm) | 1 590 zł |  |  | Dostępny w magazynie |  |
+| [ESP LTD EC-1000 FT Black Fluence](https://www.thomann.pl/esp_ltd_ec_01_ft_black_fluence.htm) | 4 990 zł | ‑41% | 8 444 zł | Dostępny w magazynie |  |
+| [Erica Synths Steampipe](https://www.thomann.pl/erica_synths_steampipe.htm) | 4 090 zł | ‑17% | 4 899 zł | Dostępny w magazynie |  |
+| [Alesis Strike Amp 8 MK2](https://www.thomann.pl/alesis_strike_amp_8_mk2.htm) | 999 zł |  |  | Dostępny w magazynie |  |
 
-### 💸 Price drops (1)
+### 📦 Stock changes (1)
 
-| Product | Was | Now | Change | Discount | 30-day best | Stock |
-|---|--:|--:|--:|--:|--:|---|
-| [Gibson ES-335 60s Vintage Burst](https://www.thomann.pl/gibson_es_335_60s_vintage_burst.htm) | 13 790 zł | **12 890 zł** | -6.5% |  |  | Dostępny w magazynie |
+| Product | Price | Was | Now |
+|---|--:|---|---|
+| [ASM Leviasynth Desktop](https://www.thomann.pl/asm_leviasynth_desktop.htm) | 7 899 zł | Dostępny w magazynie | **wyprzedany** |
 
 <!-- DASHBOARD:END -->
 

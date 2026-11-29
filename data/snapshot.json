@@ -945,27 +945,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/alesis_samplepad_4.htm"
  },
- "alesis_strike_amp_8_mk2.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "alesis_strike_amp_8_mk2.htm",
-  "last_change": "2026-11-20T21:59Z",
-  "last_seen": "2026-11-29T04:00Z",
-  "max_price": 999.0,
-  "min_price": 990.0,
-  "missing_runs": 1,
-  "name": "Alesis Strike Amp 8 MK2",
-  "price": 999.0,
-  "ref_price": null,
-  "reported_price": 990.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/alesis_strike_amp_8_mk2.htm"
- },
  "alfred_stingl_by_hoefner_as185_v1_4_violin_set_as.htm": {
   "badge": "",
   "discount": null,
@@ -1194,9 +1173,10 @@
   "first_seen": "2026-11-17T15:59Z",
   "id": "allen_heath_sq7.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-29T06:59Z",
   "max_price": 15444.0,
   "min_price": 15190.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Allen & Heath SQ7",
   "price": 15444.0,
   "ref_price": null,
@@ -1835,7 +1815,7 @@
   "discount": 12,
   "first_seen": "2026-11-27T00:59Z",
   "id": "asm_leviasynth_desktop.htm",
-  "last_change": "2026-11-27T00:59Z",
+  "last_change": "2026-11-29T10:00Z",
   "max_price": 7899.0,
   "min_price": 7899.0,
   "missing_runs": 0,
@@ -1846,8 +1826,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "wyprzedany",
+  "stock_state": "out",
   "url": "https://www.thomann.pl/asm_leviasynth_desktop.htm"
  },
  "asm_leviasynth_keyboard.htm": {
@@ -6465,9 +6445,10 @@
   "first_seen": "2026-11-29T04:00Z",
   "id": "erica_synths_nightverb.htm",
   "last_change": "2026-11-29T04:00Z",
+  "last_seen": "2026-11-29T06:59Z",
   "max_price": 1799.0,
   "min_price": 1799.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Erica Synths Nightverb",
   "price": 1799.0,
   "ref_price": null,
@@ -6498,27 +6479,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/erica_synths_razornator.htm"
- },
- "erica_synths_steampipe.htm": {
-  "badge": "",
-  "discount": 17,
-  "first_seen": "2026-11-29T04:00Z",
-  "id": "erica_synths_steampipe.htm",
-  "last_change": "2026-11-29T04:00Z",
-  "last_seen": "2026-11-29T04:00Z",
-  "max_price": 4090.0,
-  "min_price": 4090.0,
-  "missing_runs": 1,
-  "name": "Erica Synths Steampipe",
-  "price": 4090.0,
-  "ref_price": 4899.0,
-  "reported_price": 4090.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/erica_synths_steampipe.htm"
  },
  "erica_synths_xenodrive.htm": {
   "badge": "",
@@ -6606,9 +6566,10 @@
   "first_seen": "2026-11-29T04:00Z",
   "id": "esp_ec_1000_piezo_qm_stb.htm",
   "last_change": "2026-11-29T04:00Z",
+  "last_seen": "2026-11-29T06:59Z",
   "max_price": 4499.0,
   "min_price": 4499.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "ESP LTD EC-1000 Piezo QM STBLK",
   "price": 4499.0,
   "ref_price": null,
@@ -6720,27 +6681,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/esp_ltd_arrow_qm_dark_brown_burst.htm"
- },
- "esp_ltd_ec_01_ft_black_fluence.htm": {
-  "badge": "",
-  "discount": 41,
-  "first_seen": "2026-11-29T04:00Z",
-  "id": "esp_ltd_ec_01_ft_black_fluence.htm",
-  "last_change": "2026-11-29T04:00Z",
-  "last_seen": "2026-11-29T04:00Z",
-  "max_price": 4990.0,
-  "min_price": 4990.0,
-  "missing_runs": 1,
-  "name": "ESP LTD EC-1000 FT Black Fluence",
-  "price": 4990.0,
-  "ref_price": 8444.0,
-  "reported_price": 4990.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/esp_ltd_ec_01_ft_black_fluence.htm"
  },
  "esp_ltd_hh3_1000fr_metallic_silver.htm": {
   "badge": "",
@@ -9713,9 +9653,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "gibson_es_335_60s_vintage_burst.htm",
   "last_change": "2026-11-29T06:59Z",
+  "last_seen": "2026-11-29T06:59Z",
   "max_price": 13790.0,
   "min_price": 12890.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Gibson ES-335 60s Vintage Burst",
   "price": 12890.0,
   "ref_price": null,
@@ -16264,7 +16205,7 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny za 1–2 tygodnie",
+  "stock": "Dostępny za 2–3 tygodnie",
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/kala_surf_surfs_up_ukulele.htm"
  },
@@ -23094,7 +23035,7 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
+  "stock": "dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/proel_digipad_8.htm"
  },

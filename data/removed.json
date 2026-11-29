@@ -7,6 +7,10 @@
   "price": 10333.0,
   "removed_at": "2026-11-28T21:49Z"
  },
+ "alesis_strike_amp_8_mk2.htm": {
+  "price": 999.0,
+  "removed_at": "2026-11-29T10:00Z"
+ },
  "alesis_strike_multipad.htm": {
   "price": 1990.0,
   "removed_at": "2026-11-22T00:59Z"
@@ -247,6 +251,10 @@
   "price": 1790.0,
   "removed_at": "2026-11-24T12:59Z"
  },
+ "erica_synths_steampipe.htm": {
+  "price": 4090.0,
+  "removed_at": "2026-11-29T10:00Z"
+ },
  "esp_e_ii_m_ii_hst_p_msfmg.htm": {
   "price": 10555.0,
   "removed_at": "2026-11-24T12:59Z"
@@ -262,6 +270,10 @@
  "esp_ltd_ec_01_ft_black.htm": {
   "price": 3111.0,
   "removed_at": "2026-11-27T03:59Z"
+ },
+ "esp_ltd_ec_01_ft_black_fluence.htm": {
+  "price": 4990.0,
+  "removed_at": "2026-11-29T10:00Z"
  },
  "esp_ltd_mt_i_mick_thomson_sig.htm": {
   "price": 7222.0,
