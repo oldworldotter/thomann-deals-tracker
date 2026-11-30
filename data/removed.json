@@ -19,6 +19,10 @@
   "price": 898.0,
   "removed_at": "2026-11-22T21:59Z"
  },
+ "alfred_stingl_by_hoefner_as_190_c_cello_set_3_4.htm": {
+  "price": 3499.0,
+  "removed_at": "2026-11-30T01:00Z"
+ },
  "allen_heath_sq7.htm": {
   "price": 15444.0,
   "removed_at": "2026-11-29T12:19Z"
@@ -122,6 +126,10 @@
  "bs_metropolitan_c_trumpet.htm": {
   "price": 16190.0,
   "removed_at": "2026-11-23T18:59Z"
+ },
+ "buffet_crampon_bc4131_2_0_oboe.htm": {
+  "price": 8799.0,
+  "removed_at": "2026-11-30T01:00Z"
  },
  "bulldog_phoenix_zebrano.htm": {
   "price": 299.0,
@@ -231,6 +239,10 @@
   "price": 579.0,
   "removed_at": "2026-11-27T12:59Z"
  },
+ "electro_harmonix_silencer.htm": {
+  "price": 294.0,
+  "removed_at": "2026-11-30T01:00Z"
+ },
  "electro_harmonix_triangle_big_muff_fuzz.htm": {
   "price": 309.0,
   "removed_at": "2026-11-24T12:59Z"
@@ -322,6 +334,10 @@
  "eve_audio_sc204.htm": {
   "price": 1045.0,
   "removed_at": "2026-11-20T13:00Z"
+ },
+ "eventide_h9_harmonizer_gen_2.htm": {
+  "price": 2890.0,
+  "removed_at": "2026-11-30T01:00Z"
  },
  "fender_57_stratocaster_nocaster_bl_hr.htm": {
   "price": 17890.0,
@@ -518,6 +534,10 @@
  "hils_next_hn7_ltd_g_tbk.htm": {
   "price": 2444.0,
   "removed_at": "2026-11-24T12:59Z"
+ },
+ "hk_audio_l5_lts.htm": {
+  "price": 3899.0,
+  "removed_at": "2026-11-30T01:00Z"
  },
  "hk_audio_polar_12_mk2_bk_power_bundle.htm": {
   "price": 7399.0,
@@ -730,6 +750,10 @@
  "martin_guitar_d_jr_e_streetmaster.htm": {
   "price": 3069.0,
   "removed_at": "2026-11-24T22:00Z"
+ },
+ "martin_guitar_sc_13e_mod_ziricote_burst_sp.htm": {
+  "price": 7899.0,
+  "removed_at": "2026-11-30T01:00Z"
  },
  "martin_guitars_00028_sunburst.htm": {
   "price": 16290.0,
@@ -958,6 +982,10 @@
  "rodenberg_sl_od_deluxe_od_dist_boost.htm": {
   "price": 875.0,
   "removed_at": "2026-11-27T12:59Z"
+ },
+ "roland_rdt_r_drum_throne_round.htm": {
+  "price": 455.0,
+  "removed_at": "2026-11-30T01:00Z"
  },
  "sandberg_california_central_5_pf_tsb.htm": {
   "price": 7799.0,
@@ -1207,6 +1235,14 @@
   "price": 1999.0,
   "removed_at": "2026-11-27T12:59Z"
  },
+ "takamine_gn71ce_2_nat.htm": {
+  "price": 2090.0,
+  "removed_at": "2026-11-30T01:00Z"
+ },
+ "takamine_gn75cetbk.htm": {
+  "price": 2399.0,
+  "removed_at": "2026-11-30T01:00Z"
+ },
  "tannoy_gold_7.htm": {
   "price": 1166.0,
   "removed_at": "2026-11-26T16:00Z"
@@ -1238,6 +1274,10 @@
  "terre_shaman_drum_goat_skin.htm": {
   "price": 299.0,
   "removed_at": "2026-11-27T00:59Z"
+ },
+ "terre_shaman_drum_goat_tree_shorn_50.htm": {
+  "price": 349.0,
+  "removed_at": "2026-11-30T01:00Z"
  },
  "the_box_pro_dsp_18_sub.htm": {
   "price": 1750.0,

@@ -3,45 +3,57 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-29 23:00 CET · **1737** deals tracked of 1737 advertised · checks every **3 h**
+**Last check:** 2026-11-30 02:00 CET · **1732** deals tracked of 1732 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-❌ 7 removed deals · 🏷️ 1 discount changes · 📦 9 stock changes → [full report](changes/2026-11-29T2200Z.md)
+❌ 10 removed deals · ✅ 11 back in stock · 📦 7 stock changes → [full report](changes/2026-11-30T0100Z.md)
 
-### ❌ Removed deals (7)
+### ❌ Removed deals (10)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [Electro Harmonix LPB-3 Boost & EQ](https://www.thomann.pl/electro_harmonix_lpb_3_boost_eq.htm) | 444 zł | ‑33% | 666 zł | Dostępny w magazynie |  |
-| [Martin Guitar D35 Ambertone](https://www.thomann.pl/martin_guitars_d35_ambertone.htm) | 16 290 zł | ‑22% | 20 890 zł | Dostępny w magazynie |  |
-| [Crazy Tube Circuits Venus](https://www.thomann.pl/crazy_tube_circuits_venus.htm) | 1 058 zł |  |  | Dostępny w magazynie |  |
-| [DiGiCo S31](https://www.thomann.pl/digico_s31.htm) | 35 490 zł |  |  | Dostępny w magazynie |  |
-| [Furch Vintage 2 D-SM a VTC](https://www.thomann.pl/furch_vintage_2_d_sm_a_vtc.htm) | 8 399 zł |  |  | Dostępny w magazynie |  |
-| [Tech 21 Killer Blue Wail](https://www.thomann.pl/tech_21_killer_blue_wail.htm) | 659 zł |  |  | Dostępny w magazynie |  |
-| [Yamaha TAS1 C Natural](https://www.thomann.pl/yamaha_tas1_c_natural.htm) | 4 555 zł |  |  | Dostępny w magazynie |  |
+| [Takamine GN75CETBK](https://www.thomann.pl/takamine_gn75cetbk.htm) | 2 399 zł | ‑11% | 2 699 zł | Dostępny w magazynie |  |
+| [Alfred Stingl by Höfner AS-190-C Cello Set 3/4](https://www.thomann.pl/alfred_stingl_by_hoefner_as_190_c_cello_set_3_4.htm) | 3 499 zł |  |  | Dostępny w magazynie |  |
+| [Buffet Crampon BC4131-2-0 Oboe](https://www.thomann.pl/buffet_crampon_bc4131_2_0_oboe.htm) | 8 799 zł |  |  | Dostępny w magazynie |  |
+| [Electro Harmonix Silencer](https://www.thomann.pl/electro_harmonix_silencer.htm) | 294 zł |  |  | Dostępny w magazynie |  |
+| [Eventide H9 Harmonizer Gen 2](https://www.thomann.pl/eventide_h9_harmonizer_gen_2.htm) | 2 890 zł |  |  | Dostępny w magazynie |  |
+| [HK Audio L5 LTS](https://www.thomann.pl/hk_audio_l5_lts.htm) | 3 899 zł |  |  | Dostępny w magazynie |  |
+| [Martin Guitar SC-13E MOD Ziricote Burst Sp](https://www.thomann.pl/martin_guitar_sc_13e_mod_ziricote_burst_sp.htm) | 7 899 zł |  |  | Dostępny w magazynie |  |
+| [Roland RDT-R Drum Throne Round](https://www.thomann.pl/roland_rdt_r_drum_throne_round.htm) | 455 zł |  |  | Dostępny za 1–2 tygodnie |  |
+| [Takamine GN71CE-NAT](https://www.thomann.pl/takamine_gn71ce_2_nat.htm) | 2 090 zł |  |  | Dostępny w magazynie |  |
+| [Terre Shaman Drum Goat Tree Shorn 50](https://www.thomann.pl/terre_shaman_drum_goat_tree_shorn_50.htm) | 349 zł |  |  | Dostępny w magazynie |  |
 
-### 🏷️ Discount changes (1)
-
-| Product | Price | Discount was | Discount now |
-|---|--:|--:|--:|
-| [Yamaha YDS-122 Digital Saxophone](https://www.thomann.pl/yamaha_yds_122_digital_saxophone.htm) | 1 729 zł | -12% | **none** |
-
-### 📦 Stock changes (9)
+### ✅ Back in stock (11)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Markbass Nano Mark II Head](https://www.thomann.pl/markbass_nano_mark_ii_head.htm) | 1 129 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Mooer GL100 Groove Loop/Drum](https://www.thomann.pl/mooer_gl100_groove_loop_drum.htm) | 455 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Harley Benton TE-20HH LH w/Soran Dual Stomp](https://www.thomann.pl/harley_benton_te_20hh_lh_w_soran_dual_stomp.htm) | 699 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Behringer X32 Rack Live 40 Bundle](https://www.thomann.pl/behringer_x32_rack_live_40_bundle.htm) | 3 599 zł | Dostępny w magazynie | **Dostępny za 2–3 tygodnie** |
-| [Lewitt LCT 640 TS](https://www.thomann.pl/lewitt_lct_640_ts_authentica.htm) | 2 899 zł | Dostępny w magazynie | **wyprzedany** |
-| [Radial Engineering Power-1](https://www.thomann.pl/radial_engineering_power_1.htm) | 569 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Ableton Move](https://www.thomann.pl/ableton_move.htm) | 1 766 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Neumann NDH 30 Black Edition](https://www.thomann.pl/neumann_ndh_30_black_edition.htm) | 2 599 zł | Dostępny w magazynie | **Dostępny za 2–3 tygodnie** |
-| [Botex PSA 321](https://www.thomann.pl/botex_psa_321_stromverteiler_32a.htm) | 1 299 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Mooer GL100 Groove Loop/Drum](https://www.thomann.pl/mooer_gl100_groove_loop_drum.htm) | 455 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [ESP LTD MH-1000 Evertune Charcoal](https://www.thomann.pl/esp_ltd_mh_1000_evertune_charcoal.htm) | 5 199 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [Yamaha CSP-255 B](https://www.thomann.pl/yamaha_csp_255_b.htm) | 10 780 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [Kala Ukadelic Bamboo Ukulele Sop.](https://www.thomann.pl/kala_ukadelic_bamboo_ukulele_sop.htm) | 98 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [Global Truss Speaker Mount for F31-45](https://www.thomann.pl/global_truss_speaker_mount_for_f31_45.htm) | 349 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [Citadel Dynazero](https://www.thomann.pl/citadel_dynazero.htm) | 395 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [Mooer Hornet 15i Modeling Amp Black](https://www.thomann.pl/mooer_hornet_15i_modeling_amp_black.htm) | 355 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [Mooer Hornet 15i Modeling Amp White](https://www.thomann.pl/mooer_hornet_05i_modeling_amp_white.htm) | 355 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [Mooer F15i Li Modeling Guitar PB](https://www.thomann.pl/mooer_f15i_li_modeling_guitar_pb.htm) | 549 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [Kala KA-MRT-PUR-S Soprano Ukulele](https://www.thomann.pl/kala_ka_mrt_pur_s_soprano_ukulele.htm) | 155 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+
+…and 1 more in the full report.
+
+### 📦 Stock changes (7)
+
+| Product | Price | Was | Now |
+|---|--:|---|---|
+| [Steven Slate Audio VSX Immersion One](https://www.thomann.pl/steven_slate_audio_vsx_immersion_one.htm) | 2 555 zł | Dostępny w magazynie | **Dostępny za 2–3 tygodnie** |
+| [MA Lighting grandMA3 onPC C+F Wing Bundle](https://www.thomann.pl/ma_lighting_grandma3_onpc_cf_wing_bundle.htm) | 45 590 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Kupo CT-40MKB Bundle](https://www.thomann.pl/kupo_ct_40mkb_bundle.htm) | 999 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Stairville BEL4 Battery Event Ligh Bundle](https://www.thomann.pl/stairville_bel4_battery_event_ligh_bundle.htm) | 990 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **wyprzedany** |
+| [PRS DGT 15 Head](https://www.thomann.pl/prs_dgt_15_head.htm) | 3 090 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Kala KA-MRT-RED-C Concert Ukulele](https://www.thomann.pl/kala_ka_mrt_red_c_konzert_ukulele.htm) | 173 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Laserworld DS-3000RGB MK5](https://www.thomann.pl/laserworld_ds_3000rgb_mk5.htm) | 4 399 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
 
 <!-- DASHBOARD:END -->
 
