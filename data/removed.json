@@ -1,8 +1,4 @@
 {
- "alesis_nitro_ultimate_drum_kit_bundle.htm": {
-  "price": 3499.0,
-  "removed_at": "2026-11-28T01:00Z"
- },
  "alesis_strata_prime_e_drum_kit.htm": {
   "price": 10333.0,
   "removed_at": "2026-11-28T21:49Z"
@@ -618,10 +614,6 @@
  "kala_ukadelic_soprano_uku_bl.htm": {
   "price": 88.0,
   "removed_at": "2026-11-26T16:00Z"
- },
- "km_12197.htm": {
-  "price": 171.0,
-  "removed_at": "2026-11-28T04:00Z"
  },
  "korg_pa_1000.htm": {
   "price": 7499.0,
@@ -1346,10 +1338,6 @@
  "tone_king_imperial_tri_tube_preamp.htm": {
   "price": 2399.0,
   "removed_at": "2026-11-25T18:59Z"
- },
- "torso_electronics_t1.htm": {
-  "price": 1985.0,
-  "removed_at": "2026-11-29T19:00Z"
  },
  "torso_electronics_t1_white.htm": {
   "price": 1990.0,

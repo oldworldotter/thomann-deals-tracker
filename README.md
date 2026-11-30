@@ -3,30 +3,57 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-30 07:59 CET · **1731** deals tracked of 1731 advertised · checks every **3 h**
+**Last check:** 2026-11-30 11:00 CET · **1726** deals tracked of 1725 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-✅ 17 back in stock → [full report](changes/2026-11-30T0659Z.md)
+🔁 3 returned deals · 📈 4 price increases · ✅ 11 back in stock · 📦 5 stock changes → [full report](changes/2026-11-30T1000Z.md)
 
-### ✅ Back in stock (17)
+### 🔁 Returned deals (3)
+
+| Product | Price | Price when removed | Discount | 30-day best | Stock | Removed |
+|---|--:|--:|--:|--:|---|---|
+| [Torso Electronics T1](https://www.thomann.pl/torso_electronics_t1.htm) | **1 985 zł** | 1 985 zł | ‑17% | 2 390 zł | dostępny w magazynie | 2026‑11‑29 20:00 |
+| [Alesis Nitro Ultimate Drum Kit Bundle](https://www.thomann.pl/alesis_nitro_ultimate_drum_kit_bundle.htm) | **3 499 zł** | 3 499 zł |  |  | Dostępny za 1–2 tygodnie | 2026‑11‑28 02:00 |
+| [K&M 12197](https://www.thomann.pl/km_12197.htm) | **169 zł** | 171 zł |  |  | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | 2026‑11‑28 05:00 |
+
+### 📈 Price increases (4)
+
+| Product | Was | Now | Change | Discount | 30-day best | Stock |
+|---|--:|--:|--:|--:|--:|---|
+| [OXI Instruments One MKII Nostalgia](https://www.thomann.pl/oxi_instruments_one_mkii_nostalgia.htm) | 3 090 zł | **3 890 zł** | +25.9% |  |  | Dostępny za 1–2 tygodnie |
+| [OXI Instruments E16](https://www.thomann.pl/oxi_instruments_e16.htm) | 1 590 zł | **1 990 zł** | +25.2% |  |  | Dostępny za 1–2 tygodnie |
+| [OXI Instruments One MKII Black Edition](https://www.thomann.pl/oxi_instruments_one_mkii_black_edition.htm) | 3 190 zł | **3 990 zł** | +25.1% |  |  | Dostępny za 1–2 tygodnie |
+| [LD Systems Maui 28 G3 White](https://www.thomann.pl/ld_systems_maui_28_g3_white.htm) | 5 890 zł | **6 199 zł** | +5.2% |  |  | Dostępny w magazynie |
+
+### ✅ Back in stock (11)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Höfner HLE-PLF26 Classical Limited](https://www.thomann.pl/hoefner_hle_plf26_classical_limited.htm) | 1 299 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Hils Next HN4 Black](https://www.thomann.pl/hils_next_hn4_black.htm) | 1 769 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Hils HNB5 Gun Metal Grey](https://www.thomann.pl/hils_hnb5_gun_metal_grey.htm) | 1 969 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Harley Benton ST-Modern Plus HH Purple MT](https://www.thomann.pl/harley_benton_st_modern_plus_hh_purple_mt.htm) | 1 545 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Harley Benton RG Junior BK w/Marshall MG10G](https://www.thomann.pl/harley_benton_rg_junior_bk_w_marshall_mg10g.htm) | 699 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Harley Benton CLD-60SMCE NT Bundle](https://www.thomann.pl/harley_benton_cld_60smce_nt_bundle_set.htm) | 555 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Hils Next HN3 Met. Emerald Green](https://www.thomann.pl/hils_next_hn3_met._emerald_green.htm) | 1 469 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Marcus Miller GB5-4 Black](https://www.thomann.pl/marcus_miller_gb5_4_black.htm) | 1 766 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Harley Benton CLF-50E Jade Metallic](https://www.thomann.pl/harley_benton_clf_50e_jade_metallic.htm) | 798 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Harley Benton CLP-12SM BRS Solid Top](https://www.thomann.pl/harley_benton_clp_12sm_brs_solid_top.htm) | 999 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Hils Next HN6 Ultra Violet](https://www.thomann.pl/hils_next_hn6_ultra_violet.htm) | 2 599 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [ASM Leviasynth Desktop](https://www.thomann.pl/asm_leviasynth_desktop.htm) | 7 899 zł | wyprzedany | **dostępny w magazynie** |
+| [Sennheiser IE 100 Pro Black](https://www.thomann.pl/sennheiser_ie_100_pro_black.htm) | 299 zł | Dostępny za 1–2 tygodnie | **dostępny w magazynie** |
+| [Harley Benton SC-Custom III Baritone AB](https://www.thomann.pl/harley_benton_sc_custom_iii_baritone_ab.htm) | 1 299 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Behringer X32 Rack Live 40 Bundle](https://www.thomann.pl/behringer_x32_rack_live_40_bundle.htm) | 3 599 zł | Dostępny za 2–3 tygodnie | **Dostępny w magazynie** |
+| [Yamaha PSR-E483 Bag Bundle](https://www.thomann.pl/yamaha_psr_e483_bag_bundle.htm) | 1 555 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [SSL Connex](https://www.thomann.pl/ssl_connex.htm) | 119 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Harley Benton PJ-5 SBK Deluxe Series](https://www.thomann.pl/harley_benton_pj_5_sbk_deluxe_series.htm) | 569 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Harley Benton GS-Travel-E Mahogany](https://www.thomann.pl/harley_benton_gs_travel_e_mahogany.htm) | 615 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Varytec LED Typhoon True Par 12 TP /10](https://www.thomann.pl/varytec_led_typhoon_true_par_12_tp_10.htm) | 13 290 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **dostępny w magazynie** |
 
-…and 7 more in the full report.
+…and 1 more in the full report.
+
+### 📦 Stock changes (5)
+
+| Product | Price | Was | Now |
+|---|--:|---|---|
+| [Pearl Midtown Matte Black](https://www.thomann.pl/pearl_midtown_matte_black.htm) | 2 299 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Yamaha CSP-255 B](https://www.thomann.pl/yamaha_csp_255_b.htm) | 10 780 zł | dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Daddario XPND 1 Pedalboard Bundle](https://www.thomann.pl/daddario_xpnd_1_pedalboard_bundle.htm) | 615 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Global Truss Speaker Mount for F31-45](https://www.thomann.pl/global_truss_speaker_mount_for_f31_45.htm) | 349 zł | dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [LD Systems Maui 11 G3 Mix W](https://www.thomann.pl/ld_systems_maui_11_g3_mix_w.htm) | 5 444 zł | dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
 
 <!-- DASHBOARD:END -->
 

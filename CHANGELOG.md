@@ -2,6 +2,7 @@
 
 Newest first. One line per check that found changes.
 
+- **2026-11-30 11:00 CET**: 🔁 3 returned deals · 📈 4 price increases · ✅ 11 back in stock · 📦 5 stock changes → [details](changes/2026-11-30T1000Z.md)
 - **2026-11-30 07:59 CET**: ✅ 17 back in stock → [details](changes/2026-11-30T0659Z.md)
 - **2026-11-30 05:00 CET**: ❌ 5 removed deals · 📦 2 stock changes → [details](changes/2026-11-30T0400Z.md)
 - **2026-11-30 02:00 CET**: ❌ 10 removed deals · ✅ 11 back in stock · 📦 7 stock changes → [details](changes/2026-11-30T0100Z.md)
