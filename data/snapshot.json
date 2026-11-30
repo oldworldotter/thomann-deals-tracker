@@ -924,27 +924,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/alesis_nitro_max_kit.htm"
  },
- "alesis_nitro_ultimate_drum_kit_bundle.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-30T10:00Z",
-  "id": "alesis_nitro_ultimate_drum_kit_bundle.htm",
-  "last_change": "2026-11-30T10:00Z",
-  "last_seen": "2026-11-30T10:00Z",
-  "max_price": 3499.0,
-  "min_price": 3499.0,
-  "missing_runs": 1,
-  "name": "Alesis Nitro Ultimate Drum Kit Bundle",
-  "price": 3499.0,
-  "ref_price": null,
-  "reported_price": 3499.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny za 1–2 tygodnie",
-  "stock_state": "delayed",
-  "url": "https://www.thomann.pl/alesis_nitro_ultimate_drum_kit_bundle.htm"
- },
  "alesis_samplepad_4.htm": {
   "badge": "",
   "discount": null,
@@ -2249,27 +2228,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/avolites_t3_wing.htm"
  },
- "bach_lt_42bog_bbftenorposaune.htm": {
-  "badge": "",
-  "discount": 25,
-  "first_seen": "2026-11-29T04:00Z",
-  "id": "bach_lt_42bog_bbftenorposaune.htm",
-  "last_change": "2026-11-29T04:00Z",
-  "last_seen": "2026-11-30T10:00Z",
-  "max_price": 15390.0,
-  "min_price": 15390.0,
-  "missing_runs": 1,
-  "name": "Bach LT 42BOG Bb/F-Tenor Trombone",
-  "price": 15390.0,
-  "ref_price": 20390.0,
-  "reported_price": 15390.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/bach_lt_42bog_bbftenorposaune.htm"
- },
  "bach_tr501_student.htm": {
   "badge": "",
   "discount": 16,
@@ -2858,7 +2816,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "beyerdynamic_dt_70_ie.htm",
-  "last_change": "2026-11-23T18:59Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 1990.0,
   "min_price": 1959.0,
   "missing_runs": 0,
@@ -2869,8 +2827,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/beyerdynamic_dt_70_ie.htm"
  },
  "beyerdynamic_dt_71_ie.htm": {
@@ -3281,9 +3239,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "boss_es_8_effects_switching_system.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 2999.0,
   "min_price": 2959.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Boss ES-8 Effects Switching System",
   "price": 2999.0,
   "ref_price": null,
@@ -3363,9 +3322,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "boss_katana_go_headphone_bundle.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 549.0,
   "min_price": 542.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Boss Katana Go Headphone Bundle",
   "price": 549.0,
   "ref_price": null,
@@ -4117,6 +4077,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/chamsys_magicq_magic_dmx_full_dongle.htm"
+ },
+ "chamsys_magicq_mini_connect_bundle.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-11-30T16:00Z",
+  "id": "chamsys_magicq_mini_connect_bundle.htm",
+  "last_change": "2026-11-30T16:00Z",
+  "max_price": 4799.0,
+  "min_price": 4799.0,
+  "missing_runs": 0,
+  "name": "ChamSys MagicQ Mini Connect Bundle",
+  "price": 4799.0,
+  "ref_price": null,
+  "reported_price": 4799.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/chamsys_magicq_mini_connect_bundle.htm"
  },
  "chamsys_quickq_20_tour_bundle.htm": {
   "badge": "",
@@ -5184,9 +5164,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "dixon_psn_9_drum_throne.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 398.0,
   "min_price": 389.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Dixon PSN-9 Drum Throne",
   "price": 398.0,
   "ref_price": null,
@@ -5264,9 +5245,10 @@
   "first_seen": "2026-11-18T18:17Z",
   "id": "drumcraft_14_x65_vanguard_snare_maple.htm",
   "last_change": "2026-11-25T21:59Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 748.0,
   "min_price": 738.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "DrumCraft 14\"x6,5\" Vanguard Snare Maple",
   "price": 748.0,
   "ref_price": null,
@@ -6425,9 +6407,10 @@
   "first_seen": "2026-11-25T18:59Z",
   "id": "esp_e_ii_ex_nt_bk.htm",
   "last_change": "2026-11-25T18:59Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 9444.0,
   "min_price": 9444.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "ESP E-II EX NT BK",
   "price": 9444.0,
   "ref_price": 11222.0,
@@ -6524,7 +6507,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "esp_ltd_arrow_qm_dark_brown_burst.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 5290.0,
   "min_price": 5199.0,
   "missing_runs": 0,
@@ -6535,8 +6518,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 1–2 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/esp_ltd_arrow_qm_dark_brown_burst.htm"
  },
  "esp_ltd_mh_1000_evertune_charcoal.htm": {
@@ -6658,27 +6641,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/esp_ltd_viper_1000_vintage_black.htm"
- },
- "esp_sn_201_ht_bk.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "esp_sn_201_ht_bk.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-30T10:00Z",
-  "max_price": 1579.0,
-  "min_price": 1555.0,
-  "missing_runs": 1,
-  "name": "ESP SN-201 HT BK",
-  "price": 1579.0,
-  "ref_price": null,
-  "reported_price": 1579.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/esp_sn_201_ht_bk.htm"
  },
  "eurolite_led_kls_laser_bar_air_bundle.htm": {
   "badge": "",
@@ -9431,9 +9393,10 @@
   "first_seen": "2026-11-28T04:00Z",
   "id": "gibson_hummingbird_faded_vs.htm",
   "last_change": "2026-11-28T04:00Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 11555.0,
   "min_price": 11555.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Gibson Hummingbird Faded VS",
   "price": 11555.0,
   "ref_price": null,
@@ -12070,7 +12033,7 @@
   "discount": 20,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_sc_500_bk_w_soran_dual_stomp.htm",
-  "last_change": "2026-11-30T13:00Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 999.0,
   "min_price": 999.0,
   "missing_runs": 0,
@@ -12081,8 +12044,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_sc_500_bk_w_soran_dual_stomp.htm"
  },
  "harley_benton_sc_500bk_w_marshall_mg15gfx.htm": {
@@ -12090,7 +12053,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_sc_500bk_w_marshall_mg15gfx.htm",
-  "last_change": "2026-11-30T13:00Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 1399.0,
   "min_price": 1390.0,
   "missing_runs": 0,
@@ -12101,8 +12064,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_sc_500bk_w_marshall_mg15gfx.htm"
  },
  "harley_benton_sc_custom_iii_baritone_ab.htm": {
@@ -13464,27 +13427,6 @@
   "stock": "Pobierz licencję",
   "stock_state": "download",
   "url": "https://www.thomann.pl/hitnmix_ripx_daw_pro.htm"
- },
- "hk_audio_linear_3_112_fa.htm": {
-  "badge": "",
-  "discount": 25,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "hk_audio_linear_3_112_fa.htm",
-  "last_change": "2026-11-16T10:55Z",
-  "last_seen": "2026-11-30T10:00Z",
-  "max_price": 2599.0,
-  "min_price": 2599.0,
-  "missing_runs": 1,
-  "name": "HK Audio LINEAR 3 112 FA",
-  "price": 2599.0,
-  "ref_price": 3444.0,
-  "reported_price": 2599.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/hk_audio_linear_3_112_fa.htm"
  },
  "hk_audio_linear_sub_1800_a.htm": {
   "badge": "",
@@ -15892,7 +15834,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "kala_surf_surfs_up_ukulele.htm",
-  "last_change": "2026-11-24T00:59Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 215.0,
   "min_price": 214.0,
   "missing_runs": 0,
@@ -15903,8 +15845,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny za 2–3 tygodnie",
-  "stock_state": "delayed",
+  "stock": "dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/kala_surf_surfs_up_ukulele.htm"
  },
  "kala_surf_swell_ukulele.htm": {
@@ -16106,27 +16048,6 @@
   "stock": "dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/kawai_cx_102_b_set.htm"
- },
- "kawai_es_120_b_bag_bundle.htm": {
-  "badge": "",
-  "discount": 10,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "kawai_es_120_b_bag_bundle.htm",
-  "last_change": "2026-11-18T09:59Z",
-  "last_seen": "2026-11-30T10:00Z",
-  "max_price": 2599.0,
-  "min_price": 2599.0,
-  "missing_runs": 1,
-  "name": "Kawai ES-120 B Bag Bundle",
-  "price": 2599.0,
-  "ref_price": 2899.0,
-  "reported_price": 2599.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/kawai_es_120_b_bag_bundle.htm"
  },
  "kawai_gl_10_e_p_grand_piano.htm": {
   "badge": "",
@@ -16893,7 +16814,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "laserworld_el_230rgb_mkii.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 555.0,
   "min_price": 545.0,
   "missing_runs": 0,
@@ -16904,8 +16825,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/laserworld_el_230rgb_mkii.htm"
  },
  "ld_systems_anny_8_green.htm": {
@@ -17313,7 +17234,7 @@
   "discount": 23,
   "first_seen": "2026-11-16T10:55Z",
   "id": "lewitt_lct_140_air_matched_pair.htm",
-  "last_change": "2026-11-30T04:00Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 999.0,
   "min_price": 999.0,
   "missing_runs": 0,
@@ -17324,8 +17245,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/lewitt_lct_140_air_matched_pair.htm"
  },
  "lewitt_lct_441_flex.htm": {
@@ -17634,10 +17555,9 @@
   "first_seen": "2026-11-18T18:17Z",
   "id": "ludwig_13_x07_universal_brass_chrome.htm",
   "last_change": "2026-11-27T12:59Z",
-  "last_seen": "2026-11-30T10:00Z",
   "max_price": 1299.0,
   "min_price": 1299.0,
-  "missing_runs": 1,
+  "missing_runs": 0,
   "name": "Ludwig 13\"x07\" Universal Brass Chrome",
   "price": 1299.0,
   "ref_price": 1899.0,
@@ -18449,6 +18369,26 @@
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/marcus_miller_v3_4_new_gen_tobacco_sunburst.htm"
  },
+ "marcus_miller_v5_alder_4_cgm.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-11-30T16:00Z",
+  "id": "marcus_miller_v5_alder_4_cgm.htm",
+  "last_change": "2026-11-30T16:00Z",
+  "max_price": 1766.0,
+  "min_price": 1766.0,
+  "missing_runs": 0,
+  "name": "Marcus Miller V5 Alder-4 CGM",
+  "price": 1766.0,
+  "ref_price": null,
+  "reported_price": 1766.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/marcus_miller_v5_alder_4_cgm.htm"
+ },
  "marcus_miller_v6_5_sandblasted_butterscotch.htm": {
   "badge": "",
   "discount": null,
@@ -18911,27 +18851,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/martin_guitar_sce_all_satin_black_bs.htm"
  },
- "martin_guitars_000_x2e_lh.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T18:17Z",
-  "id": "martin_guitars_000_x2e_lh.htm",
-  "last_change": "2026-11-25T21:59Z",
-  "last_seen": "2026-11-30T10:00Z",
-  "max_price": 3090.0,
-  "min_price": 2999.0,
-  "missing_runs": 1,
-  "name": "Martin Guitar 000-X2E LH",
-  "price": 3090.0,
-  "ref_price": null,
-  "reported_price": 3090.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/martin_guitars_000_x2e_lh.htm"
- },
  "martin_guitars_0xk_concert_ukulele.htm": {
   "badge": "",
   "discount": 29,
@@ -19077,11 +18996,10 @@
   "discount": 24,
   "first_seen": "2026-11-26T12:57Z",
   "id": "martin_guitars_om42_605635.htm",
-  "last_change": "2026-11-26T12:57Z",
-  "last_seen": "2026-11-30T10:00Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 26590.0,
   "min_price": 26590.0,
-  "missing_runs": 1,
+  "missing_runs": 0,
   "name": "Martin Guitar OM42",
   "price": 26590.0,
   "ref_price": 34790.0,
@@ -19089,8 +19007,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Dostępny za 11–14 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/martin_guitars_om42_605635.htm"
  },
  "martin_guitars_omjm_john_mayer_lefthand.htm": {
@@ -19132,6 +19050,27 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/martin_guitars_t1_streetmaster_tenor_ukulele.htm"
+ },
+ "masterwork_troy_traditional_4pcs_set.htm": {
+  "badge": "GIVEAWAY",
+  "discount": null,
+  "first_seen": "2026-11-30T16:00Z",
+  "id": "masterwork_troy_traditional_4pcs_set.htm",
+  "last_change": "2026-11-30T16:00Z",
+  "max_price": 2555.0,
+  "min_price": 2555.0,
+  "missing_runs": 0,
+  "name": "Masterwork Troy Traditional 4pcs Set",
+  "price": 2555.0,
+  "ref_price": null,
+  "reported_price": 2555.0,
+  "sections": [
+   "Przegląd wszystkich ofert",
+   "Wyróżnione okazje"
+  ],
+  "stock": "Dostępny za 2–3 tygodnie",
+  "stock_state": "delayed",
+  "url": "https://www.thomann.pl/masterwork_troy_traditional_4pcs_set.htm"
  },
  "mcdsp_analog_channel_native.htm": {
   "badge": "",
@@ -19192,6 +19131,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/mey_chair_systems_afsrklah_bk.htm"
+ },
+ "meze_audio_105_silva.htm": {
+  "badge": "",
+  "discount": 24,
+  "first_seen": "2026-11-30T16:00Z",
+  "id": "meze_audio_105_silva.htm",
+  "last_change": "2026-11-30T16:00Z",
+  "max_price": 1666.0,
+  "min_price": 1666.0,
+  "missing_runs": 0,
+  "name": "Meze Audio 105 Silva",
+  "price": 1666.0,
+  "ref_price": 2199.0,
+  "reported_price": 1666.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/meze_audio_105_silva.htm"
  },
  "midas_legend_l10.htm": {
   "badge": "",
@@ -21503,7 +21462,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "nuvo_band_flute_black.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 877.0,
   "min_price": 866.0,
   "missing_runs": 0,
@@ -21514,8 +21473,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/nuvo_band_flute_black.htm"
  },
  "nuvo_clarineo_black_black_2.0.htm": {
@@ -21698,6 +21657,46 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/omnitronic_pm_202f_headphone_bundle.htm"
+ },
+ "one_control_blackberry_bass_od_overdrive.htm": {
+  "badge": "",
+  "discount": 56,
+  "first_seen": "2026-11-30T16:00Z",
+  "id": "one_control_blackberry_bass_od_overdrive.htm",
+  "last_change": "2026-11-30T16:00Z",
+  "max_price": 439.0,
+  "min_price": 439.0,
+  "missing_runs": 0,
+  "name": "One Control Blackberry Bass OD Overdrive",
+  "price": 439.0,
+  "ref_price": 999.0,
+  "reported_price": 439.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/one_control_blackberry_bass_od_overdrive.htm"
+ },
+ "one_control_hookers_green_bass_machine_4k.htm": {
+  "badge": "",
+  "discount": 56,
+  "first_seen": "2026-11-30T16:00Z",
+  "id": "one_control_hookers_green_bass_machine_4k.htm",
+  "last_change": "2026-11-30T16:00Z",
+  "max_price": 261.0,
+  "min_price": 261.0,
+  "missing_runs": 0,
+  "name": "One Control Hooker's Green Bass Machine 4K",
+  "price": 261.0,
+  "ref_price": 599.0,
+  "reported_price": 261.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/one_control_hookers_green_bass_machine_4k.htm"
  },
  "one_control_micro_distro_all_in_one_pack.htm": {
   "badge": "",
@@ -21919,27 +21918,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/ortofon_dj_s_spare_stylus_twin.htm"
  },
- "otamatone_classic_white.htm": {
-  "badge": "Deal",
-  "discount": null,
-  "first_seen": "2026-11-18T15:59Z",
-  "id": "otamatone_classic_white.htm",
-  "last_change": "2026-11-25T18:59Z",
-  "last_seen": "2026-11-30T10:00Z",
-  "max_price": 111.0,
-  "min_price": 109.0,
-  "missing_runs": 1,
-  "name": "Otamatone Classic White",
-  "price": 111.0,
-  "ref_price": null,
-  "reported_price": 111.0,
-  "sections": [
-   "Polecane specjalnie dla Ciebie"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/otamatone_classic_white.htm"
- },
  "otamatone_deluxe_black.htm": {
   "badge": "GIVEAWAY",
   "discount": null,
@@ -22019,48 +21997,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/overtone_labs_tune_bot_drum_tuner_studio.htm"
- },
- "oxi_instruments_e16.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T18:17Z",
-  "id": "oxi_instruments_e16.htm",
-  "last_change": "2026-11-30T10:00Z",
-  "last_seen": "2026-11-30T10:00Z",
-  "max_price": 1990.0,
-  "min_price": 1555.0,
-  "missing_runs": 1,
-  "name": "OXI Instruments E16",
-  "price": 1990.0,
-  "ref_price": null,
-  "reported_price": 1990.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny za 1–2 tygodnie",
-  "stock_state": "delayed",
-  "url": "https://www.thomann.pl/oxi_instruments_e16.htm"
- },
- "oxi_instruments_one_mkii_black_edition.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-18T18:17Z",
-  "id": "oxi_instruments_one_mkii_black_edition.htm",
-  "last_change": "2026-11-30T10:00Z",
-  "last_seen": "2026-11-30T10:00Z",
-  "max_price": 3990.0,
-  "min_price": 3099.0,
-  "missing_runs": 1,
-  "name": "OXI Instruments One MKII Black Edition",
-  "price": 3990.0,
-  "ref_price": null,
-  "reported_price": 3990.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny za 1–2 tygodnie",
-  "stock_state": "delayed",
-  "url": "https://www.thomann.pl/oxi_instruments_one_mkii_black_edition.htm"
  },
  "oxi_instruments_one_mkii_nostalgia.htm": {
   "badge": "",
@@ -22188,9 +22124,10 @@
   "first_seen": "2026-11-17T09:59Z",
   "id": "pearl_hwp_934_hardware_set.htm",
   "last_change": "2026-11-24T19:00Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 1999.0,
   "min_price": 1990.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Pearl HWP-934 Hardware Set",
   "price": 1999.0,
   "ref_price": null,
@@ -22218,7 +22155,7 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny za 1–2 tygodnie",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/pearl_midtown_matte_black.htm"
  },
@@ -22258,7 +22195,7 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny za 1–2 tygodnie",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/pearl_midtown_pure_white.htm"
  },
@@ -22849,9 +22786,10 @@
   "first_seen": "2026-11-18T18:17Z",
   "id": "pur_ptc_01_travel_compact_cajon.htm",
   "last_change": "2026-11-25T18:59Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 259.0,
   "min_price": 257.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "PUR PTC-01 Travel Compact Cajon",
   "price": 259.0,
   "ref_price": null,
@@ -23082,6 +23020,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/recording_king_rfm_3_bk_mandoline.htm"
+ },
+ "recording_king_rm_996se_pn_sandblasted.htm": {
+  "badge": "",
+  "discount": 24,
+  "first_seen": "2026-11-30T16:00Z",
+  "id": "recording_king_rm_996se_pn_sandblasted.htm",
+  "last_change": "2026-11-30T16:00Z",
+  "max_price": 2968.0,
+  "min_price": 2968.0,
+  "missing_runs": 0,
+  "name": "Recording King RM-996SE-PN Sandblasted",
+  "price": 2968.0,
+  "ref_price": 3899.0,
+  "reported_price": 2968.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/recording_king_rm_996se_pn_sandblasted.htm"
  },
  "recording_king_rm_999e_ab.htm": {
   "badge": "",
@@ -25237,9 +25195,10 @@
   "first_seen": "2026-11-18T15:59Z",
   "id": "solar_guitars_solar_guitars_ab2.5bop.htm",
   "last_change": "2026-11-25T18:59Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 3490.0,
   "min_price": 3399.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Solar Guitars AB2.5BOP",
   "price": 3490.0,
   "ref_price": null,
@@ -28217,9 +28176,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "synergy_syn_20ir_head.htm",
   "last_change": "2026-11-16T10:55Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 4599.0,
   "min_price": 4590.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Synergy SYN-20IR Head",
   "price": 4599.0,
   "ref_price": null,
@@ -28537,9 +28497,10 @@
   "first_seen": "2026-11-30T13:00Z",
   "id": "tech_21_killer_blue_wail.htm",
   "last_change": "2026-11-30T13:00Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 659.0,
   "min_price": 659.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Tech 21 Killer Blue Wail",
   "price": 659.0,
   "ref_price": null,
@@ -32638,9 +32599,10 @@
   "first_seen": "2026-11-16T10:55Z",
   "id": "walrus_audio_canvas_stereo.htm",
   "last_change": "2026-11-28T19:00Z",
+  "last_seen": "2026-11-30T13:00Z",
   "max_price": 879.0,
   "min_price": 869.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Walrus Audio Canvas Stereo",
   "price": 879.0,
   "ref_price": null,
@@ -32751,6 +32713,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/warm_audio_fluff_drive_limited_ed_white.htm"
+ },
+ "warm_audio_foxy_tone_box_werewolf_fuzz.htm": {
+  "badge": "",
+  "discount": 21,
+  "first_seen": "2026-11-30T16:00Z",
+  "id": "warm_audio_foxy_tone_box_werewolf_fuzz.htm",
+  "last_change": "2026-11-30T16:00Z",
+  "max_price": 439.0,
+  "min_price": 439.0,
+  "missing_runs": 0,
+  "name": "Warm Audio Foxy Tone Box Werewolf Fuzz",
+  "price": 439.0,
+  "ref_price": 555.0,
+  "reported_price": 439.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/warm_audio_foxy_tone_box_werewolf_fuzz.htm"
  },
  "warm_audio_pedal76_fet_ltd_compressor.htm": {
   "badge": "",
@@ -33741,7 +33723,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "yamaha_psr_e583.htm",
-  "last_change": "2026-11-28T01:00Z",
+  "last_change": "2026-11-30T16:00Z",
   "max_price": 1799.0,
   "min_price": 1790.0,
   "missing_runs": 0,
@@ -33752,8 +33734,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/yamaha_psr_e583.htm"
  },
  "yamaha_psr_sx720_bench_bundle.htm": {
@@ -33895,6 +33877,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/yamaha_ql5.htm"
+ },
+ "yamaha_seqtrak_black.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-11-30T16:00Z",
+  "id": "yamaha_seqtrak_black.htm",
+  "last_change": "2026-11-30T16:00Z",
+  "max_price": 1044.0,
+  "min_price": 1044.0,
+  "missing_runs": 0,
+  "name": "Yamaha SEQTRAK Black",
+  "price": 1044.0,
+  "ref_price": null,
+  "reported_price": 1044.0,
+  "sections": [
+   "Przegląd wszystkich ofert"
+  ],
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
+  "url": "https://www.thomann.pl/yamaha_seqtrak_black.htm"
  },
  "yamaha_seqtrak_orange.htm": {
   "badge": "",

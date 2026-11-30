@@ -1,4 +1,8 @@
 {
+ "alesis_nitro_ultimate_drum_kit_bundle.htm": {
+  "price": 3499.0,
+  "removed_at": "2026-11-30T16:00Z"
+ },
  "alesis_strike_amp_8_mk2.htm": {
   "price": 999.0,
   "removed_at": "2026-11-29T10:00Z"
@@ -71,6 +75,10 @@
   "price": 8499.0,
   "removed_at": "2026-11-21T12:59Z"
  },
+ "bach_lt_42bog_bbftenorposaune.htm": {
+  "price": 15390.0,
+  "removed_at": "2026-11-30T16:00Z"
+ },
  "behringer_td_3_tg.htm": {
   "price": 359.0,
   "removed_at": "2026-11-18T15:59Z"
@@ -126,10 +134,6 @@
  "bulldog_phoenix_zebrano.htm": {
   "price": 299.0,
   "removed_at": "2026-11-17T09:59Z"
- },
- "chamsys_magicq_mini_connect_bundle.htm": {
-  "price": 5099.0,
-  "removed_at": "2026-11-29T06:59Z"
  },
  "cort_cm15_r_dark_blue.htm": {
   "price": 299.0,
@@ -318,6 +322,10 @@
  "esp_ltd_tl_7_black.htm": {
   "price": 1648.0,
   "removed_at": "2026-11-21T00:59Z"
+ },
+ "esp_sn_201_ht_bk.htm": {
+  "price": 1579.0,
+  "removed_at": "2026-11-30T16:00Z"
  },
  "eurolite_led_gf_100_gobo_flower.htm": {
   "price": 398.0,
@@ -543,6 +551,10 @@
   "price": 3899.0,
   "removed_at": "2026-11-30T01:00Z"
  },
+ "hk_audio_linear_3_112_fa.htm": {
+  "price": 2599.0,
+  "removed_at": "2026-11-30T16:00Z"
+ },
  "hk_audio_polar_12_mk2_bk_power_bundle.htm": {
   "price": 7399.0,
   "removed_at": "2026-11-23T18:59Z"
@@ -614,6 +626,10 @@
  "kala_ukadelic_soprano_uku_bl.htm": {
   "price": 88.0,
   "removed_at": "2026-11-26T16:00Z"
+ },
+ "kawai_es_120_b_bag_bundle.htm": {
+  "price": 2599.0,
+  "removed_at": "2026-11-30T16:00Z"
  },
  "korg_pa_1000.htm": {
   "price": 7499.0,
@@ -739,10 +755,6 @@
   "price": 1750.0,
   "removed_at": "2026-11-26T21:59Z"
  },
- "marcus_miller_v5_alder_4_cgm.htm": {
-  "price": 1766.0,
-  "removed_at": "2026-11-29T19:00Z"
- },
  "markbass_little_mark_tube_800.htm": {
   "price": 1899.0,
   "removed_at": "2026-11-17T18:59Z"
@@ -767,6 +779,10 @@
   "price": 16290.0,
   "removed_at": "2026-11-29T00:59Z"
  },
+ "martin_guitars_000_x2e_lh.htm": {
+  "price": 3090.0,
+  "removed_at": "2026-11-30T16:00Z"
+ },
  "martin_guitars_d35_ambertone.htm": {
   "price": 16290.0,
   "removed_at": "2026-11-29T22:00Z"
@@ -775,17 +791,9 @@
   "price": 13090.0,
   "removed_at": "2026-11-26T18:59Z"
  },
- "masterwork_troy_traditional_4pcs_set.htm": {
-  "price": 2555.0,
-  "removed_at": "2026-11-30T04:00Z"
- },
  "maybach_lester_havanna_tobacco_58_aged.htm": {
   "price": 8698.0,
   "removed_at": "2026-11-25T13:00Z"
- },
- "meze_audio_105_silva.htm": {
-  "price": 1666.0,
-  "removed_at": "2026-11-28T15:59Z"
  },
  "midas_dl32.htm": {
   "price": 4499.0,
@@ -867,10 +875,6 @@
   "price": 259.0,
   "removed_at": "2026-11-27T10:00Z"
  },
- "one_control_blackberry_bass_od_overdrive.htm": {
-  "price": 435.0,
-  "removed_at": "2026-11-26T16:00Z"
- },
  "one_control_blue_bee_od_4k_mini.htm": {
   "price": 435.0,
   "removed_at": "2026-11-26T21:59Z"
@@ -890,10 +894,6 @@
  "one_control_honey_bee_od_overdrive_624367.htm": {
   "price": 433.0,
   "removed_at": "2026-11-16T22:05Z"
- },
- "one_control_hookers_green_bass_machine_4k.htm": {
-  "price": 258.0,
-  "removed_at": "2026-11-20T00:46Z"
  },
  "one_control_jubilee_red_aiab.htm": {
   "price": 259.0,
@@ -926,6 +926,18 @@
  "origin_effects_cali76_v2_bass_compressor_bk.htm": {
   "price": 1399.0,
   "removed_at": "2026-11-26T12:57Z"
+ },
+ "otamatone_classic_white.htm": {
+  "price": 111.0,
+  "removed_at": "2026-11-30T16:00Z"
+ },
+ "oxi_instruments_e16.htm": {
+  "price": 1990.0,
+  "removed_at": "2026-11-30T16:00Z"
+ },
+ "oxi_instruments_one_mkii_black_edition.htm": {
+  "price": 3990.0,
+  "removed_at": "2026-11-30T16:00Z"
  },
  "palmer_orbit_11_white.htm": {
   "price": 3333.0,
@@ -1391,10 +1403,6 @@
   "price": 599.0,
   "removed_at": "2026-11-27T00:59Z"
  },
- "warm_audio_foxy_tone_box_werewolf_fuzz.htm": {
-  "price": 435.0,
-  "removed_at": "2026-11-25T04:00Z"
- },
  "warm_audio_wa76_d.htm": {
   "price": 2799.0,
   "removed_at": "2026-11-24T03:59Z"
@@ -1442,10 +1450,6 @@
  "yamaha_reface_cp.htm": {
   "price": 1359.0,
   "removed_at": "2026-11-28T13:00Z"
- },
- "yamaha_seqtrak_black.htm": {
-  "price": 1044.0,
-  "removed_at": "2026-11-27T12:59Z"
  },
  "yamaha_stage_custom_hip_shell_set_nw.htm": {
   "price": 2799.0,
