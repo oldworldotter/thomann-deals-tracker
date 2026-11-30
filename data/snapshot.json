@@ -413,7 +413,6 @@
   "ref_price": 777.0,
   "reported_price": 599.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert"
   ],
   "stock": "Dostępny w magazynie",
@@ -10388,7 +10387,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_cld_60smce_nt_bundle.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 555.0,
   "min_price": 545.0,
   "missing_runs": 0,
@@ -10399,8 +10398,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_cld_60smce_nt_bundle.htm"
  },
  "harley_benton_cld_60smce_nt_bundle_set.htm": {
@@ -10408,7 +10407,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_cld_60smce_nt_bundle_set.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 555.0,
   "min_price": 545.0,
   "missing_runs": 0,
@@ -10419,8 +10418,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_cld_60smce_nt_bundle_set.htm"
  },
  "harley_benton_clf_50e_black_metallic.htm": {
@@ -10448,7 +10447,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_clf_50e_jade_metallic.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 798.0,
   "min_price": 777.0,
   "missing_runs": 0,
@@ -10459,8 +10458,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_clf_50e_jade_metallic.htm"
  },
  "harley_benton_clp_12sm_brs_solid_top.htm": {
@@ -10468,7 +10467,7 @@
   "discount": 8,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_clp_12sm_brs_solid_top.htm",
-  "last_change": "2026-11-28T10:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 999.0,
   "min_price": 999.0,
   "missing_runs": 0,
@@ -10479,8 +10478,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_clp_12sm_brs_solid_top.htm"
  },
  "harley_benton_ctg_20_usb_clip_tuner.htm": {
@@ -10608,7 +10607,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_custom_line_king_12_ce_nt.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 1190.0,
   "min_price": 1177.0,
   "missing_runs": 0,
@@ -10619,8 +10618,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_custom_line_king_12_ce_nt.htm"
  },
  "harley_benton_custom_line_od_5_overdrive.htm": {
@@ -11688,7 +11687,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_pj4_sbk_w_soran_tiny_stomp.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 749.0,
   "min_price": 739.0,
   "missing_runs": 0,
@@ -11699,8 +11698,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_pj4_sbk_w_soran_tiny_stomp.htm"
  },
  "harley_benton_pj_5_sbk_deluxe_series.htm": {
@@ -11908,7 +11907,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_rg_junior_bk_bundle_2.htm",
-  "last_change": "2026-11-28T21:49Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 615.0,
   "min_price": 599.0,
   "missing_runs": 0,
@@ -11919,8 +11918,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_rg_junior_bk_bundle_2.htm"
  },
  "harley_benton_rg_junior_bk_w_marshall_mg10g.htm": {
@@ -11928,7 +11927,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_rg_junior_bk_w_marshall_mg10g.htm",
-  "last_change": "2026-11-28T21:49Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 699.0,
   "min_price": 698.0,
   "missing_runs": 0,
@@ -11939,8 +11938,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_rg_junior_bk_w_marshall_mg10g.htm"
  },
  "harley_benton_rg_junior_w_soran_tiny_stomp.htm": {
@@ -11948,7 +11947,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_rg_junior_w_soran_tiny_stomp.htm",
-  "last_change": "2026-11-28T21:49Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 615.0,
   "min_price": 599.0,
   "missing_runs": 0,
@@ -11959,8 +11958,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_rg_junior_w_soran_tiny_stomp.htm"
  },
  "harley_benton_sc_200_bk_student_serie_bundle.htm": {
@@ -11968,7 +11967,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "harley_benton_sc_200_bk_student_serie_bundle.htm",
-  "last_change": "2026-11-27T15:59Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 699.0,
   "min_price": 698.0,
   "missing_runs": 0,
@@ -11979,8 +11978,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_sc_200_bk_student_serie_bundle.htm"
  },
  "harley_benton_sc_400_gt_w_soran_dual_lite.htm": {
@@ -12408,7 +12407,7 @@
   "discount": 11,
   "first_seen": "2026-11-25T18:59Z",
   "id": "harley_benton_st_modern_plus_hh_purple_mt.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 1545.0,
   "min_price": 1545.0,
   "missing_runs": 0,
@@ -12419,8 +12418,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_st_modern_plus_hh_purple_mt.htm"
  },
  "harley_benton_st_modern_plus_mn_hss_lh_sbk.htm": {
@@ -13088,7 +13087,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "hils_hnb5_gun_metal_grey.htm",
-  "last_change": "2026-11-29T16:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 1969.0,
   "min_price": 1899.0,
   "missing_runs": 0,
@@ -13099,8 +13098,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/hils_hnb5_gun_metal_grey.htm"
  },
  "hils_hns1r_metallic_ocean_blue.htm": {
@@ -13268,7 +13267,7 @@
   "discount": null,
   "first_seen": "2026-11-18T18:17Z",
   "id": "hils_next_hn3_met._emerald_green.htm",
-  "last_change": "2026-11-27T18:59Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 1469.0,
   "min_price": 1444.0,
   "missing_runs": 0,
@@ -13279,8 +13278,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/hils_next_hn3_met._emerald_green.htm"
  },
  "hils_next_hn4_black.htm": {
@@ -13288,7 +13287,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "hils_next_hn4_black.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 1769.0,
   "min_price": 1745.0,
   "missing_runs": 0,
@@ -13299,8 +13298,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/hils_next_hn4_black.htm"
  },
  "hils_next_hn4_ivory.htm": {
@@ -13308,7 +13307,7 @@
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "hils_next_hn4_ivory.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 1769.0,
   "min_price": 1745.0,
   "missing_runs": 0,
@@ -13319,8 +13318,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/hils_next_hn4_ivory.htm"
  },
  "hils_next_hn5_ivory.htm": {
@@ -13748,7 +13747,7 @@
   "discount": 25,
   "first_seen": "2026-11-18T18:17Z",
   "id": "hoefner_hle_plf26_classical_limited.htm",
-  "last_change": "2026-11-28T19:00Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 1299.0,
   "min_price": 1299.0,
   "missing_runs": 0,
@@ -13759,8 +13758,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/hoefner_hle_plf26_classical_limited.htm"
  },
  "hoefner_shorty_violin_guitar.htm": {
@@ -18329,7 +18328,7 @@
   "discount": null,
   "first_seen": "2026-11-18T15:59Z",
   "id": "marcus_miller_gb5_4_black.htm",
-  "last_change": "2026-11-25T21:59Z",
+  "last_change": "2026-11-30T06:59Z",
   "max_price": 1766.0,
   "min_price": 1744.0,
   "missing_runs": 0,
@@ -18340,8 +18339,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
-  "stock_state": "delayed",
+  "stock": "Dostępny w magazynie",
+  "stock_state": "in_stock",
   "url": "https://www.thomann.pl/marcus_miller_gb5_4_black.htm"
  },
  "marcus_miller_gb5_4_black_lh.htm": {
@@ -21958,9 +21957,10 @@
   "first_seen": "2026-11-18T15:59Z",
   "id": "otamatone_classic_white.htm",
   "last_change": "2026-11-25T18:59Z",
+  "last_seen": "2026-11-30T04:00Z",
   "max_price": 111.0,
   "min_price": 109.0,
-  "missing_runs": 0,
+  "missing_runs": 1,
   "name": "Otamatone Classic White",
   "price": 111.0,
   "ref_price": null,
@@ -22447,6 +22447,7 @@
   "ref_price": null,
   "reported_price": 1190.0,
   "sections": [
+   "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert"
   ],
   "stock": "Dostępny w magazynie",
@@ -34343,8 +34344,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "",
-  "stock_state": "unknown",
+  "stock": "Dostępny za 2–3 tygodnie",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/yamaha_yfl_372.htm"
  },
  "yamaha_ysl448ge.htm": {

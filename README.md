@@ -3,30 +3,30 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-30 05:00 CET · **1732** deals tracked of 1732 advertised · checks every **3 h**
+**Last check:** 2026-11-30 07:59 CET · **1731** deals tracked of 1731 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-❌ 5 removed deals · 📦 2 stock changes → [full report](changes/2026-11-30T0400Z.md)
+✅ 17 back in stock → [full report](changes/2026-11-30T0659Z.md)
 
-### ❌ Removed deals (5)
-
-| Product | Price | Discount | 30-day best | Stock | Badge |
-|---|--:|--:|--:|---|---|
-| [Novation FLkey 49](https://www.thomann.pl/novation_flkey_49.htm) | 799 zł | ‑19% | 990 zł | Dostępny w magazynie |  |
-| [ESP LTD H3-1000FR Metallic Silver](https://www.thomann.pl/esp_ltd_hh3_1000fr_metallic_silver.htm) | 3 990 zł |  |  | Dostępny w magazynie |  |
-| [Harley Benton DB01-BK Electric Double Bass](https://www.thomann.pl/harley_benton_db01_bk_electric_double_bass.htm) | 1 969 zł |  |  | Dostępny za 11–14 tygodnie |  |
-| [Masterwork Troy Traditional 4pcs Set](https://www.thomann.pl/masterwork_troy_traditional_4pcs_set.htm) | 2 555 zł |  |  | Dostępny w magazynie | GIVEAWAY |
-| [Slate Digital ML-2A](https://www.thomann.pl/slate_digital_ml_2a.htm) | 1 190 zł |  |  | Dostępny w magazynie |  |
-
-### 📦 Stock changes (2)
+### ✅ Back in stock (17)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Lewitt LCT 640 TS](https://www.thomann.pl/lewitt_lct_640_ts_authentica.htm) | 2 899 zł | wyprzedany | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Lewitt LCT 140 Air Matched Pair](https://www.thomann.pl/lewitt_lct_140_air_matched_pair.htm) | 999 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Höfner HLE-PLF26 Classical Limited](https://www.thomann.pl/hoefner_hle_plf26_classical_limited.htm) | 1 299 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Hils Next HN4 Black](https://www.thomann.pl/hils_next_hn4_black.htm) | 1 769 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Hils HNB5 Gun Metal Grey](https://www.thomann.pl/hils_hnb5_gun_metal_grey.htm) | 1 969 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Harley Benton ST-Modern Plus HH Purple MT](https://www.thomann.pl/harley_benton_st_modern_plus_hh_purple_mt.htm) | 1 545 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Harley Benton RG Junior BK w/Marshall MG10G](https://www.thomann.pl/harley_benton_rg_junior_bk_w_marshall_mg10g.htm) | 699 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Harley Benton CLD-60SMCE NT Bundle](https://www.thomann.pl/harley_benton_cld_60smce_nt_bundle_set.htm) | 555 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Hils Next HN3 Met. Emerald Green](https://www.thomann.pl/hils_next_hn3_met._emerald_green.htm) | 1 469 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Marcus Miller GB5-4 Black](https://www.thomann.pl/marcus_miller_gb5_4_black.htm) | 1 766 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Harley Benton CLF-50E Jade Metallic](https://www.thomann.pl/harley_benton_clf_50e_jade_metallic.htm) | 798 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+| [Harley Benton CLP-12SM BRS Solid Top](https://www.thomann.pl/harley_benton_clp_12sm_brs_solid_top.htm) | 999 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
+
+…and 7 more in the full report.
 
 <!-- DASHBOARD:END -->
 
