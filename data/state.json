@@ -2,20 +2,20 @@
  "last_result": {
   "baseline": false,
   "counts": {
-   "added": 1,
-   "back_in_stock": 4,
-   "removed": 9,
-   "returned": 8,
-   "stock": 6
+   "discount": 12,
+   "price_up": 3,
+   "removed": 12,
+   "returned": 1,
+   "stock": 13
   },
-  "deals": 1718,
-  "expected": 1718,
+  "deals": 1699,
+  "expected": 1701,
   "pages": 88,
   "partial": false,
-  "ts": "2026-11-30T16:00Z"
+  "ts": "2026-11-30T18:59Z"
  },
- "last_run": "2026-11-30T16:00:42+00:00",
- "last_scheduled_run": "2026-11-30T16:00:42+00:00",
+ "last_run": "2026-11-30T18:59:54+00:00",
+ "last_scheduled_run": "2026-11-30T18:59:54+00:00",
  "parser_version": 2,
- "runs": 120
+ "runs": 121
 }

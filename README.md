@@ -3,66 +3,78 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-11-30 17:00 CET · **1718** deals tracked of 1718 advertised · checks every **3 h**
+**Last check:** 2026-11-30 19:59 CET · **1699** deals tracked of 1701 advertised · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
 ## Latest changes
 
-🆕 1 new deals · 🔁 8 returned deals · ❌ 9 removed deals · ✅ 4 back in stock · 📦 6 stock changes → [full report](changes/2026-11-30T1600Z.md)
+🔁 1 returned deals · ❌ 12 removed deals · 📈 3 price increases · 🏷️ 12 discount changes · 📦 13 stock changes → [full report](changes/2026-11-30T1859Z.md)
 
-### 🆕 New deals (1)
-
-| Product | Price | Discount | 30-day best | Stock | Badge |
-|---|--:|--:|--:|---|---|
-| [Recording King RM-996SE-PN Sandblasted](https://www.thomann.pl/recording_king_rm_996se_pn_sandblasted.htm) | 2 968 zł | ‑24% | 3 899 zł | Dostępny w magazynie |  |
-
-### 🔁 Returned deals (8)
+### 🔁 Returned deals (1)
 
 | Product | Price | Price when removed | Discount | 30-day best | Stock | Removed |
 |---|--:|--:|--:|--:|---|---|
-| [One Control Hooker's Green Bass Machine 4K](https://www.thomann.pl/one_control_hookers_green_bass_machine_4k.htm) | **261 zł** | 258 zł | ‑56% | 599 zł | Dostępny w magazynie | 2026‑11‑20 01:46 |
-| [One Control Blackberry Bass OD Overdrive](https://www.thomann.pl/one_control_blackberry_bass_od_overdrive.htm) | **439 zł** | 435 zł | ‑56% | 999 zł | Dostępny w magazynie | 2026‑11‑26 17:00 |
-| [Meze Audio 105 Silva](https://www.thomann.pl/meze_audio_105_silva.htm) | **1 666 zł** | 1 666 zł | ‑24% | 2 199 zł | dostępny w magazynie | 2026‑11‑28 16:59 |
-| [Warm Audio Foxy Tone Box Werewolf Fuzz](https://www.thomann.pl/warm_audio_foxy_tone_box_werewolf_fuzz.htm) | **439 zł** | 435 zł | ‑21% | 555 zł | Dostępny w magazynie | 2026‑11‑25 05:00 |
-| [Masterwork Troy Traditional 4pcs Set](https://www.thomann.pl/masterwork_troy_traditional_4pcs_set.htm) | **2 555 zł** | 2 555 zł |  |  | Dostępny za 2–3 tygodnie | 2026‑11‑30 05:00 |
-| [Marcus Miller V5 Alder-4 CGM](https://www.thomann.pl/marcus_miller_v5_alder_4_cgm.htm) | **1 766 zł** | 1 766 zł |  |  | Dostępny w magazynie | 2026‑11‑29 20:00 |
-| [ChamSys MagicQ Mini Connect Bundle](https://www.thomann.pl/chamsys_magicq_mini_connect_bundle.htm) | **4 799 zł** | 5 099 zł |  |  | Dostępny w magazynie | 2026‑11‑29 07:59 |
-| [Yamaha SEQTRAK Black](https://www.thomann.pl/yamaha_seqtrak_black.htm) | **1 044 zł** | 1 044 zł |  |  | Dostępny w magazynie | 2026‑11‑27 13:59 |
+| [Martin Guitar 00028 Sunburst LH](https://www.thomann.pl/martin_guitars_00028_sunburst_lh.htm) | **16 290 zł** | 16 290 zł | ‑21% | 20 590 zł |  | 2026‑11‑29 01:59 |
 
-### ❌ Removed deals (9)
+### ❌ Removed deals (12)
 
 | Product | Price | Discount | 30-day best | Stock | Badge |
 |---|--:|--:|--:|---|---|
-| [Bach LT 42BOG Bb/F-Tenor Trombone](https://www.thomann.pl/bach_lt_42bog_bbftenorposaune.htm) | 15 390 zł | ‑25% | 20 390 zł | Dostępny w magazynie |  |
-| [HK Audio LINEAR 3 112 FA](https://www.thomann.pl/hk_audio_linear_3_112_fa.htm) | 2 599 zł | ‑25% | 3 444 zł | Dostępny w magazynie |  |
-| [Kawai ES-120 B Bag Bundle](https://www.thomann.pl/kawai_es_120_b_bag_bundle.htm) | 2 599 zł | ‑10% | 2 899 zł | Dostępny w magazynie |  |
-| [Alesis Nitro Ultimate Drum Kit Bundle](https://www.thomann.pl/alesis_nitro_ultimate_drum_kit_bundle.htm) | 3 499 zł |  |  | Dostępny za 1–2 tygodnie |  |
-| [ESP SN-201 HT BK](https://www.thomann.pl/esp_sn_201_ht_bk.htm) | 1 579 zł |  |  | Dostępny w magazynie |  |
-| [Martin Guitar 000-X2E LH](https://www.thomann.pl/martin_guitars_000_x2e_lh.htm) | 3 090 zł |  |  | Dostępny w magazynie |  |
-| [Otamatone Classic White](https://www.thomann.pl/otamatone_classic_white.htm) | 111 zł |  |  | Dostępny w magazynie | Deal |
-| [OXI Instruments E16](https://www.thomann.pl/oxi_instruments_e16.htm) | 1 990 zł |  |  | Dostępny za 1–2 tygodnie |  |
-| [OXI Instruments One MKII Black Edition](https://www.thomann.pl/oxi_instruments_one_mkii_black_edition.htm) | 3 990 zł |  |  | Dostępny za 1–2 tygodnie |  |
+| [ESP E-II EX NT BK](https://www.thomann.pl/esp_e_ii_ex_nt_bk.htm) | 9 444 zł | ‑16% | 11 222 zł | Dostępny w magazynie |  |
+| [Boss ES-8 Effects Switching System](https://www.thomann.pl/boss_es_8_effects_switching_system.htm) | 2 999 zł |  |  | Dostępny w magazynie |  |
+| [Boss Katana Go Headphone Bundle](https://www.thomann.pl/boss_katana_go_headphone_bundle.htm) | 549 zł |  |  | Dostępny w magazynie |  |
+| [Dixon PSN-9 Drum Throne](https://www.thomann.pl/dixon_psn_9_drum_throne.htm) | 398 zł |  |  | Dostępny w magazynie |  |
+| [DrumCraft 14"x6,5" Vanguard Snare Maple](https://www.thomann.pl/drumcraft_14_x65_vanguard_snare_maple.htm) | 748 zł |  |  | Dostępny w magazynie |  |
+| [Gibson Hummingbird Faded VS](https://www.thomann.pl/gibson_hummingbird_faded_vs.htm) | 11 555 zł |  |  | Dostępny w magazynie |  |
+| [Pearl HWP-934 Hardware Set](https://www.thomann.pl/pearl_hwp_934_hardware_set.htm) | 1 999 zł |  |  | Dostępny w magazynie |  |
+| [PUR PTC-01 Travel Compact Cajon](https://www.thomann.pl/pur_ptc_01_travel_compact_cajon.htm) | 259 zł |  |  | Dostępny w magazynie |  |
+| [Solar Guitars AB2.5BOP](https://www.thomann.pl/solar_guitars_solar_guitars_ab2.5bop.htm) | 3 490 zł |  |  | Dostępny w magazynie |  |
+| [Synergy SYN-20IR Head](https://www.thomann.pl/synergy_syn_20ir_head.htm) | 4 599 zł |  |  | Dostępny w magazynie |  |
 
-### ✅ Back in stock (4)
+…and 2 more in the full report.
+
+### 📈 Price increases (3)
+
+| Product | Was | Now | Change | Discount | 30-day best | Stock |
+|---|--:|--:|--:|--:|--:|---|
+| [Stairville RevueLED 150 Prof. 26° Bundle](https://www.thomann.pl/stairville_revueled_150_prof_26_bundle.htm) | 4 299 zł | **4 390 zł** | +2.1% |  |  | Dostępny w magazynie |
+| [Evans 22" EMAD Clear Bass Drum](https://www.thomann.pl/evans_bd22emad.htm) | 275 zł | **279 zł** | +1.5% |  |  | Dostępny w magazynie |
+| [LD Systems Dave 8 Roadie](https://www.thomann.pl/ld_systems_dave_8_roadie.htm) | 2 050 zł | **2 077 zł** | +1.3% |  |  | Dostępny w magazynie |
+
+### 🏷️ Discount changes (12)
+
+| Product | Price | Discount was | Discount now |
+|---|--:|--:|--:|
+| [Marshall MX212AR](https://www.thomann.pl/marshall_mx212ar.htm) | 1 444 zł | -22% | **-23%** |
+| [ASM Leviasynth Keyboard](https://www.thomann.pl/asm_leviasynth_keyboard.htm) | 10 790 zł | -8% | **-9%** |
+| [Stairville LED BossFx-1 Pro Bundle Bundle](https://www.thomann.pl/stairville_led_bossfx_1_pro_bundle_bundle.htm) | 1 499 zł | -9% | **-10%** |
+| [Novation Launchkey Mini 25 MK4](https://www.thomann.pl/novation_launchkey_mini_25_mk4.htm) | 444 zł | -10% | **-11%** |
+| [Enttec Open DMX USB Interface Bundle](https://www.thomann.pl/enttec_open_dmx_usb_interface_bundle.htm) | 349 zł | -7% | **-8%** |
+| [Sonarworks SoundID Ref Spk & HP Apollo Bd](https://www.thomann.pl/sonarworks_soundid_ref_spk_hp_apollo_bd.htm) | 999 zł | -28% | **-29%** |
+| [Focusrite Vocaster One](https://www.thomann.pl/focusrite_vocaster_one.htm) | 169 zł | -13% | **-15%** |
+| [Thomann Tongue Drum 12,5" Lotus S](https://www.thomann.pl/thomann_tongue_drum_125_lotus_c.htm) | 175 zł | -39% | **-41%** |
+| [Millenium R1 12" Metronome Practice Pad](https://www.thomann.pl/millenium_r1_12_metronome_practice_pad.htm) | 175 zł | -19% | **-20%** |
+| [Karl Höfner H11-V Violin 4/4](https://www.thomann.pl/karl_hoefner_h11_v_violin_4_4.htm) | 2 599 zł | -25% | **-26%** |
+
+…and 2 more in the full report.
+
+### 📦 Stock changes (13)
 
 | Product | Price | Was | Now |
 |---|--:|---|---|
-| [Yamaha PSR-E583](https://www.thomann.pl/yamaha_psr_e583.htm) | 1 799 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Laserworld EL-230RGB MKII](https://www.thomann.pl/laserworld_el_230rgb_mkii.htm) | 555 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Lewitt LCT 140 Air Matched Pair](https://www.thomann.pl/lewitt_lct_140_air_matched_pair.htm) | 999 zł | Krótki czas oczekiwania (zazwyczaj 2-5 dni) | **Dostępny w magazynie** |
-| [Kala Surf Surf's Up Ukulele](https://www.thomann.pl/kala_surf_surfs_up_ukulele.htm) | 215 zł | Dostępny za 2–3 tygodnie | **dostępny w magazynie** |
+| [Millenium MPS-150 E-Drum Set Bundle](https://www.thomann.pl/millenium_mps_150_e_drum_set_bundle.htm) | 1 259 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Fun Generation PL 115 A](https://www.thomann.pl/fun_generation_pl_115_a.htm) | 499 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
+| [Thomann Bb- Fürst Pless Horn](https://www.thomann.pl/thomann_bb_fuerst_pless_horn.htm) | 266 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [DAS Audio Vantec-20A](https://www.thomann.pl/das_audio_vantec_20a.htm) | 8 399 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Harley Benton SC-Custom III Baritone AB](https://www.thomann.pl/harley_benton_sc_custom_iii_baritone_ab.htm) | 1 299 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Harley Benton DC-200 CH w/Soran Tiny Stomp](https://www.thomann.pl/harley_benton_dc_200_ch_w_soran_tiny_stomp.htm) | 659 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Ableton Push 3](https://www.thomann.pl/ableton_push_3.htm) | 3 299 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Harley Benton PJ-5 SBK Deluxe Series](https://www.thomann.pl/harley_benton_pj_5_sbk_deluxe_series.htm) | 569 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Harley Benton DC-200CH w/Marshall MG10G](https://www.thomann.pl/harley_benton_dc_200ch_w_marshall_mg10g.htm) | 798 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+| [Varytec Hero Spot 90 Bundle II](https://www.thomann.pl/varytec_hero_spot_90_bundle_ii.htm) | 3 499 zł | Dostępny w magazynie | **Dostępny za 4–5 tygodnie** |
 
-### 📦 Stock changes (6)
-
-| Product | Price | Was | Now |
-|---|--:|---|---|
-| [Martin Guitar OM42](https://www.thomann.pl/martin_guitars_om42_605635.htm) | 26 590 zł | Dostępny w magazynie | **Dostępny za 11–14 tygodnie** |
-| [ESP LTD Arrow QM Dark Brown Burst](https://www.thomann.pl/esp_ltd_arrow_qm_dark_brown_burst.htm) | 5 290 zł | Dostępny w magazynie | **Dostępny za 1–2 tygodnie** |
-| [Harley Benton SC-500 BK w/Soran Dual Stomp](https://www.thomann.pl/harley_benton_sc_500_bk_w_soran_dual_stomp.htm) | 999 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Harley Benton SC-500BK w/Marshall MG15GFX](https://www.thomann.pl/harley_benton_sc_500bk_w_marshall_mg15gfx.htm) | 1 399 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [beyerdynamic DT 70 IE](https://www.thomann.pl/beyerdynamic_dt_70_ie.htm) | 1 990 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
-| [Nuvo Band Flute Black](https://www.thomann.pl/nuvo_band_flute_black.htm) | 877 zł | Dostępny w magazynie | **Krótki czas oczekiwania (zazwyczaj 2-5 dni)** |
+…and 3 more in the full report.
 
 <!-- DASHBOARD:END -->
 

@@ -103,9 +103,17 @@
   "price": 2999.0,
   "removed_at": "2026-11-27T15:59Z"
  },
+ "boss_es_8_effects_switching_system.htm": {
+  "price": 2999.0,
+  "removed_at": "2026-11-30T18:59Z"
+ },
  "boss_katana_100_gen_3.htm": {
   "price": 1899.0,
   "removed_at": "2026-11-21T19:00Z"
+ },
+ "boss_katana_go_headphone_bundle.htm": {
+  "price": 549.0,
+  "removed_at": "2026-11-30T18:59Z"
  },
  "breedlove_pursuit_ex_s_concert_te_lh_ce.htm": {
   "price": 1299.0,
@@ -203,9 +211,17 @@
   "price": 1299.0,
   "removed_at": "2026-11-28T15:59Z"
  },
+ "dixon_psn_9_drum_throne.htm": {
+  "price": 398.0,
+  "removed_at": "2026-11-30T18:59Z"
+ },
  "drumcraft_14_x5_concert_snare_bb.htm": {
   "price": 1699.0,
   "removed_at": "2026-11-19T03:59Z"
+ },
+ "drumcraft_14_x65_vanguard_snare_maple.htm": {
+  "price": 748.0,
+  "removed_at": "2026-11-30T18:59Z"
  },
  "dw_3002a_double_bass_drum_pedal.htm": {
   "price": 1199.0,
@@ -282,6 +298,10 @@
  "erica_synths_steampipe.htm": {
   "price": 4090.0,
   "removed_at": "2026-11-29T10:00Z"
+ },
+ "esp_e_ii_ex_nt_bk.htm": {
+  "price": 9444.0,
+  "removed_at": "2026-11-30T18:59Z"
  },
  "esp_e_ii_m_ii_hst_p_msfmg.htm": {
   "price": 10555.0,
@@ -414,6 +434,10 @@
  "gibson_es_335_60s_vintage_burst.htm": {
   "price": 12890.0,
   "removed_at": "2026-11-29T12:19Z"
+ },
+ "gibson_hummingbird_faded_vs.htm": {
+  "price": 11555.0,
+  "removed_at": "2026-11-30T18:59Z"
  },
  "gibson_hummingbird_standard.htm": {
   "price": 11890.0,
@@ -775,10 +799,6 @@
   "price": 16290.0,
   "removed_at": "2026-11-27T03:59Z"
  },
- "martin_guitars_00028_sunburst_lh.htm": {
-  "price": 16290.0,
-  "removed_at": "2026-11-29T00:59Z"
- },
  "martin_guitars_000_x2e_lh.htm": {
   "price": 3090.0,
   "removed_at": "2026-11-30T16:00Z"
@@ -943,6 +963,10 @@
   "price": 3333.0,
   "removed_at": "2026-11-26T16:00Z"
  },
+ "pearl_hwp_934_hardware_set.htm": {
+  "price": 1999.0,
+  "removed_at": "2026-11-30T18:59Z"
+ },
  "pigtronix_gatekeeper_micro_pedal.htm": {
   "price": 198.0,
   "removed_at": "2026-11-27T18:59Z"
@@ -986,6 +1010,10 @@
  "prs_se_studio_charcoal_cb_2025.htm": {
   "price": 2599.0,
   "removed_at": "2026-11-20T21:59Z"
+ },
+ "pur_ptc_01_travel_compact_cajon.htm": {
+  "price": 259.0,
+  "removed_at": "2026-11-30T18:59Z"
  },
  "rane_system_one.htm": {
   "price": 9099.0,
@@ -1151,6 +1179,10 @@
   "price": 5499.0,
   "removed_at": "2026-11-19T03:59Z"
  },
+ "solar_guitars_solar_guitars_ab2.5bop.htm": {
+  "price": 3490.0,
+  "removed_at": "2026-11-30T18:59Z"
+ },
  "solar_guitars_t1.6an_aged_natural.htm": {
   "price": 4899.0,
   "removed_at": "2026-11-24T03:59Z"
@@ -1251,6 +1283,10 @@
   "price": 1666.0,
   "removed_at": "2026-11-28T19:00Z"
  },
+ "synergy_syn_20ir_head.htm": {
+  "price": 4599.0,
+  "removed_at": "2026-11-30T18:59Z"
+ },
  "t_rex_replicator_dluxe_tape_echo.htm": {
   "price": 1590.0,
   "removed_at": "2026-11-29T06:59Z"
@@ -1302,6 +1338,10 @@
  "tc_electronic_2290_p_dynamic_delay_pedal.htm": {
   "price": 775.0,
   "removed_at": "2026-11-27T12:59Z"
+ },
+ "tech_21_killer_blue_wail.htm": {
+  "price": 659.0,
+  "removed_at": "2026-11-30T18:59Z"
  },
  "terre_djembe_carved_dragon_40cm.htm": {
   "price": 172.0,
@@ -1394,6 +1434,10 @@
  "walrus_audio_canvas_rehearsal.htm": {
   "price": 744.0,
   "removed_at": "2026-11-28T01:00Z"
+ },
+ "walrus_audio_canvas_stereo.htm": {
+  "price": 879.0,
+  "removed_at": "2026-11-30T18:59Z"
  },
  "walrus_audio_sloe_multi_texture_reverb.htm": {
   "price": 777.0,
