@@ -311,6 +311,10 @@
   "price": 4990.0,
   "removed_at": "2026-11-29T10:00Z"
  },
+ "esp_ltd_hh3_1000fr_metallic_silver.htm": {
+  "price": 3990.0,
+  "removed_at": "2026-11-30T04:00Z"
+ },
  "esp_ltd_mt_i_mick_thomson_sig.htm": {
   "price": 7222.0,
   "removed_at": "2026-11-20T06:59Z"
@@ -466,6 +470,10 @@
  "guild_starfire_i_dc_cherry.htm": {
   "price": 1977.0,
   "removed_at": "2026-11-25T00:57Z"
+ },
+ "harley_benton_db01_bk_electric_double_bass.htm": {
+  "price": 1969.0,
+  "removed_at": "2026-11-30T04:00Z"
  },
  "harley_benton_fusion_iii_hsh_roasted_fblb.htm": {
   "price": 1299.0,
@@ -771,6 +779,10 @@
   "price": 13090.0,
   "removed_at": "2026-11-26T18:59Z"
  },
+ "masterwork_troy_traditional_4pcs_set.htm": {
+  "price": 2555.0,
+  "removed_at": "2026-11-30T04:00Z"
+ },
  "maybach_lester_havanna_tobacco_58_aged.htm": {
   "price": 8698.0,
   "removed_at": "2026-11-25T13:00Z"
@@ -830,6 +842,10 @@
  "neural_dsp_quad_cortex.htm": {
   "price": 7299.0,
   "removed_at": "2026-11-26T18:59Z"
+ },
+ "novation_flkey_49.htm": {
+  "price": 799.0,
+  "removed_at": "2026-11-30T04:00Z"
  },
  "numark_mixstream_pro_bag_bundle.htm": {
   "price": 2599.0,
@@ -1070,6 +1086,10 @@
  "shure_sm58.htm": {
   "price": 499.0,
   "removed_at": "2026-11-27T12:59Z"
+ },
+ "slate_digital_ml_2a.htm": {
+  "price": 1190.0,
+  "removed_at": "2026-11-30T04:00Z"
  },
  "smoke_factory_tour_hazer_iis.htm": {
   "price": 5099.0,

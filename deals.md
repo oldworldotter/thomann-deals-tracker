@@ -1,7 +1,7 @@
 # All current deals
 
 Source: https://www.thomann.pl/special_cyber-deals.html  
-Last check: **2026-11-30 02:00 CET** · **1732** deals · sorted by `newest`
+Last check: **2026-11-30 05:00 CET** · **1732** deals · sorted by `newest`
 
 | # | Product | Price | Discount | 30-day best | Lowest seen | Stock | Badge | First seen |
 |--:|---|--:|--:|--:|--:|---|---|---|
@@ -475,7 +475,7 @@ Last check: **2026-11-30 02:00 CET** · **1732** deals · sorted by `newest`
 | 468 | [Flamma FG200 Effect Strip](https://www.thomann.pl/flamma_fg200_effect_strip.htm) | 299 zł | ‑23% | 388 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
 | 469 | [Harley Benton Custom Line Bass DI-Expander](https://www.thomann.pl/harley_benton_custom_line_bass_di_expander.htm) | 299 zł | ‑23% | 389 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
 | 470 | [ADAM Audio T5V](https://www.thomann.pl/adam_t5v.htm) | 599 zł | ‑23% | 777 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
-| 471 | [Lewitt LCT 140 Air Matched Pair](https://www.thomann.pl/lewitt_lct_140_air_matched_pair.htm) | 999 zł | ‑23% | 1 299 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
+| 471 | [Lewitt LCT 140 Air Matched Pair](https://www.thomann.pl/lewitt_lct_140_air_matched_pair.htm) | 999 zł | ‑23% | 1 299 zł |  | Krótki czas oczekiwania (zazwyczaj 2-5 dni) |  | 2026‑11‑16 11:55 |
 | 472 | [Hils Next HN3 Black](https://www.thomann.pl/hils_next_hn3_black.htm) | 1 599 zł | ‑23% | 2 090 zł |  | Krótki czas oczekiwania (zazwyczaj 2-5 dni) |  | 2026‑11‑16 11:55 |
 | 473 | [Thomann Student Pro Viola Set 16"](https://www.thomann.pl/thomann_student_pro_viola_set_16.htm) | 666 zł | ‑21% | 839 zł |  | Krótki czas oczekiwania (zazwyczaj 2-5 dni) |  | 2026‑11‑16 11:55 |
 | 474 | [Harley Benton PowerPlant ISO-1 Pro](https://www.thomann.pl/harley_benton_powerplant_iso_1_pro.htm) | 169 zł | ‑20% | 211 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
@@ -484,7 +484,7 @@ Last check: **2026-11-30 02:00 CET** · **1732** deals · sorted by `newest`
 | 477 | [Expert Sleepers Disting NT](https://www.thomann.pl/expert_sleepers_disting_nt.htm) | 2 399 zł | ‑20% | 2 999 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
 | 478 | [Ableton Push 3](https://www.thomann.pl/ableton_push_3.htm) | 3 299 zł | ‑20% | 4 099 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
 | 479 | [JBL IRX One](https://www.thomann.pl/jbl_irx_one.htm) | 2 599 zł | ‑19% | 3 199 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
-| 480 | [Lewitt LCT 640 TS](https://www.thomann.pl/lewitt_lct_640_ts_authentica.htm) | 2 899 zł | ‑19% | 3 599 zł |  | wyprzedany |  | 2026‑11‑16 11:55 |
+| 480 | [Lewitt LCT 640 TS](https://www.thomann.pl/lewitt_lct_640_ts_authentica.htm) | 2 899 zł | ‑19% | 3 599 zł |  | Krótki czas oczekiwania (zazwyczaj 2-5 dni) |  | 2026‑11‑16 11:55 |
 | 481 | [Schagerl TR-620L Bb-Trumpet](https://www.thomann.pl/schagerl_tr_620l_bb_trumpet.htm) | 3 399 zł | ‑19% | 4 190 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
 | 482 | [Varytec Hero Wash 300 FC Bundle](https://www.thomann.pl/varytec_hero_wash_300_fc_bundle.htm) | 4 799 zł | ‑19% | 5 890 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
 | 483 | [Flamma FC05 Multi Modulation](https://www.thomann.pl/flamma_fc05_multi_modulation.htm) | 122 zł | ‑18% | 149 zł |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
@@ -619,7 +619,7 @@ Last check: **2026-11-30 02:00 CET** · **1732** deals · sorted by `newest`
 | 612 | [Daddario XSE0942-3P](https://www.thomann.pl/daddario_xse0942_3p.htm) | 169 zł |  |  |  | Dostępny w magazynie | GIVEAWAY | 2026‑11‑16 11:55 |
 | 613 | [Valeton Dapper Mini 4 Effect Strip](https://www.thomann.pl/valeton_dapper_mini_4_effect_strip.htm) | 169 zł |  |  |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
 | 614 | [Daddario XSE1149-3P](https://www.thomann.pl/daddario_xse1149_3p.htm) | 169 zł |  |  |  | Dostępny w magazynie | GIVEAWAY | 2026‑11‑16 11:55 |
-| 615 | [Kala KA-MRT-PUR-C Concert Ukulele](https://www.thomann.pl/kala_ka_mrt_pur_c_concert_ukulele.htm) | 169 zł |  |  |  | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
+| 615 | [Kala KA-MRT-PUR-C Concert Ukulele](https://www.thomann.pl/kala_ka_mrt_pur_c_concert_ukulele.htm) | 169 zł |  |  |  | dostępny w magazynie |  | 2026‑11‑16 11:55 |
 | 616 | [Kala KA-MRT-BLU-C Concert Ukulele](https://www.thomann.pl/kala_ka_mrt_blu_c_concert_ukulele.htm) | 169 zł |  |  |  | Dostępny za 1–2 tygodnie |  | 2026‑11‑16 11:55 |
 | 617 | [Harley Benton MiniStomp Copy Paste](https://www.thomann.pl/harley_benton_ministomp_copy_paste.htm) | 173 zł |  |  | 169 zł | Dostępny w magazynie |  | 2026‑11‑16 11:55 |
 | 618 | [Kala KA-MRT-RED-C Concert Ukulele](https://www.thomann.pl/kala_ka_mrt_red_c_konzert_ukulele.htm) | 173 zł |  |  | 170 zł | Dostępny za 1–2 tygodnie |  | 2026‑11‑16 11:55 |

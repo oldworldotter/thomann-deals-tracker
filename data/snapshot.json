@@ -6498,27 +6498,6 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/esp_ltd_arrow_qm_dark_brown_burst.htm"
  },
- "esp_ltd_hh3_1000fr_metallic_silver.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "esp_ltd_hh3_1000fr_metallic_silver.htm",
-  "last_change": "2026-11-28T19:00Z",
-  "last_seen": "2026-11-29T22:00Z",
-  "max_price": 3990.0,
-  "min_price": 3899.0,
-  "missing_runs": 1,
-  "name": "ESP LTD H3-1000FR Metallic Silver",
-  "price": 3990.0,
-  "ref_price": null,
-  "reported_price": 3990.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/esp_ltd_hh3_1000fr_metallic_silver.htm"
- },
  "esp_ltd_mh_1000_evertune_charcoal.htm": {
   "badge": "",
   "discount": null,
@@ -10683,27 +10662,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_custom_line_thunder_99.htm"
- },
- "harley_benton_db01_bk_electric_double_bass.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "harley_benton_db01_bk_electric_double_bass.htm",
-  "last_change": "2026-11-20T18:59Z",
-  "last_seen": "2026-11-29T22:00Z",
-  "max_price": 1969.0,
-  "min_price": 1899.0,
-  "missing_runs": 1,
-  "name": "Harley Benton DB01-BK Electric Double Bass",
-  "price": 1969.0,
-  "ref_price": null,
-  "reported_price": 1955.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny za 11–14 tygodnie",
-  "stock_state": "delayed",
-  "url": "https://www.thomann.pl/harley_benton_db01_bk_electric_double_bass.htm"
  },
  "harley_benton_dc_200_ch_w_soran_tiny_stomp.htm": {
   "badge": "",
@@ -15842,7 +15800,7 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
+  "stock": "dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/kala_ka_mrt_pur_c_concert_ukulele.htm"
  },
@@ -17311,7 +17269,7 @@
   "discount": 23,
   "first_seen": "2026-11-16T10:55Z",
   "id": "lewitt_lct_140_air_matched_pair.htm",
-  "last_change": "2026-11-16T10:55Z",
+  "last_change": "2026-11-30T04:00Z",
   "max_price": 999.0,
   "min_price": 999.0,
   "missing_runs": 0,
@@ -17322,8 +17280,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/lewitt_lct_140_air_matched_pair.htm"
  },
  "lewitt_lct_441_flex.htm": {
@@ -17351,7 +17309,7 @@
   "discount": 19,
   "first_seen": "2026-11-16T10:55Z",
   "id": "lewitt_lct_640_ts_authentica.htm",
-  "last_change": "2026-11-29T22:00Z",
+  "last_change": "2026-11-30T04:00Z",
   "max_price": 2899.0,
   "min_price": 2899.0,
   "missing_runs": 0,
@@ -17362,8 +17320,8 @@
   "sections": [
    "Przegląd wszystkich ofert"
   ],
-  "stock": "wyprzedany",
-  "stock_state": "out",
+  "stock": "Krótki czas oczekiwania (zazwyczaj 2-5 dni)",
+  "stock_state": "delayed",
   "url": "https://www.thomann.pl/lewitt_lct_640_ts_authentica.htm"
  },
  "lewitt_ray.htm": {
@@ -19147,28 +19105,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/martin_guitars_t1_streetmaster_tenor_ukulele.htm"
- },
- "masterwork_troy_traditional_4pcs_set.htm": {
-  "badge": "GIVEAWAY",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "masterwork_troy_traditional_4pcs_set.htm",
-  "last_change": "2026-11-25T21:59Z",
-  "last_seen": "2026-11-29T22:00Z",
-  "max_price": 2555.0,
-  "min_price": 2499.0,
-  "missing_runs": 1,
-  "name": "Masterwork Troy Traditional 4pcs Set",
-  "price": 2555.0,
-  "ref_price": null,
-  "reported_price": 2555.0,
-  "sections": [
-   "Przegląd wszystkich ofert",
-   "Wyróżnione okazje"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/masterwork_troy_traditional_4pcs_set.htm"
  },
  "mcdsp_analog_channel_native.htm": {
   "badge": "",
@@ -21334,27 +21270,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/novation_circuit_tracks.htm"
- },
- "novation_flkey_49.htm": {
-  "badge": "",
-  "discount": 19,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "novation_flkey_49.htm",
-  "last_change": "2026-11-16T10:55Z",
-  "last_seen": "2026-11-29T22:00Z",
-  "max_price": 799.0,
-  "min_price": 799.0,
-  "missing_runs": 1,
-  "name": "Novation FLkey 49",
-  "price": 799.0,
-  "ref_price": 990.0,
-  "reported_price": 799.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/novation_flkey_49.htm"
  },
  "novation_flkey_61.htm": {
   "badge": "",
@@ -24997,6 +24912,7 @@
   "ref_price": null,
   "reported_price": 2333.0,
   "sections": [
+   "Polecane specjalnie dla Ciebie",
    "Przegląd wszystkich ofert",
    "Wyróżnione okazje"
   ],
@@ -25244,27 +25160,6 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/skb_wing_compact_3i2620_13bwc.htm"
- },
- "slate_digital_ml_2a.htm": {
-  "badge": "",
-  "discount": null,
-  "first_seen": "2026-11-16T10:55Z",
-  "id": "slate_digital_ml_2a.htm",
-  "last_change": "2026-11-27T18:59Z",
-  "last_seen": "2026-11-29T22:00Z",
-  "max_price": 1190.0,
-  "min_price": 1169.0,
-  "missing_runs": 1,
-  "name": "Slate Digital ML-2A",
-  "price": 1190.0,
-  "ref_price": null,
-  "reported_price": 1190.0,
-  "sections": [
-   "Przegląd wszystkich ofert"
-  ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
-  "url": "https://www.thomann.pl/slate_digital_ml_2a.htm"
  },
  "slingerland_14x55_radio_king_snare_bs.htm": {
   "badge": "",
