@@ -1,7 +1,7 @@
 # All current deals
 
 Source: https://www.thomann.pl/special_cyber-deals.html  
-Last check: **2026-12-01 02:00 CET** · **1746** deals · sorted by `newest`
+Last check: **2026-12-01 04:59 CET** · **1746** deals · sorted by `newest`
 
 | # | Product | Price | Discount | 30-day best | Lowest seen | Stock | Badge | First seen |
 |--:|---|--:|--:|--:|--:|---|---|---|

@@ -3,7 +3,7 @@
 Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special_cyber-deals.html) (all pages behind "Pokaż więcej") and reports what changed since the last check: new and removed deals, price drops and rises, discount changes, and stock changes. It runs for free on GitHub Actions and writes plain Markdown, so you can read it on any phone.
 
 <!-- DASHBOARD:START -->
-**Last check:** 2026-12-01 02:00 CET · **1746** deals tracked · checks every **3 h**
+**Last check:** 2026-12-01 04:59 CET · **1746** deals tracked · checks every **3 h**
 
 📋 [All deals](deals.md) · 👀 [Watchlist](watchlist.md) (0) · 🕘 [Change log](CHANGELOG.md) · ⚙️ [Settings](config.yml)
 
@@ -11,43 +11,7 @@ Tracks **every** deal on [thomann.pl Cyber Deals](https://www.thomann.pl/special
 
 ## Latest changes
 
-🆕 55 new deals · 🔁 5 returned deals · 🏷️ 3 discount changes → [full report](changes/2026-12-01T0100Z.md)
-
-### 🆕 New deals (55)
-
-| Product | Price | Discount | 30-day best | Stock | Badge |
-|---|--:|--:|--:|---|---|
-| [89 Harley Benton CST-24T P90 Black Flame 1 190 zł](https://www.thomann.pl/harley_benton_cst_24t_p90_black_flame.htm) | 1 190 zł |  |  |  |  |
-| [8 Solar Guitars A2.6FRPN Canibalismo 3 798 zł](https://www.thomann.pl/solar_guitars_a2.6frpn_canibalismo.htm) | 3 798 zł |  |  |  |  |
-| [29 Markbass Mini CMD 121P V 3 899 zł](https://www.thomann.pl/markbass_mini_cmd_121p_v.htm) | 3 899 zł |  |  |  |  |
-| [11 Marcus Miller Z7-4 Natural Swamp Ash 2 659 zł](https://www.thomann.pl/marcus_miller_z7_4_natural_swamp_ash.htm) | 2 659 zł |  |  |  |  |
-| [19 Marcus Miller M2 5 WHP 2nd Gen 1 766 zł](https://www.thomann.pl/marcus_miller_m2_5_whp_2nd_gen.htm) | 1 766 zł |  |  |  |  |
-| [20 Flight Mini Bass TBL Solid Body 1 325 zł](https://www.thomann.pl/flight_mini_bass_tbl_solid_body.htm) | 1 325 zł |  |  |  |  |
-| [24 Gotoh GB350 2L/2R B Bass Tuners 345 zł](https://www.thomann.pl/gotoh_gb350_2l_2r_bc_bass_tuners.htm) | 345 zł |  |  |  |  |
-| [3 Sela Nomo Handpan D Kurd SEHP400 3 299 zł](https://www.thomann.pl/sela_nomo_handpan_d_kurd_sehp400.htm) | 3 299 zł |  |  |  |  |
-| [4 Focusrite RedNet PCIeNX 6 099 zł](https://www.thomann.pl/focusrite_rednet_pcienx.htm) | 6 099 zł |  |  |  |  |
-| [8 MXR Joshua Ambient Echo 1 059 zł](https://www.thomann.pl/mxr_joshua_ambient_echo.htm) | 1 059 zł |  |  |  |  |
-
-…and 45 more in the full report.
-
-### 🔁 Returned deals (5)
-
-| Product | Price | Price when removed | Discount | 30-day best | Stock | Removed |
-|---|--:|--:|--:|--:|---|---|
-| [963 Harley Benton ST-20HSS SBK Standard Series 489 zł](https://www.thomann.pl/harley_benton_st_20hss_sbk_standard_series.htm) | **489 zł** | 485 zł |  |  |  | 2026‑11‑18 16:59 |
-| [5879 Shure SM58 LC 499 zł](https://www.thomann.pl/shure_sm58.htm) | **499 zł** | 499 zł |  |  |  | 2026‑11‑27 13:59 |
-| [2769 Focusrite Scarlett Solo 3rd Gen 369 zł](https://www.thomann.pl/focusrite_scarlett_solo_3rd_gen.htm) | **369 zł** | 388 zł |  |  |  | 2026‑11‑18 16:59 |
-| [591 Neural DSP Quad Cortex 7 399 zł](https://www.thomann.pl/neural_dsp_quad_cortex.htm) | **7 399 zł** | 7 299 zł |  |  |  | 2026‑11‑26 19:59 |
-| [18 Wolfmix W1 Mk3 3 499 zł](https://www.thomann.pl/wolfmix_w1_mk3.htm) | **3 499 zł** | 3 490 zł |  |  |  | 2026‑11‑19 04:59 |
-
-### 🏷️ Discount changes (3)
-
-| Product | Price | Discount was | Discount now |
-|---|--:|--:|--:|
-| [3 Hils Next HN6 Ultra Violet 2 599 zł](https://www.thomann.pl/hils_next_hn6_ultra_violet.htm) | 2 599 zł | -30% | **none** |
-| [17 Yamaha PSR-E283 499 zł](https://www.thomann.pl/yamaha_psr_e283.htm) | 499 zł | -14% | **none** |
-| [317 Line6 Pod GO 1 690 zł](https://www.thomann.pl/line6_pod_go.htm) | 1 690 zł | -18% | **none** |
-
+No changes since the previous check. See [CHANGELOG.md](CHANGELOG.md) for earlier ones.
 <!-- DASHBOARD:END -->
 
 ---
