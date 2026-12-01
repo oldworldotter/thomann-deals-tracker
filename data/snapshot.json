@@ -69,15 +69,15 @@
   "max_price": 2099.0,
   "min_price": 2090.0,
   "missing_runs": 0,
-  "name": "Ableton Live 12 Suite",
+  "name": "27 Ableton Live 12 Suite 2 099 zł",
   "price": 2099.0,
   "ref_price": null,
   "reported_price": 2090.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Trendy w Digital Download"
   ],
-  "stock": "Pobierz licencję",
-  "stock_state": "download",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/ableton_live_12_suite.htm"
  },
  "ableton_move.htm": {
@@ -719,6 +719,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/akai_professional_mpc_live_iii.htm"
+ },
+ "akai_professional_mpc_sample.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "akai_professional_mpc_sample.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 1659.0,
+  "min_price": 1659.0,
+  "missing_runs": 0,
+  "name": "85 AKAI Professional MPC Sample 1 659 zł",
+  "price": 1659.0,
+  "ref_price": null,
+  "reported_price": 1659.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/akai_professional_mpc_sample.htm"
  },
  "akai_professional_mpc_sample_bag_bundle.htm": {
   "badge": "",
@@ -1590,6 +1610,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/ape_labs_vegas_sb6.htm"
  },
+ "arobas_music_guitar_pro_8.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "arobas_music_guitar_pro_8.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 211.0,
+  "min_price": 211.0,
+  "missing_runs": 0,
+  "name": "155 Arobas Music Guitar Pro 8 211 zł",
+  "price": 211.0,
+  "ref_price": null,
+  "reported_price": 211.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/arobas_music_guitar_pro_8.htm"
+ },
  "arturia_analog_lab_v.htm": {
   "badge": "",
   "discount": null,
@@ -1679,15 +1719,15 @@
   "max_price": 1444.0,
   "min_price": 1399.0,
   "missing_runs": 0,
-  "name": "Arturia V Collection 11 Pro",
+  "name": "5 Arturia V Collection 11 Pro 1 399 zł",
   "price": 1399.0,
   "ref_price": null,
   "reported_price": 1399.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Trendy w Digital Download"
   ],
-  "stock": "Pobierz licencję",
-  "stock_state": "download",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/arturia_v_collection_11_pro.htm"
  },
  "asm_hydrasynth_desktop.htm": {
@@ -2150,6 +2190,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/avantone_mixcubes_active_black_single.htm"
  },
+ "avid_pro_tools_studio_perpetual_download.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "avid_pro_tools_studio_perpetual_download.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 2699.0,
+  "min_price": 2699.0,
+  "missing_runs": 0,
+  "name": "54 Avid Pro Tools Studio Perpetual 2 699 zł",
+  "price": 2699.0,
+  "ref_price": null,
+  "reported_price": 2699.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/avid_pro_tools_studio_perpetual_download.htm"
+ },
  "avolites_t2.htm": {
   "badge": "GIVEAWAY",
   "discount": null,
@@ -2450,6 +2510,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/behringer_system_15.htm"
  },
+ "behringer_u_phoria_umc202hd.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "behringer_u_phoria_umc202hd.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 275.0,
+  "min_price": 275.0,
+  "missing_runs": 0,
+  "name": "1443 Behringer U-Phoria UMC202HD 275 zł",
+  "price": 275.0,
+  "ref_price": null,
+  "reported_price": 275.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/behringer_u_phoria_umc202hd.htm"
+ },
  "behringer_wave.htm": {
   "badge": "",
   "discount": null,
@@ -2469,6 +2549,66 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/behringer_wave.htm"
+ },
+ "behringer_wing_compact.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "behringer_wing_compact.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 9999.0,
+  "min_price": 9999.0,
+  "missing_runs": 0,
+  "name": "155 Behringer WING Compact 9 999 zł",
+  "price": 9999.0,
+  "ref_price": null,
+  "reported_price": 9999.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/behringer_wing_compact.htm"
+ },
+ "behringer_wing_rack.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "behringer_wing_rack.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 6399.0,
+  "min_price": 6399.0,
+  "missing_runs": 0,
+  "name": "223 Behringer WING Rack 6 399 zł",
+  "price": 6399.0,
+  "ref_price": null,
+  "reported_price": 6399.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/behringer_wing_rack.htm"
+ },
+ "behringer_x32_rack.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "behringer_x32_rack.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 3599.0,
+  "min_price": 3599.0,
+  "missing_runs": 0,
+  "name": "704 Behringer X32 Rack 3 599 zł",
+  "price": 3599.0,
+  "ref_price": null,
+  "reported_price": 3599.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/behringer_x32_rack.htm"
  },
  "behringer_x32_rack_live_40_bundle.htm": {
   "badge": "",
@@ -2511,7 +2651,7 @@
   "url": "https://www.thomann.pl/behringer_x_air_xr16.htm"
  },
  "behringer_x_air_xr18.htm": {
-  "badge": "GIVEAWAY",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "behringer_x_air_xr18.htm",
@@ -2519,17 +2659,15 @@
   "max_price": 1733.0,
   "min_price": 1699.0,
   "missing_runs": 0,
-  "name": "Behringer X Air XR18",
+  "name": "2063 Behringer X Air XR18 1 733 zł",
   "price": 1733.0,
   "ref_price": null,
   "reported_price": 1733.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert",
-   "Wyróżnione okazje"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/behringer_x_air_xr18.htm"
  },
  "behringer_xenyx_802s.htm": {
@@ -2653,7 +2791,7 @@
   "url": "https://www.thomann.pl/beyerdynamic_dj_300_pro_x_club.htm"
  },
  "beyerdynamic_dt770_pro80_ohm.htm": {
-  "badge": "Deal",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "beyerdynamic_dt770_pro80_ohm.htm",
@@ -2661,16 +2799,15 @@
   "max_price": 622.0,
   "min_price": 611.0,
   "missing_runs": 0,
-  "name": "beyerdynamic DT-770 Pro 80 Ohm",
+  "name": "5466 beyerdynamic DT-770 Pro 80 Ohm 622 zł",
   "price": 622.0,
   "ref_price": null,
   "reported_price": 618.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/beyerdynamic_dt770_pro80_ohm.htm"
  },
  "beyerdynamic_dt770pro.htm": {
@@ -3216,7 +3353,7 @@
   "url": "https://www.thomann.pl/boss_gt_1000core.htm"
  },
  "boss_katana_50_gen_3.htm": {
-  "badge": "GIVEAWAY",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "boss_katana_50_gen_3.htm",
@@ -3224,17 +3361,15 @@
   "max_price": 1390.0,
   "min_price": 1359.0,
   "missing_runs": 0,
-  "name": "Boss Katana 50 Gen 3",
+  "name": "239 Boss Katana 50 Gen 3 1 390 zł",
   "price": 1390.0,
   "ref_price": null,
   "reported_price": 1390.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert",
-   "Wyróżnione okazje"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/boss_katana_50_gen_3.htm"
  },
  "boss_katana_air_ex.htm": {
@@ -4138,6 +4273,26 @@
   "stock_state": "download",
   "url": "https://www.thomann.pl/cherry_audio_dco_106_polyphonic_synth.htm"
  },
+ "cherry_audio_dw_8k.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "cherry_audio_dw_8k.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 299.0,
+  "min_price": 299.0,
+  "missing_runs": 0,
+  "name": "Cherry Audio DW-8K 299 zł",
+  "price": 299.0,
+  "ref_price": null,
+  "reported_price": 299.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/cherry_audio_dw_8k.htm"
+ },
  "cherry_audio_gx_80_synthesizer.htm": {
   "badge": "",
   "discount": null,
@@ -4637,6 +4792,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/dan_clark_audio_aeon_2_open_back.htm"
+ },
+ "dante_virtual_soundcard.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "dante_virtual_soundcard.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 229.0,
+  "min_price": 229.0,
+  "missing_runs": 0,
+  "name": "75 Dante Virtual Soundcard 229 zł",
+  "price": 229.0,
+  "ref_price": null,
+  "reported_price": 229.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/dante_virtual_soundcard.htm"
  },
  "darkglass_anagram.htm": {
   "badge": "",
@@ -6049,15 +6224,15 @@
   "max_price": 3890.0,
   "min_price": 3799.0,
   "missing_runs": 0,
-  "name": "Epiphone Lzzy Hale Explorer Custom BDHS",
+  "name": "2 Epiphone Lzzy Hale Explorer Custom BDHS 3 890 zł",
   "price": 3890.0,
   "ref_price": null,
   "reported_price": 3890.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Ostatnie Gorące Oferty"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/epiphone_lzzy_hale_explorer_custom_bdhs.htm"
  },
  "epiphone_masterbilt_excellente.htm": {
@@ -6681,6 +6856,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/ev_pxm_12mp.htm"
  },
+ "ev_zlx_12p_g2.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "ev_zlx_12p_g2.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 2399.0,
+  "min_price": 2399.0,
+  "missing_runs": 0,
+  "name": "37 EV ZLX 12P G2 2 399 zł",
+  "price": 2399.0,
+  "ref_price": null,
+  "reported_price": 2399.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/ev_zlx_12p_g2.htm"
+ },
  "ev_zlx_12p_g2_stereo_stand_bundle.htm": {
   "badge": "GIVEAWAY",
   "discount": null,
@@ -6861,6 +7056,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/eventide_h9_max_harmonizer.htm"
  },
+ "eventide_spliteq_2.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "eventide_spliteq_2.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 419.0,
+  "min_price": 419.0,
+  "missing_runs": 0,
+  "name": "Eventide SplitEQ 2 419 zł",
+  "price": 419.0,
+  "ref_price": null,
+  "reported_price": 419.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/eventide_spliteq_2.htm"
+ },
  "eventide_tricerachorus_529760.htm": {
   "badge": "",
   "discount": null,
@@ -6922,7 +7137,7 @@
   "url": "https://www.thomann.pl/fabfilter_pro_bundle.htm"
  },
  "fabfilter_pro_q_4.htm": {
-  "badge": "Deal",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "fabfilter_pro_q_4.htm",
@@ -6930,16 +7145,15 @@
   "max_price": 444.0,
   "min_price": 439.0,
   "missing_runs": 0,
-  "name": "FabFilter Pro-Q 4",
+  "name": "54 FabFilter Pro-Q 4 444 zł",
   "price": 444.0,
   "ref_price": null,
   "reported_price": 444.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert"
+   "Trendy w Digital Download"
   ],
-  "stock": "Pobierz licencję",
-  "stock_state": "download",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/fabfilter_pro_q_4.htm"
  },
  "fabfilter_total_bundle.htm": {
@@ -7542,6 +7756,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/fender_ltd_custom_62_strat_rl_awb.htm"
  },
+ "fender_studio_pro_8.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "fender_studio_pro_8.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 879.0,
+  "min_price": 879.0,
+  "missing_runs": 0,
+  "name": "25 Fender Studio Pro 8 879 zł",
+  "price": 879.0,
+  "ref_price": null,
+  "reported_price": 879.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/fender_studio_pro_8.htm"
+ },
  "fender_tele_dual_p90_black_paisley.htm": {
   "badge": "",
   "discount": null,
@@ -8102,6 +8336,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/flamma_fx20_modeling_headphone_amp.htm"
  },
+ "flight_mini_bass_tbl_solid_body.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "flight_mini_bass_tbl_solid_body.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 1325.0,
+  "min_price": 1325.0,
+  "missing_runs": 0,
+  "name": "20 Flight Mini Bass TBL Solid Body 1 325 zł",
+  "price": 1325.0,
+  "ref_price": null,
+  "reported_price": 1325.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/flight_mini_bass_tbl_solid_body.htm"
+ },
  "flight_mini_jb_bass_sb.htm": {
   "badge": "",
   "discount": 24,
@@ -8342,6 +8596,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/focusrite_isa_c8x.htm"
  },
+ "focusrite_rednet_pcienx.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "focusrite_rednet_pcienx.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 6099.0,
+  "min_price": 6099.0,
+  "missing_runs": 0,
+  "name": "4 Focusrite RedNet PCIeNX 6 099 zł",
+  "price": 6099.0,
+  "ref_price": null,
+  "reported_price": 6099.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/focusrite_rednet_pcienx.htm"
+ },
  "focusrite_scarlett_16i6_4th_gen.htm": {
   "badge": "",
   "discount": null,
@@ -8403,7 +8677,7 @@
   "url": "https://www.thomann.pl/focusrite_scarlett_18i6_4th_gen.htm"
  },
  "focusrite_scarlett_2i2_4th_generation.htm": {
-  "badge": "Deal",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "focusrite_scarlett_2i2_4th_generation.htm",
@@ -8411,17 +8685,15 @@
   "max_price": 658.0,
   "min_price": 649.0,
   "missing_runs": 0,
-  "name": "Focusrite Scarlett 2i2 4th Generation",
+  "name": "372 Focusrite Scarlett 2i2 4th Generation 658 zł",
   "price": 658.0,
   "ref_price": null,
   "reported_price": 658.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert",
-   "Wyróżnione okazje"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/focusrite_scarlett_2i2_4th_generation.htm"
  },
  "focusrite_scarlett_2i2_studio_4th_gen.htm": {
@@ -8464,8 +8736,28 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/focusrite_scarlett_4i4_4th_generation.htm"
  },
+ "focusrite_scarlett_solo_3rd_gen.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "focusrite_scarlett_solo_3rd_gen.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 369.0,
+  "min_price": 369.0,
+  "missing_runs": 0,
+  "name": "2769 Focusrite Scarlett Solo 3rd Gen 369 zł",
+  "price": 369.0,
+  "ref_price": null,
+  "reported_price": 369.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/focusrite_scarlett_solo_3rd_gen.htm"
+ },
  "focusrite_scarlett_solo_4th_gen.htm": {
-  "badge": "Deal",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "focusrite_scarlett_solo_4th_gen.htm",
@@ -8473,16 +8765,15 @@
   "max_price": 479.0,
   "min_price": 475.0,
   "missing_runs": 0,
-  "name": "Focusrite Scarlett Solo 4th Gen",
+  "name": "334 Focusrite Scarlett Solo 4th Gen 479 zł",
   "price": 479.0,
   "ref_price": null,
   "reported_price": 475.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/focusrite_scarlett_solo_4th_gen.htm"
  },
  "focusrite_scarlett_solo_studio_4th_gen.htm": {
@@ -9866,6 +10157,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/godin_century_maho_natural_eq.htm"
  },
+ "gotoh_gb350_2l_2r_bc_bass_tuners.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "gotoh_gb350_2l_2r_bc_bass_tuners.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 345.0,
+  "min_price": 345.0,
+  "missing_runs": 0,
+  "name": "24 Gotoh GB350 2L/2R B Bass Tuners 345 zł",
+  "price": 345.0,
+  "ref_price": null,
+  "reported_price": 345.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/gotoh_gb350_2l_2r_bc_bass_tuners.htm"
+ },
  "gravity_led_stick_1_b_light_bar.htm": {
   "badge": "",
   "discount": null,
@@ -10247,6 +10558,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_clp_12sm_brs_solid_top.htm"
  },
+ "harley_benton_cst_24t_p90_black_flame.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_cst_24t_p90_black_flame.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 1190.0,
+  "min_price": 1190.0,
+  "missing_runs": 0,
+  "name": "89 Harley Benton CST-24T P90 Black Flame 1 190 zł",
+  "price": 1190.0,
+  "ref_price": null,
+  "reported_price": 1190.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_cst_24t_p90_black_flame.htm"
+ },
  "harley_benton_ctg_20_usb_clip_tuner.htm": {
   "badge": "",
   "discount": 30,
@@ -10427,6 +10758,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_custom_line_thunder_99.htm"
  },
+ "harley_benton_d_120ce_nt.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_d_120ce_nt.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 389.0,
+  "min_price": 389.0,
+  "missing_runs": 0,
+  "name": "1104 Harley Benton D-120CE NT 389 zł",
+  "price": 389.0,
+  "ref_price": null,
+  "reported_price": 389.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_d_120ce_nt.htm"
+ },
  "harley_benton_dc_200_ch_w_soran_tiny_stomp.htm": {
   "badge": "",
   "discount": null,
@@ -10527,6 +10878,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_delta_blues_t_set_1.htm"
+ },
+ "harley_benton_dnafx_amp20.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_dnafx_amp20.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 525.0,
+  "min_price": 525.0,
+  "missing_runs": 0,
+  "name": "121 Harley Benton DNAFx AmP20 525 zł",
+  "price": 525.0,
+  "ref_price": null,
+  "reported_price": 525.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_dnafx_amp20.htm"
  },
  "harley_benton_dnafx_bass_mobile.htm": {
   "badge": "",
@@ -10974,6 +11345,46 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_hawaii_dolphin_tattoo_soprano.htm"
  },
+ "harley_benton_hb10g_guitar_combo.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_hb10g_guitar_combo.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 259.0,
+  "min_price": 259.0,
+  "missing_runs": 0,
+  "name": "1993 Harley Benton HB-10G 259 zł",
+  "price": 259.0,
+  "ref_price": null,
+  "reported_price": 259.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_hb10g_guitar_combo.htm"
+ },
+ "harley_benton_hb20g.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_hb20g.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 349.0,
+  "min_price": 349.0,
+  "missing_runs": 0,
+  "name": "2655 Harley Benton HB-20R 349 zł",
+  "price": 349.0,
+  "ref_price": null,
+  "reported_price": 349.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_hb20g.htm"
+ },
  "harley_benton_hb_15gxd_jambox.htm": {
   "badge": "",
   "discount": null,
@@ -10994,6 +11405,46 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_hb_15gxd_jambox.htm"
  },
+ "harley_benton_hb_20b.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_hb_20b.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 349.0,
+  "min_price": 349.0,
+  "missing_runs": 0,
+  "name": "1094 Harley Benton HB-20B 349 zł",
+  "price": 349.0,
+  "ref_price": null,
+  "reported_price": 349.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_hb_20b.htm"
+ },
+ "harley_benton_hb_20mfx.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_hb_20mfx.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 439.0,
+  "min_price": 439.0,
+  "missing_runs": 0,
+  "name": "246 Harley Benton HB-20MFX 439 zł",
+  "price": 439.0,
+  "ref_price": null,
+  "reported_price": 439.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_hb_20mfx.htm"
+ },
  "harley_benton_hbce_990rd_electric_cello.htm": {
   "badge": "",
   "discount": null,
@@ -11013,6 +11464,26 @@
   "stock": "Dostępny za 10–13 tygodnie",
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/harley_benton_hbce_990rd_electric_cello.htm"
+ },
+ "harley_benton_hbd120cebk_westerngitarre.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_hbd120cebk_westerngitarre.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 389.0,
+  "min_price": 389.0,
+  "missing_runs": 0,
+  "name": "1988 Harley Benton D-120CE BK 389 zł",
+  "price": 389.0,
+  "ref_price": null,
+  "reported_price": 389.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_hbd120cebk_westerngitarre.htm"
  },
  "harley_benton_hbms620tr_egitarre.htm": {
   "badge": "",
@@ -11454,6 +11925,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_ministomp_copy_paste.htm"
  },
+ "harley_benton_ms15bk.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_ms15bk.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 398.0,
+  "min_price": 398.0,
+  "missing_runs": 0,
+  "name": "933 Harley Benton ST-20 BK Standard Series 398 zł",
+  "price": 398.0,
+  "ref_price": null,
+  "reported_price": 398.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_ms15bk.htm"
+ },
  "harley_benton_pj4_sbk_w_soran_tiny_stomp.htm": {
   "badge": "",
   "discount": null,
@@ -11563,15 +12054,15 @@
   "max_price": 259.0,
   "min_price": 258.0,
   "missing_runs": 0,
-  "name": "Harley Benton PowerPlant ISO-2 Pro",
+  "name": "2213 Harley Benton PowerPlant ISO-2 Pro 259 zł",
   "price": 259.0,
   "ref_price": null,
   "reported_price": 258.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/harley_benton_powerplant_iso_2_pro.htm"
  },
  "harley_benton_powerplant_iso_li05_powerbank.htm": {
@@ -12077,6 +12568,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/harley_benton_st_20hss_ca_w_soran_tiny_stomp.htm"
+ },
+ "harley_benton_st_20hss_sbk_standard_series.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "harley_benton_st_20hss_sbk_standard_series.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 489.0,
+  "min_price": 489.0,
+  "missing_runs": 0,
+  "name": "963 Harley Benton ST-20HSS SBK Standard Series 489 zł",
+  "price": 489.0,
+  "ref_price": null,
+  "reported_price": 489.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/harley_benton_st_20hss_sbk_standard_series.htm"
  },
  "harley_benton_st_20sb_w_soran_dual_lite.htm": {
   "badge": "",
@@ -13122,22 +13633,22 @@
  },
  "hils_next_hn6_ultra_violet.htm": {
   "badge": "",
-  "discount": 30,
+  "discount": null,
   "first_seen": "2026-11-25T18:59Z",
   "id": "hils_next_hn6_ultra_violet.htm",
-  "last_change": "2026-11-30T10:00Z",
+  "last_change": "2026-12-01T01:00Z",
   "max_price": 2599.0,
   "min_price": 2599.0,
   "missing_runs": 0,
-  "name": "Hils Next HN6 Ultra Violet",
+  "name": "3 Hils Next HN6 Ultra Violet 2 599 zł",
   "price": 2599.0,
-  "ref_price": 3699.0,
+  "ref_price": null,
   "reported_price": 2599.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Ostatnie Gorące Oferty"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/hils_next_hn6_ultra_violet.htm"
  },
  "hitnmix_ripx_daw.htm": {
@@ -14340,6 +14851,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/ignition_wolfram_500_tourpack.htm"
  },
+ "ik_multimedia_amplitube_5.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "ik_multimedia_amplitube_5.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 145.0,
+  "min_price": 145.0,
+  "missing_runs": 0,
+  "name": "90 IK Multimedia AmpliTube 5 145 zł",
+  "price": 145.0,
+  "ref_price": null,
+  "reported_price": 145.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/ik_multimedia_amplitube_5.htm"
+ },
  "ik_multimedia_iloud_micro_mon.white_edition.htm": {
   "badge": "",
   "discount": null,
@@ -14510,15 +15041,15 @@
   "max_price": 699.0,
   "min_price": 698.0,
   "missing_runs": 0,
-  "name": "Image-Line FL Studio Producer Edition",
+  "name": "499 Image-Line FL Studio Producer Edition 699 zł",
   "price": 699.0,
   "ref_price": null,
   "reported_price": 698.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Trendy w Digital Download"
   ],
-  "stock": "Pobierz licencję",
-  "stock_state": "download",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/image_line_fl_studio_12_producer_edition.htm"
  },
  "image_line_fl_studio_12_signature_bundle.htm": {
@@ -14550,15 +15081,15 @@
   "max_price": 1059.0,
   "min_price": 1044.0,
   "missing_runs": 0,
-  "name": "Image-Line FL Studio All Plugins Edition",
+  "name": "43 Image-Line FL Studio All Plugins Edition 1 059 zł",
   "price": 1059.0,
   "ref_price": null,
   "reported_price": 1055.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Trendy w Digital Download"
   ],
-  "stock": "Pobierz licencję",
-  "stock_state": "download",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/image_line_fl_studio_all_plugins_edition.htm"
  },
  "inear_stageclick_sc_2_multi.htm": {
@@ -14640,6 +15171,66 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/isovox_pro.htm"
+ },
+ "izotope_music_prod_suite_10_upd_1_85.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "izotope_music_prod_suite_10_upd_1_85.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 1399.0,
+  "min_price": 1399.0,
+  "missing_runs": 0,
+  "name": "iZotope Music Prod. Suite 10 Upd 1-8.5 1 399 zł",
+  "price": 1399.0,
+  "ref_price": null,
+  "reported_price": 1399.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/izotope_music_prod_suite_10_upd_1_85.htm"
+ },
+ "izotope_nectar_5.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "izotope_nectar_5.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 835.0,
+  "min_price": 835.0,
+  "missing_runs": 0,
+  "name": "iZotope Nectar 5 835 zł",
+  "price": 835.0,
+  "ref_price": null,
+  "reported_price": 835.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/izotope_nectar_5.htm"
+ },
+ "izotope_nectar_5_update_4.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "izotope_nectar_5_update_4.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 394.0,
+  "min_price": 394.0,
+  "missing_runs": 0,
+  "name": "iZotope Nectar 5 Update 4 394 zł",
+  "price": 394.0,
+  "ref_price": null,
+  "reported_price": 394.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/izotope_nectar_5_update_4.htm"
  },
  "izotope_ozone_12_advanced.htm": {
   "badge": "",
@@ -15762,6 +16353,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/kawai_cx_102_b_set.htm"
  },
+ "kawai_es_120_b.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "kawai_es_120_b.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 2599.0,
+  "min_price": 2599.0,
+  "missing_runs": 0,
+  "name": "82 Kawai ES-120 B 2 599 zł",
+  "price": 2599.0,
+  "ref_price": null,
+  "reported_price": 2599.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/kawai_es_120_b.htm"
+ },
  "kawai_gl_10_e_p_grand_piano.htm": {
   "badge": "",
   "discount": null,
@@ -15901,6 +16512,46 @@
   "stock": "Dostępny za 1–2 tygodnie",
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/km_12197.htm"
+ },
+ "km_210-2.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "km_210-2.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 238.0,
+  "min_price": 238.0,
+  "missing_runs": 0,
+  "name": "2088 K&M 210/2 Black 238 zł",
+  "price": 238.0,
+  "ref_price": null,
+  "reported_price": 238.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/km_210-2.htm"
+ },
+ "km_210-9_stativ.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "km_210-9_stativ.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 255.0,
+  "min_price": 255.0,
+  "missing_runs": 0,
+  "name": "2450 K&M 210/9 Black 255 zł",
+  "price": 255.0,
+  "ref_price": null,
+  "reported_price": 255.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/km_210-9_stativ.htm"
  },
  "km_21010_microphone_stand.htm": {
   "badge": "GIVEAWAY",
@@ -17051,15 +17702,15 @@
   "max_price": 3590.0,
   "min_price": 3499.0,
   "missing_runs": 0,
-  "name": "Line6 Helix LT Guitar Processor",
+  "name": "448 Line6 Helix LT Guitar Processor 3 590 zł",
   "price": 3590.0,
   "ref_price": null,
   "reported_price": 3590.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Ostatnie Gorące Oferty"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/line6_helix_lt_guitar_processor.htm"
  },
  "line6_helix_stadium_xl_floor.htm": {
@@ -17124,22 +17775,22 @@
  },
  "line6_pod_go.htm": {
   "badge": "",
-  "discount": 18,
+  "discount": null,
   "first_seen": "2026-11-25T18:59Z",
   "id": "line6_pod_go.htm",
-  "last_change": "2026-11-25T18:59Z",
+  "last_change": "2026-12-01T01:00Z",
   "max_price": 1690.0,
   "min_price": 1690.0,
   "missing_runs": 0,
-  "name": "Line6 Pod GO",
+  "name": "317 Line6 Pod GO 1 690 zł",
   "price": 1690.0,
-  "ref_price": 2050.0,
+  "ref_price": null,
   "reported_price": 1690.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Ostatnie Gorące Oferty"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/line6_pod_go.htm"
  },
  "line6_pod_go_wireless.htm": {
@@ -17182,6 +17833,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/look_unique.htm"
+ },
+ "look_unique_fluid_10l.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "look_unique_fluid_10l.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 419.0,
+  "min_price": 419.0,
+  "missing_runs": 0,
+  "name": "178 Look Unique Fluid 10l 419 zł",
+  "price": 419.0,
+  "ref_price": null,
+  "reported_price": 419.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/look_unique_fluid_10l.htm"
  },
  "lp_kids_world_rhythm_set.htm": {
   "badge": "",
@@ -18024,6 +18695,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/marcus_miller_gb5_4_black_lh.htm"
  },
+ "marcus_miller_m2_5_whp_2nd_gen.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "marcus_miller_m2_5_whp_2nd_gen.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 1766.0,
+  "min_price": 1766.0,
+  "missing_runs": 0,
+  "name": "19 Marcus Miller M2 5 WHP 2nd Gen 1 766 zł",
+  "price": 1766.0,
+  "ref_price": null,
+  "reported_price": 1766.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/marcus_miller_m2_5_whp_2nd_gen.htm"
+ },
  "marcus_miller_m6_headless_5_ts.htm": {
   "badge": "",
   "discount": null,
@@ -18144,6 +18835,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/marcus_miller_v8_4_nt_lh.htm"
  },
+ "marcus_miller_z7_4_natural_swamp_ash.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "marcus_miller_z7_4_natural_swamp_ash.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 2659.0,
+  "min_price": 2659.0,
+  "missing_runs": 0,
+  "name": "11 Marcus Miller Z7-4 Natural Swamp Ash 2 659 zł",
+  "price": 2659.0,
+  "ref_price": null,
+  "reported_price": 2659.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/marcus_miller_z7_4_natural_swamp_ash.htm"
+ },
  "marcus_miller_z7_4_natural_swamp_ash_lh.htm": {
   "badge": "",
   "discount": null,
@@ -18224,6 +18935,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/markbass_little_mark_250_black_line.htm"
+ },
+ "markbass_mini_cmd_121p_v.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "markbass_mini_cmd_121p_v.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 3899.0,
+  "min_price": 3899.0,
+  "missing_runs": 0,
+  "name": "29 Markbass Mini CMD 121P V 3 899 zł",
+  "price": 3899.0,
+  "ref_price": null,
+  "reported_price": 3899.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/markbass_mini_cmd_121p_v.htm"
  },
  "markbass_nano_mark_ii_head.htm": {
   "badge": "",
@@ -19153,7 +19884,7 @@
   "url": "https://www.thomann.pl/millenium_mps_150_e_drum_set_bundle.htm"
  },
  "millenium_mps_750x_e_drum_mesh_set.htm": {
-  "badge": "Deal",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "millenium_mps_750x_e_drum_mesh_set.htm",
@@ -19161,20 +19892,19 @@
   "max_price": 1999.0,
   "min_price": 1990.0,
   "missing_runs": 0,
-  "name": "Millenium MPS-750X E-Drum Mesh Set",
+  "name": "539 Millenium MPS-750X E-Drum Mesh Set 1 999 zł",
   "price": 1999.0,
   "ref_price": null,
   "reported_price": 1990.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/millenium_mps_750x_e_drum_mesh_set.htm"
  },
  "millenium_mps_850_e_drum_set.htm": {
-  "badge": "GIVEAWAY",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-19T12:59Z",
   "id": "millenium_mps_850_e_drum_set.htm",
@@ -19182,15 +19912,15 @@
   "max_price": 2699.0,
   "min_price": 2666.0,
   "missing_runs": 0,
-  "name": "Millenium MPS-850 E-Drum Set",
+  "name": "1856 Millenium MPS-850 E-Drum Set 2 699 zł",
   "price": 2699.0,
   "ref_price": null,
   "reported_price": 2699.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/millenium_mps_850_e_drum_set.htm"
  },
  "millenium_mps_850_e_drum_set_bundle.htm": {
@@ -19633,6 +20363,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/moog_geddy_lee_minimoog_case_bundle.htm"
  },
+ "moog_mariana.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "moog_mariana.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 159.0,
+  "min_price": 159.0,
+  "missing_runs": 0,
+  "name": "25 Moog Mariana 159 zł",
+  "price": 159.0,
+  "ref_price": null,
+  "reported_price": 159.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/moog_mariana.htm"
+ },
  "morley_hum_eliminator_tool_box.htm": {
   "badge": "",
   "discount": null,
@@ -20072,6 +20822,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/mxr_evh_phase_90.htm"
+ },
+ "mxr_joshua_ambient_echo.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "mxr_joshua_ambient_echo.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 1059.0,
+  "min_price": 1059.0,
+  "missing_runs": 0,
+  "name": "8 MXR Joshua Ambient Echo 1 059 zł",
+  "price": 1059.0,
+  "ref_price": null,
+  "reported_price": 1059.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/mxr_joshua_ambient_echo.htm"
  },
  "mxr_m_228_dyna_comp_deluxe.htm": {
   "badge": "",
@@ -20595,7 +21365,7 @@
   "url": "https://www.thomann.pl/neumann_u87_studio_set_ni.htm"
  },
  "neural_dsp_nano_cortex.htm": {
-  "badge": "GIVEAWAY",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "neural_dsp_nano_cortex.htm",
@@ -20603,15 +21373,15 @@
   "max_price": 2499.0,
   "min_price": 2490.0,
   "missing_runs": 0,
-  "name": "Neural DSP Nano Cortex",
+  "name": "191 Neural DSP Nano Cortex 2 499 zł",
   "price": 2499.0,
   "ref_price": null,
   "reported_price": 2490.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Ostatnie Gorące Oferty"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/neural_dsp_nano_cortex.htm"
  },
  "neural_dsp_nano_cortex_all_black_ltd.htm": {
@@ -20634,6 +21404,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/neural_dsp_nano_cortex_all_black_ltd.htm"
  },
+ "neural_dsp_quad_cortex.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "neural_dsp_quad_cortex.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 7399.0,
+  "min_price": 7399.0,
+  "missing_runs": 0,
+  "name": "591 Neural DSP Quad Cortex 7 399 zł",
+  "price": 7399.0,
+  "ref_price": null,
+  "reported_price": 7399.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/neural_dsp_quad_cortex.htm"
+ },
  "neural_dsp_quad_cortex_all_black_ltd.htm": {
   "badge": "Deal",
   "discount": null,
@@ -20655,6 +21445,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/neural_dsp_quad_cortex_all_black_ltd.htm"
+ },
+ "neural_dsp_quad_cortex_mini.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "neural_dsp_quad_cortex_mini.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 5699.0,
+  "min_price": 5699.0,
+  "missing_runs": 0,
+  "name": "45 Neural DSP Quad Cortex Mini 5 699 zł",
+  "price": 5699.0,
+  "ref_price": null,
+  "reported_price": 5699.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/neural_dsp_quad_cortex_mini.htm"
  },
  "neuratron_audioscore_ultimate_2020.htm": {
   "badge": "",
@@ -22018,6 +22828,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/positive_grid_reactor_50.htm"
  },
+ "positive_grid_spark_2_bk.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "positive_grid_spark_2_bk.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 1145.0,
+  "min_price": 1145.0,
+  "missing_runs": 0,
+  "name": "387 Positive Grid Spark 2 BK 1 145 zł",
+  "price": 1145.0,
+  "ref_price": null,
+  "reported_price": 1145.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/positive_grid_spark_2_bk.htm"
+ },
  "positive_grid_spark_2_bk_thomann_bag_bundle.htm": {
   "badge": "",
   "discount": null,
@@ -23079,7 +23909,7 @@
   "url": "https://www.thomann.pl/rockboard_mod_4_guitar_wireless_receiver.htm"
  },
  "rode_nt1a_complete_vocal_recording.htm": {
-  "badge": "GIVEAWAY",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "rode_nt1a_complete_vocal_recording.htm",
@@ -23087,16 +23917,15 @@
   "max_price": 685.0,
   "min_price": 677.0,
   "missing_runs": 0,
-  "name": "Rode NT1-A Complete Vocal Recording",
+  "name": "5385 Rode NT1-A Complete Vocal Recording 685 zł",
   "price": 685.0,
   "ref_price": null,
   "reported_price": 685.0,
   "sections": [
-   "Przegląd wszystkich ofert",
-   "Wyróżnione okazje"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/rode_nt1a_complete_vocal_recording.htm"
  },
  "rode_nt5_mp_omnicardioid.htm": {
@@ -23120,6 +23949,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/rode_nt5_mp_omnicardioid.htm"
  },
+ "rode_podmic.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "rode_podmic.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 345.0,
+  "min_price": 345.0,
+  "missing_runs": 0,
+  "name": "519 Rode PodMic 345 zł",
+  "price": 345.0,
+  "ref_price": null,
+  "reported_price": 345.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/rode_podmic.htm"
+ },
  "rohema_mr_muff_muffins_set_limited.htm": {
   "badge": "",
   "discount": 13,
@@ -23139,6 +23988,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/rohema_mr_muff_muffins_set_limited.htm"
+ },
+ "roland_fp_10.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "roland_fp_10.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 1839.0,
+  "min_price": 1839.0,
+  "missing_runs": 0,
+  "name": "463 Roland FP-10 1 839 zł",
+  "price": 1839.0,
+  "ref_price": null,
+  "reported_price": 1839.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/roland_fp_10.htm"
  },
  "roland_gr55gk_black.htm": {
   "badge": "",
@@ -23680,6 +24549,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/sela_2_tone_claves_25_rosewood.htm"
+ },
+ "sela_nomo_handpan_d_kurd_sehp400.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "sela_nomo_handpan_d_kurd_sehp400.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 3299.0,
+  "min_price": 3299.0,
+  "missing_runs": 0,
+  "name": "3 Sela Nomo Handpan D Kurd SEHP400 3 299 zł",
+  "price": 3299.0,
+  "ref_price": null,
+  "reported_price": 3299.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/sela_nomo_handpan_d_kurd_sehp400.htm"
  },
  "sela_planetary_gong_earth_46_116cm.htm": {
   "badge": "GIVEAWAY",
@@ -24262,6 +25151,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/shure_mv7i_mv7x_bundle.htm"
  },
+ "shure_se215cl.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "shure_se215cl.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 489.0,
+  "min_price": 489.0,
+  "missing_runs": 0,
+  "name": "3190 Shure SE215 Pro CL 489 zł",
+  "price": 489.0,
+  "ref_price": null,
+  "reported_price": 489.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/shure_se215cl.htm"
+ },
  "shure_slxd15_dl4b_h56.htm": {
   "badge": "",
   "discount": 43,
@@ -24363,7 +25272,7 @@
   "url": "https://www.thomann.pl/shure_sm4_kit.htm"
  },
  "shure_sm57_lc.htm": {
-  "badge": "GIVEAWAY",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "shure_sm57_lc.htm",
@@ -24371,19 +25280,39 @@
   "max_price": 489.0,
   "min_price": 479.0,
   "missing_runs": 0,
-  "name": "Shure SM57 LC",
+  "name": "5959 Shure SM57 LC 489 zł",
   "price": 489.0,
   "ref_price": null,
   "reported_price": 485.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/shure_sm57_lc.htm"
  },
+ "shure_sm58.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "shure_sm58.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 499.0,
+  "min_price": 499.0,
+  "missing_runs": 0,
+  "name": "5879 Shure SM58 LC 499 zł",
+  "price": 499.0,
+  "ref_price": null,
+  "reported_price": 499.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/shure_sm58.htm"
+ },
  "shure_sm58s.htm": {
-  "badge": "GIVEAWAY",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-19T12:59Z",
   "id": "shure_sm58s.htm",
@@ -24391,16 +25320,15 @@
   "max_price": 525.0,
   "min_price": 519.0,
   "missing_runs": 0,
-  "name": "Shure SM58S",
+  "name": "3103 Shure SM58S 525 zł",
   "price": 525.0,
   "ref_price": null,
   "reported_price": 525.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/shure_sm58s.htm"
  },
  "shure_sm_7_db.htm": {
@@ -24426,7 +25354,7 @@
   "url": "https://www.thomann.pl/shure_sm_7_db.htm"
  },
  "shure_sm_7b_studiomikro.htm": {
-  "badge": "GIVEAWAY",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "shure_sm_7b_studiomikro.htm",
@@ -24434,16 +25362,15 @@
   "max_price": 1755.0,
   "min_price": 1699.0,
   "missing_runs": 0,
-  "name": "Shure SM 7 B",
+  "name": "2139 Shure SM 7 B 1 755 zł",
   "price": 1755.0,
   "ref_price": null,
   "reported_price": 1755.0,
   "sections": [
-   "Przegląd wszystkich ofert",
-   "Wyróżnione okazje"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/shure_sm_7b_studiomikro.htm"
  },
  "singular_sound_beatbuddy_10th_anniversary_bk.htm": {
@@ -24746,6 +25673,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/solar_guitars_a1.7bop.htm"
  },
+ "solar_guitars_a2.6frpn_canibalismo.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "solar_guitars_a2.6frpn_canibalismo.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 3798.0,
+  "min_price": 3798.0,
+  "missing_runs": 0,
+  "name": "8 Solar Guitars A2.6FRPN Canibalismo 3 798 zł",
+  "price": 3798.0,
+  "ref_price": null,
+  "reported_price": 3798.0,
+  "sections": [
+   "Ostatnie Gorące Oferty"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/solar_guitars_a2.6frpn_canibalismo.htm"
+ },
  "solar_guitars_e2.4canibalismo.htm": {
   "badge": "",
   "discount": null,
@@ -25006,6 +25953,26 @@
   "stock_state": "download",
   "url": "https://www.thomann.pl/sonarworks_soundid_voiceai.htm"
  },
+ "sonible_puresmooth.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "sonible_puresmooth.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 98.0,
+  "min_price": 98.0,
+  "missing_runs": 0,
+  "name": "Sonible pure:smooth 98 zł",
+  "price": 98.0,
+  "ref_price": null,
+  "reported_price": 98.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/sonible_puresmooth.htm"
+ },
  "sonor_14x05_prolite_snare_steel.htm": {
   "badge": "",
   "discount": null,
@@ -25125,6 +26092,26 @@
   "stock": "Dostępny za 9–12 tygodnie",
   "stock_state": "delayed",
   "url": "https://www.thomann.pl/soran_dual_stomp_pedal_lite.htm"
+ },
+ "sound_radix_muteomatic_studio.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "sound_radix_muteomatic_studio.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 439.0,
+  "min_price": 439.0,
+  "missing_runs": 0,
+  "name": "Sound Radix Muteomatic Studio 439 zł",
+  "price": 439.0,
+  "ref_price": null,
+  "reported_price": 439.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/sound_radix_muteomatic_studio.htm"
  },
  "soundboks_4_black.htm": {
   "badge": "",
@@ -25347,7 +26334,7 @@
   "url": "https://www.thomann.pl/soundtoys_soundtoys_5.htm"
  },
  "soundtoys_soundtoys_5_edu.htm": {
-  "badge": "Deal",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-19T09:59Z",
   "id": "soundtoys_soundtoys_5_edu.htm",
@@ -25355,16 +26342,15 @@
   "max_price": 525.0,
   "min_price": 519.0,
   "missing_runs": 0,
-  "name": "Soundtoys Soundtoys 5 EDU",
+  "name": "118 Soundtoys Soundtoys 5 EDU 525 zł",
   "price": 525.0,
   "ref_price": null,
   "reported_price": 525.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert"
+   "Trendy w Digital Download"
   ],
-  "stock": "Pobierz licencję",
-  "stock_state": "download",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/soundtoys_soundtoys_5_edu.htm"
  },
  "soundwear_performer_accordion_96_bass.htm": {
@@ -26728,6 +27714,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/stairville_the_tube_i.htm"
  },
+ "stairville_tour_stage_platform_2x1_m_odw.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "stairville_tour_stage_platform_2x1_m_odw.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 1599.0,
+  "min_price": 1599.0,
+  "missing_runs": 0,
+  "name": "144 Stairville Tour Stage Platform 2x1m ODW 1 599 zł",
+  "price": 1599.0,
+  "ref_price": null,
+  "reported_price": 1599.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/stairville_tour_stage_platform_2x1_m_odw.htm"
+ },
  "stairville_tri_flat_par_profile_18x3w_40.htm": {
   "badge": "",
   "discount": null,
@@ -27127,6 +28133,26 @@
   "stock": "Pobierz licencję",
   "stock_state": "download",
   "url": "https://www.thomann.pl/steinberg_absolute_7.htm"
+ },
+ "steinberg_cubase_pro_16_ud_15.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "steinberg_cubase_pro_16_ud_15.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 439.0,
+  "min_price": 439.0,
+  "missing_runs": 0,
+  "name": "Steinberg Cubase Pro 16 UD 15 439 zł",
+  "price": 439.0,
+  "ref_price": null,
+  "reported_price": 439.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/steinberg_cubase_pro_16_ud_15.htm"
  },
  "steinberg_dorico_pro_6.htm": {
   "badge": "",
@@ -27707,6 +28733,26 @@
   "stock": "Pobierz licencję",
   "stock_state": "download",
   "url": "https://www.thomann.pl/synchro_arts_repitch_2_standard.htm"
+ },
+ "synchro_arts_vocalign_7_pro.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "synchro_arts_vocalign_7_pro.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 389.0,
+  "min_price": 389.0,
+  "missing_runs": 0,
+  "name": "1 Synchro Arts VocAlign 7 Pro 389 zł",
+  "price": 389.0,
+  "ref_price": null,
+  "reported_price": 389.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/synchro_arts_vocalign_7_pro.htm"
  },
  "synco_xvision_hd_1tx.htm": {
   "badge": "GIVEAWAY",
@@ -28649,6 +29695,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/the_t.bone_giga_pro_pedal_set.htm"
  },
+ "the_t.bone_headmike_d_akg.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "the_t.bone_headmike_d_akg.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 266.0,
+  "min_price": 266.0,
+  "missing_runs": 0,
+  "name": "402 the t.bone HeadmiKe - D AKG 266 zł",
+  "price": 266.0,
+  "ref_price": null,
+  "reported_price": 266.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/the_t.bone_headmike_d_akg.htm"
+ },
  "the_t.bone_iem_75.htm": {
   "badge": "GIVEAWAY",
   "discount": 6,
@@ -29368,6 +30434,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/thomann_junior_4_cajon.htm"
+ },
+ "thomann_kb_47bm.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "thomann_kb_47bm.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 399.0,
+  "min_price": 399.0,
+  "missing_runs": 0,
+  "name": "642 Thomann KB-47BM 399 zł",
+  "price": 399.0,
+  "ref_price": null,
+  "reported_price": 399.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/thomann_kb_47bm.htm"
  },
  "thomann_kontrabass_rockabilly_01.htm": {
   "badge": "",
@@ -30578,15 +31664,15 @@
   "max_price": 389.0,
   "min_price": 379.0,
   "missing_runs": 0,
-  "name": "Toontrack EZdrummer 3",
+  "name": "132 Toontrack EZdrummer 3 385 zł",
   "price": 385.0,
   "ref_price": null,
   "reported_price": 385.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Trendy w Digital Download"
   ],
-  "stock": "Pobierz licencję",
-  "stock_state": "download",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/toontrack_ezdrummer_3.htm"
  },
  "toontrack_superior_drummer_3.htm": {
@@ -30970,6 +32056,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/universal_audio_uad_2_satellite_tb3_quad.htm"
+ },
+ "universal_audio_uad_select_3_plus_bundle.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "universal_audio_uad_select_3_plus_bundle.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 291.0,
+  "min_price": 291.0,
+  "missing_runs": 0,
+  "name": "5 Universal Audio UAD Select 3 Plus Bundle 291 zł",
+  "price": 291.0,
+  "ref_price": null,
+  "reported_price": 291.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/universal_audio_uad_select_3_plus_bundle.htm"
  },
  "universal_audio_uafx_lion_68_super_lead_amp.htm": {
   "badge": "",
@@ -31911,6 +33017,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/varytec_vp_m20_mobile_video_bilight_pa.htm"
  },
+ "varytec_wind_up_85_kg.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "varytec_wind_up_85_kg.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 990.0,
+  "min_price": 990.0,
+  "missing_runs": 0,
+  "name": "995 Varytec Wind Up 85 kg TÜV 990 zł",
+  "price": 990.0,
+  "ref_price": null,
+  "reported_price": 990.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/varytec_wind_up_85_kg.htm"
+ },
  "varytec_wind_up_85_kg_tour_bundle.htm": {
   "badge": "",
   "discount": null,
@@ -32392,6 +33518,26 @@
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/wild_dog_bunyip.htm"
  },
+ "wolfmix_w1_mk3.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "wolfmix_w1_mk3.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 3499.0,
+  "min_price": 3499.0,
+  "missing_runs": 0,
+  "name": "18 Wolfmix W1 Mk3 3 499 zł",
+  "price": 3499.0,
+  "ref_price": null,
+  "reported_price": 3499.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/wolfmix_w1_mk3.htm"
+ },
  "xln_audio_addictive_drums_2_custom.htm": {
   "badge": "",
   "discount": null,
@@ -32451,6 +33597,26 @@
   "stock": "Pobierz licencję",
   "stock_state": "download",
   "url": "https://www.thomann.pl/xln_audio_db_30_drum_butter.htm"
+ },
+ "xln_audio_rc_20_retro_color_v2_upg_v1.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "xln_audio_rc_20_retro_color_v2_upg_v1.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 68.0,
+  "min_price": 68.0,
+  "missing_runs": 0,
+  "name": "3 XLN Audio RC-20 Retro Color v2 UPG v1 68 zł",
+  "price": 68.0,
+  "ref_price": null,
+  "reported_price": 68.0,
+  "sections": [
+   "Trendy w Digital Download"
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/xln_audio_rc_20_retro_color_v2_upg_v1.htm"
  },
  "xvive_u4_monitor_wireless_system.htm": {
   "badge": "GIVEAWAY",
@@ -32532,6 +33698,26 @@
   "stock": "Dostępny w magazynie",
   "stock_state": "in_stock",
   "url": "https://www.thomann.pl/yamaha_c40_bundle.htm"
+ },
+ "yamaha_c40_konzertgitarre.htm": {
+  "badge": "",
+  "discount": null,
+  "first_seen": "2026-12-01T01:00Z",
+  "id": "yamaha_c40_konzertgitarre.htm",
+  "last_change": "2026-12-01T01:00Z",
+  "max_price": 499.0,
+  "min_price": 499.0,
+  "missing_runs": 0,
+  "name": "501 Yamaha C40 III 499 zł",
+  "price": 499.0,
+  "ref_price": null,
+  "reported_price": 499.0,
+  "sections": [
+   "Nasze najpopularniejsze produkty."
+  ],
+  "stock": "",
+  "stock_state": "unknown",
+  "url": "https://www.thomann.pl/yamaha_c40_konzertgitarre.htm"
  },
  "yamaha_c40m.htm": {
   "badge": "",
@@ -33014,7 +34200,7 @@
   "url": "https://www.thomann.pl/yamaha_p_116_m_pe_upright_piano.htm"
  },
  "yamaha_p_145_b_bt.htm": {
-  "badge": "Deal",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-18T21:59Z",
   "id": "yamaha_p_145_b_bt.htm",
@@ -33022,16 +34208,15 @@
   "max_price": 1590.0,
   "min_price": 1550.0,
   "missing_runs": 0,
-  "name": "Yamaha P-145 B BT",
+  "name": "38 Yamaha P-145 B BT 1 590 zł",
   "price": 1590.0,
   "ref_price": null,
   "reported_price": 1590.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/yamaha_p_145_b_bt.htm"
  },
  "yamaha_p_225_b.htm": {
@@ -33083,39 +34268,39 @@
   "max_price": 1359.0,
   "min_price": 1333.0,
   "missing_runs": 0,
-  "name": "Yamaha P-45 B",
+  "name": "639 Yamaha P-45 B 1 359 zł",
   "price": 1359.0,
   "ref_price": null,
   "reported_price": 1350.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/yamaha_p_45_b.htm"
  },
  "yamaha_psr_e283.htm": {
   "badge": "",
-  "discount": 14,
+  "discount": null,
   "first_seen": "2026-11-18T21:59Z",
   "id": "yamaha_psr_e283.htm",
-  "last_change": "2026-11-22T21:59Z",
+  "last_change": "2026-12-01T01:00Z",
   "max_price": 499.0,
   "min_price": 499.0,
   "missing_runs": 0,
-  "name": "Yamaha PSR-E283",
+  "name": "17 Yamaha PSR-E283 499 zł",
   "price": 499.0,
-  "ref_price": 579.0,
+  "ref_price": null,
   "reported_price": 499.0,
   "sections": [
-   "Przegląd wszystkich ofert"
+   "Ostatnie Gorące Oferty"
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/yamaha_psr_e283.htm"
  },
  "yamaha_psr_e383.htm": {
-  "badge": "Deal",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "yamaha_psr_e383.htm",
@@ -33123,17 +34308,15 @@
   "max_price": 725.0,
   "min_price": 715.0,
   "missing_runs": 0,
-  "name": "Yamaha PSR-E383",
+  "name": "139 Yamaha PSR-E383 725 zł",
   "price": 725.0,
   "ref_price": null,
   "reported_price": 722.0,
   "sections": [
-   "Polecane specjalnie dla Ciebie",
-   "Przegląd wszystkich ofert",
-   "Wyróżnione okazje"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/yamaha_psr_e383.htm"
  },
  "yamaha_psr_e483.htm": {
@@ -33497,7 +34680,7 @@
   "url": "https://www.thomann.pl/yamaha_tas1_e_natural.htm"
  },
  "yamaha_yas_280_alto_sax.htm": {
-  "badge": "GIVEAWAY",
+  "badge": "",
   "discount": null,
   "first_seen": "2026-11-16T10:55Z",
   "id": "yamaha_yas_280_alto_sax.htm",
@@ -33505,16 +34688,15 @@
   "max_price": 4399.0,
   "min_price": 4333.0,
   "missing_runs": 0,
-  "name": "Yamaha YAS-280 Alto Sax",
+  "name": "273 Yamaha YAS-280 Alto Sax 4 399 zł",
   "price": 4399.0,
   "ref_price": null,
   "reported_price": 4390.0,
   "sections": [
-   "Przegląd wszystkich ofert",
-   "Wyróżnione okazje"
+   "Nasze najpopularniejsze produkty."
   ],
-  "stock": "Dostępny w magazynie",
-  "stock_state": "in_stock",
+  "stock": "",
+  "stock_state": "unknown",
   "url": "https://www.thomann.pl/yamaha_yas_280_alto_sax.htm"
  },
  "yamaha_yas_480_alto_sax.htm": {
